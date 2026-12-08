@@ -1,0 +1,568 @@
+{
+  "category": "phone",
+  "schema_version": "2.0.0",
+  "groups": [
+    {
+      "id": "identity",
+      "name": "身份与外观"
+    },
+    {
+      "id": "body",
+      "name": "机身与手感"
+    },
+    {
+      "id": "display",
+      "name": "屏幕显示"
+    },
+    {
+      "id": "performance",
+      "name": "芯片与性能"
+    },
+    {
+      "id": "memory",
+      "name": "内存与存储"
+    },
+    {
+      "id": "camera",
+      "name": "影像系统"
+    },
+    {
+      "id": "battery",
+      "name": "电池与充电"
+    },
+    {
+      "id": "connectivity",
+      "name": "连接与通信"
+    },
+    {
+      "id": "audio",
+      "name": "音频"
+    },
+    {
+      "id": "sensor",
+      "name": "传感与识别"
+    },
+    {
+      "id": "system",
+      "name": "系统"
+    },
+    {
+      "id": "package",
+      "name": "包装清单"
+    },
+    {
+      "id": "other",
+      "name": "其他"
+    }
+  ],
+  "fields": [
+    {
+      "key": "brand",
+      "name": "品牌",
+      "group": "identity",
+      "unit": null
+    },
+    {
+      "key": "model",
+      "name": "型号",
+      "group": "identity",
+      "unit": null
+    },
+    {
+      "key": "cert_model",
+      "name": "入网/3C 认证型号",
+      "group": "identity",
+      "unit": null
+    },
+    {
+      "key": "marketing_name",
+      "name": "产品名称",
+      "group": "identity",
+      "unit": null
+    },
+    {
+      "key": "release_date",
+      "name": "发布/上市时间",
+      "group": "identity",
+      "unit": null
+    },
+    {
+      "key": "colors",
+      "name": "配色",
+      "group": "identity",
+      "unit": null
+    },
+    {
+      "key": "height_mm",
+      "name": "长度",
+      "group": "body",
+      "unit": "mm"
+    },
+    {
+      "key": "width_mm",
+      "name": "宽度",
+      "group": "body",
+      "unit": "mm"
+    },
+    {
+      "key": "thickness_mm",
+      "name": "厚度",
+      "group": "body",
+      "unit": "mm"
+    },
+    {
+      "key": "weight_g",
+      "name": "重量",
+      "group": "body",
+      "unit": "g"
+    },
+    {
+      "key": "frame_material",
+      "name": "中框材质",
+      "group": "body",
+      "unit": null
+    },
+    {
+      "key": "back_material",
+      "name": "后盖材质",
+      "group": "body",
+      "unit": null
+    },
+    {
+      "key": "ip_rating",
+      "name": "防护等级",
+      "group": "body",
+      "unit": null
+    },
+    {
+      "key": "size_inch",
+      "name": "屏幕尺寸",
+      "group": "display",
+      "unit": "inch"
+    },
+    {
+      "key": "resolution",
+      "name": "分辨率",
+      "group": "display",
+      "unit": "px"
+    },
+    {
+      "key": "refresh_rate",
+      "name": "最高刷新率",
+      "group": "display",
+      "unit": "Hz"
+    },
+    {
+      "key": "touch_sampling",
+      "name": "触控采样率",
+      "group": "display",
+      "unit": "Hz"
+    },
+    {
+      "key": "panel_type",
+      "name": "面板类型",
+      "group": "display",
+      "unit": null
+    },
+    {
+      "key": "brightness_nits",
+      "name": "峰值亮度",
+      "group": "display",
+      "unit": "nits"
+    },
+    {
+      "key": "hdr",
+      "name": "HDR 显示",
+      "group": "display",
+      "unit": null
+    },
+    {
+      "key": "color_depth",
+      "name": "屏幕色彩",
+      "group": "display",
+      "unit": null
+    },
+    {
+      "key": "gamut",
+      "name": "色域",
+      "group": "display",
+      "unit": null
+    },
+    {
+      "key": "ppi",
+      "name": "像素密度",
+      "group": "display",
+      "unit": "ppi"
+    },
+    {
+      "key": "screen_to_body",
+      "name": "屏占比",
+      "group": "display",
+      "unit": "%"
+    },
+    {
+      "key": "glass",
+      "name": "盖板玻璃",
+      "group": "display",
+      "unit": null
+    },
+    {
+      "key": "dimming_mode",
+      "name": "调光方式",
+      "group": "display",
+      "unit": null
+    },
+    {
+      "key": "pwm_hz",
+      "name": "PWM 频率",
+      "group": "display",
+      "unit": "Hz"
+    },
+    {
+      "key": "eye_care",
+      "name": "护眼特性",
+      "group": "display",
+      "unit": null
+    },
+    {
+      "key": "display_features",
+      "name": "显示特性",
+      "group": "display",
+      "unit": null
+    },
+    {
+      "key": "soc",
+      "name": "处理器 (SoC)",
+      "group": "performance",
+      "unit": null
+    },
+    {
+      "key": "cpu_cores",
+      "name": "CPU 架构/核心",
+      "group": "performance",
+      "unit": null
+    },
+    {
+      "key": "gpu",
+      "name": "GPU",
+      "group": "performance",
+      "unit": null
+    },
+    {
+      "key": "process_nm",
+      "name": "工艺制程",
+      "group": "performance",
+      "unit": "nm"
+    },
+    {
+      "key": "cooling",
+      "name": "散热系统",
+      "group": "performance",
+      "unit": null
+    },
+    {
+      "key": "ram_options",
+      "name": "运行内存",
+      "group": "memory",
+      "unit": null
+    },
+    {
+      "key": "ram_type",
+      "name": "内存规格",
+      "group": "memory",
+      "unit": null
+    },
+    {
+      "key": "rom_options",
+      "name": "机身存储",
+      "group": "memory",
+      "unit": null
+    },
+    {
+      "key": "rom_type",
+      "name": "闪存规格",
+      "group": "memory",
+      "unit": null
+    },
+    {
+      "key": "storage_card",
+      "name": "存储卡扩展",
+      "group": "memory",
+      "unit": null
+    },
+    {
+      "key": "otg",
+      "name": "OTG",
+      "group": "memory",
+      "unit": null
+    },
+    {
+      "key": "rear_main_mp",
+      "name": "后置主摄",
+      "group": "camera",
+      "unit": "MP"
+    },
+    {
+      "key": "rear_aperture",
+      "name": "主摄光圈",
+      "group": "camera",
+      "unit": null
+    },
+    {
+      "key": "rear_ois",
+      "name": "光学防抖",
+      "group": "camera",
+      "unit": null
+    },
+    {
+      "key": "rear_ultrawide_mp",
+      "name": "超广角",
+      "group": "camera",
+      "unit": "MP"
+    },
+    {
+      "key": "rear_tele_mp",
+      "name": "长焦",
+      "group": "camera",
+      "unit": "MP"
+    },
+    {
+      "key": "rear_tele_focal",
+      "name": "长焦等效焦距",
+      "group": "camera",
+      "unit": "mm"
+    },
+    {
+      "key": "rear_macro",
+      "name": "微距",
+      "group": "camera",
+      "unit": null
+    },
+    {
+      "key": "rear_video_max",
+      "name": "最高录像规格",
+      "group": "camera",
+      "unit": null
+    },
+    {
+      "key": "rear_slowmo",
+      "name": "慢动作",
+      "group": "camera",
+      "unit": null
+    },
+    {
+      "key": "rear_flash",
+      "name": "闪光灯",
+      "group": "camera",
+      "unit": null
+    },
+    {
+      "key": "front_mp",
+      "name": "前置摄像头",
+      "group": "camera",
+      "unit": "MP"
+    },
+    {
+      "key": "front_aperture",
+      "name": "前摄光圈",
+      "group": "camera",
+      "unit": null
+    },
+    {
+      "key": "front_video",
+      "name": "前置视频",
+      "group": "camera",
+      "unit": null
+    },
+    {
+      "key": "battery_mah",
+      "name": "电池容量",
+      "group": "battery",
+      "unit": "mAh"
+    },
+    {
+      "key": "wired_w",
+      "name": "有线充电",
+      "group": "battery",
+      "unit": "W"
+    },
+    {
+      "key": "wireless_w",
+      "name": "无线充电",
+      "group": "battery",
+      "unit": "W"
+    },
+    {
+      "key": "reverse_w",
+      "name": "反向充电",
+      "group": "battery",
+      "unit": "W"
+    },
+    {
+      "key": "charge_time",
+      "name": "充电时间",
+      "group": "battery",
+      "unit": null
+    },
+    {
+      "key": "battery_type",
+      "name": "电池类型",
+      "group": "battery",
+      "unit": null
+    },
+    {
+      "key": "network",
+      "name": "网络制式",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "sim",
+      "name": "SIM 卡",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "wifi",
+      "name": "WLAN / Wi-Fi",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "bluetooth",
+      "name": "蓝牙",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "nfc",
+      "name": "NFC",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "usb",
+      "name": "数据接口",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "gps",
+      "name": "卫星定位",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "infrared",
+      "name": "红外遥控",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "satellite",
+      "name": "卫星通信",
+      "group": "connectivity",
+      "unit": null
+    },
+    {
+      "key": "speakers",
+      "name": "扬声器",
+      "group": "audio",
+      "unit": null
+    },
+    {
+      "key": "audio_codec",
+      "name": "音频解码",
+      "group": "audio",
+      "unit": null
+    },
+    {
+      "key": "mic",
+      "name": "麦克风",
+      "group": "audio",
+      "unit": null
+    },
+    {
+      "key": "fingerprint",
+      "name": "指纹识别",
+      "group": "sensor",
+      "unit": null
+    },
+    {
+      "key": "face",
+      "name": "人脸识别",
+      "group": "sensor",
+      "unit": null
+    },
+    {
+      "key": "gyro",
+      "name": "陀螺仪/重力",
+      "group": "sensor",
+      "unit": null
+    },
+    {
+      "key": "compass",
+      "name": "指南针",
+      "group": "sensor",
+      "unit": null
+    },
+    {
+      "key": "proximity",
+      "name": "接近传感",
+      "group": "sensor",
+      "unit": null
+    },
+    {
+      "key": "light_sensor",
+      "name": "环境光传感",
+      "group": "sensor",
+      "unit": null
+    },
+    {
+      "key": "barometer",
+      "name": "气压计",
+      "group": "sensor",
+      "unit": null
+    },
+    {
+      "key": "vibrator",
+      "name": "振动马达",
+      "group": "sensor",
+      "unit": null
+    },
+    {
+      "key": "os",
+      "name": "出厂系统",
+      "group": "system",
+      "unit": null
+    },
+    {
+      "key": "ui",
+      "name": "系统界面",
+      "group": "system",
+      "unit": null
+    },
+    {
+      "key": "box_items",
+      "name": "包装清单",
+      "group": "package",
+      "unit": null
+    }
+  ],
+  "field_notes": {
+    "苹果": {
+      "battery_mah": "Apple 官网从未公布电池 mAh 数值，仅标称视频播放续航时长。",
+      "ram_options": "Apple 官网不公布运行内存容量与规格。",
+      "ram_type": "Apple 官网不公布内存类型。",
+      "dimming_mode": "Apple 官网不公布屏幕调光方式与 PWM 频率。",
+      "pwm_hz": "Apple 官网不公布 PWM 调光频率。"
+    },
+    "华为": {
+      "soc": "华为部分机型官网规格页不公开具体芯片型号，本平台不作猜测。",
+      "process_nm": "华为官网通常不公布芯片工艺制程。",
+      "dimming_mode": "华为部分机型官网未单独列出调光方式。",
+      "pwm_hz": "华为部分机型官网未标明 PWM 调光频率。",
+      "vibrator": "华为官网规格页通常不标注振动马达型号。"
+    }
+  }
+}

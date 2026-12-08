@@ -1,0 +1,642 @@
+{
+  "generated_at": "2026-12-08T20:43:40+08:00",
+  "total_items": 485,
+  "total_brands": 10,
+  "core_fields": [
+    {
+      "key": "soc",
+      "name": "处理器"
+    },
+    {
+      "key": "size_inch",
+      "name": "屏幕尺寸"
+    },
+    {
+      "key": "resolution",
+      "name": "分辨率"
+    },
+    {
+      "key": "refresh_rate",
+      "name": "刷新率"
+    },
+    {
+      "key": "battery_mah",
+      "name": "电池容量"
+    },
+    {
+      "key": "wired_w",
+      "name": "有线快充"
+    },
+    {
+      "key": "wireless_w",
+      "name": "无线充电"
+    },
+    {
+      "key": "rear_main_mp",
+      "name": "后置主摄"
+    },
+    {
+      "key": "rear_tele_mp",
+      "name": "长焦"
+    },
+    {
+      "key": "weight_g",
+      "name": "重量"
+    },
+    {
+      "key": "thickness_mm",
+      "name": "厚度"
+    },
+    {
+      "key": "release_date",
+      "name": "发布日期"
+    }
+  ],
+  "brand_matrix": [
+    {
+      "brand": "荣耀",
+      "count": 146,
+      "fields": {
+        "soc": {
+          "hit": 142,
+          "pct": 97.3
+        },
+        "size_inch": {
+          "hit": 146,
+          "pct": 100.0
+        },
+        "resolution": {
+          "hit": 146,
+          "pct": 100.0
+        },
+        "refresh_rate": {
+          "hit": 46,
+          "pct": 31.5
+        },
+        "battery_mah": {
+          "hit": 146,
+          "pct": 100.0
+        },
+        "wired_w": {
+          "hit": 127,
+          "pct": 87.0
+        },
+        "wireless_w": {
+          "hit": 39,
+          "pct": 26.7
+        },
+        "rear_main_mp": {
+          "hit": 140,
+          "pct": 95.9
+        },
+        "rear_tele_mp": {
+          "hit": 44,
+          "pct": 30.1
+        },
+        "weight_g": {
+          "hit": 146,
+          "pct": 100.0
+        },
+        "thickness_mm": {
+          "hit": 146,
+          "pct": 100.0
+        },
+        "release_date": {
+          "hit": 22,
+          "pct": 15.1
+        }
+      },
+      "avg_fields": 34.2
+    },
+    {
+      "brand": "OPPO",
+      "count": 122,
+      "fields": {
+        "soc": {
+          "hit": 113,
+          "pct": 92.6
+        },
+        "size_inch": {
+          "hit": 121,
+          "pct": 99.2
+        },
+        "resolution": {
+          "hit": 121,
+          "pct": 99.2
+        },
+        "refresh_rate": {
+          "hit": 116,
+          "pct": 95.1
+        },
+        "battery_mah": {
+          "hit": 122,
+          "pct": 100.0
+        },
+        "wired_w": {
+          "hit": 121,
+          "pct": 99.2
+        },
+        "wireless_w": {
+          "hit": 34,
+          "pct": 27.9
+        },
+        "rear_main_mp": {
+          "hit": 108,
+          "pct": 88.5
+        },
+        "rear_tele_mp": {
+          "hit": 45,
+          "pct": 36.9
+        },
+        "weight_g": {
+          "hit": 122,
+          "pct": 100.0
+        },
+        "thickness_mm": {
+          "hit": 122,
+          "pct": 100.0
+        },
+        "release_date": {
+          "hit": 19,
+          "pct": 15.6
+        }
+      },
+      "avg_fields": 35.7
+    },
+    {
+      "brand": "华为",
+      "count": 57,
+      "fields": {
+        "soc": {
+          "hit": 33,
+          "pct": 57.9
+        },
+        "size_inch": {
+          "hit": 53,
+          "pct": 93.0
+        },
+        "resolution": {
+          "hit": 53,
+          "pct": 93.0
+        },
+        "refresh_rate": {
+          "hit": 52,
+          "pct": 91.2
+        },
+        "battery_mah": {
+          "hit": 57,
+          "pct": 100.0
+        },
+        "wired_w": {
+          "hit": 53,
+          "pct": 93.0
+        },
+        "wireless_w": {
+          "hit": 34,
+          "pct": 59.6
+        },
+        "rear_main_mp": {
+          "hit": 49,
+          "pct": 86.0
+        },
+        "rear_tele_mp": {
+          "hit": 41,
+          "pct": 71.9
+        },
+        "weight_g": {
+          "hit": 57,
+          "pct": 100.0
+        },
+        "thickness_mm": {
+          "hit": 52,
+          "pct": 91.2
+        },
+        "release_date": {
+          "hit": 36,
+          "pct": 63.2
+        }
+      },
+      "avg_fields": 30.0
+    },
+    {
+      "brand": "苹果",
+      "count": 42,
+      "fields": {
+        "soc": {
+          "hit": 42,
+          "pct": 100.0
+        },
+        "size_inch": {
+          "hit": 42,
+          "pct": 100.0
+        },
+        "resolution": {
+          "hit": 42,
+          "pct": 100.0
+        },
+        "refresh_rate": {
+          "hit": 15,
+          "pct": 35.7
+        },
+        "battery_mah": {
+          "hit": 0,
+          "pct": 0.0
+        },
+        "wired_w": {
+          "hit": 0,
+          "pct": 0.0
+        },
+        "wireless_w": {
+          "hit": 28,
+          "pct": 66.7
+        },
+        "rear_main_mp": {
+          "hit": 31,
+          "pct": 73.8
+        },
+        "rear_tele_mp": {
+          "hit": 0,
+          "pct": 0.0
+        },
+        "weight_g": {
+          "hit": 42,
+          "pct": 100.0
+        },
+        "thickness_mm": {
+          "hit": 42,
+          "pct": 100.0
+        },
+        "release_date": {
+          "hit": 42,
+          "pct": 100.0
+        }
+      },
+      "avg_fields": 31.0
+    },
+    {
+      "brand": "vivo",
+      "count": 26,
+      "fields": {
+        "soc": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "size_inch": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "resolution": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "refresh_rate": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "battery_mah": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "wired_w": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "wireless_w": {
+          "hit": 10,
+          "pct": 38.5
+        },
+        "rear_main_mp": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "rear_tele_mp": {
+          "hit": 16,
+          "pct": 61.5
+        },
+        "weight_g": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "thickness_mm": {
+          "hit": 26,
+          "pct": 100.0
+        },
+        "release_date": {
+          "hit": 26,
+          "pct": 100.0
+        }
+      },
+      "avg_fields": 42.7
+    },
+    {
+      "brand": "红米",
+      "count": 20,
+      "fields": {
+        "soc": {
+          "hit": 11,
+          "pct": 55.0
+        },
+        "size_inch": {
+          "hit": 9,
+          "pct": 45.0
+        },
+        "resolution": {
+          "hit": 17,
+          "pct": 85.0
+        },
+        "refresh_rate": {
+          "hit": 20,
+          "pct": 100.0
+        },
+        "battery_mah": {
+          "hit": 17,
+          "pct": 85.0
+        },
+        "wired_w": {
+          "hit": 11,
+          "pct": 55.0
+        },
+        "wireless_w": {
+          "hit": 2,
+          "pct": 10.0
+        },
+        "rear_main_mp": {
+          "hit": 5,
+          "pct": 25.0
+        },
+        "rear_tele_mp": {
+          "hit": 3,
+          "pct": 15.0
+        },
+        "weight_g": {
+          "hit": 18,
+          "pct": 90.0
+        },
+        "thickness_mm": {
+          "hit": 20,
+          "pct": 100.0
+        },
+        "release_date": {
+          "hit": 11,
+          "pct": 55.0
+        }
+      },
+      "avg_fields": 22.1
+    },
+    {
+      "brand": "一加",
+      "count": 19,
+      "fields": {
+        "soc": {
+          "hit": 15,
+          "pct": 78.9
+        },
+        "size_inch": {
+          "hit": 19,
+          "pct": 100.0
+        },
+        "resolution": {
+          "hit": 19,
+          "pct": 100.0
+        },
+        "refresh_rate": {
+          "hit": 18,
+          "pct": 94.7
+        },
+        "battery_mah": {
+          "hit": 18,
+          "pct": 94.7
+        },
+        "wired_w": {
+          "hit": 14,
+          "pct": 73.7
+        },
+        "wireless_w": {
+          "hit": 3,
+          "pct": 15.8
+        },
+        "rear_main_mp": {
+          "hit": 13,
+          "pct": 68.4
+        },
+        "rear_tele_mp": {
+          "hit": 3,
+          "pct": 15.8
+        },
+        "weight_g": {
+          "hit": 19,
+          "pct": 100.0
+        },
+        "thickness_mm": {
+          "hit": 19,
+          "pct": 100.0
+        },
+        "release_date": {
+          "hit": 14,
+          "pct": 73.7
+        }
+      },
+      "avg_fields": 42.1
+    },
+    {
+      "brand": "小米",
+      "count": 19,
+      "fields": {
+        "soc": {
+          "hit": 11,
+          "pct": 57.9
+        },
+        "size_inch": {
+          "hit": 7,
+          "pct": 36.8
+        },
+        "resolution": {
+          "hit": 9,
+          "pct": 47.4
+        },
+        "refresh_rate": {
+          "hit": 13,
+          "pct": 68.4
+        },
+        "battery_mah": {
+          "hit": 17,
+          "pct": 89.5
+        },
+        "wired_w": {
+          "hit": 10,
+          "pct": 52.6
+        },
+        "wireless_w": {
+          "hit": 9,
+          "pct": 47.4
+        },
+        "rear_main_mp": {
+          "hit": 16,
+          "pct": 84.2
+        },
+        "rear_tele_mp": {
+          "hit": 11,
+          "pct": 57.9
+        },
+        "weight_g": {
+          "hit": 18,
+          "pct": 94.7
+        },
+        "thickness_mm": {
+          "hit": 18,
+          "pct": 94.7
+        },
+        "release_date": {
+          "hit": 14,
+          "pct": 73.7
+        }
+      },
+      "avg_fields": 23.4
+    },
+    {
+      "brand": "realme",
+      "count": 18,
+      "fields": {
+        "soc": {
+          "hit": 6,
+          "pct": 33.3
+        },
+        "size_inch": {
+          "hit": 17,
+          "pct": 94.4
+        },
+        "resolution": {
+          "hit": 18,
+          "pct": 100.0
+        },
+        "refresh_rate": {
+          "hit": 6,
+          "pct": 33.3
+        },
+        "battery_mah": {
+          "hit": 6,
+          "pct": 33.3
+        },
+        "wired_w": {
+          "hit": 3,
+          "pct": 16.7
+        },
+        "wireless_w": {
+          "hit": 0,
+          "pct": 0.0
+        },
+        "rear_main_mp": {
+          "hit": 1,
+          "pct": 5.6
+        },
+        "rear_tele_mp": {
+          "hit": 0,
+          "pct": 0.0
+        },
+        "weight_g": {
+          "hit": 7,
+          "pct": 38.9
+        },
+        "thickness_mm": {
+          "hit": 8,
+          "pct": 44.4
+        },
+        "release_date": {
+          "hit": 10,
+          "pct": 55.6
+        }
+      },
+      "avg_fields": 21.3
+    },
+    {
+      "brand": "iQOO",
+      "count": 16,
+      "fields": {
+        "soc": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "size_inch": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "resolution": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "refresh_rate": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "battery_mah": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "wired_w": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "wireless_w": {
+          "hit": 7,
+          "pct": 43.8
+        },
+        "rear_main_mp": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "rear_tele_mp": {
+          "hit": 7,
+          "pct": 43.8
+        },
+        "weight_g": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "thickness_mm": {
+          "hit": 16,
+          "pct": 100.0
+        },
+        "release_date": {
+          "hit": 16,
+          "pct": 100.0
+        }
+      },
+      "avg_fields": 43.2
+    }
+  ],
+  "summary": {
+    "error_count": 0,
+    "warn_count": 3,
+    "clean_items": 482,
+    "clean_ratio": 99.4
+  },
+  "issues": [
+    {
+      "id": "oppo-find-n",
+      "brand": "OPPO",
+      "model": "Find N",
+      "severity": "warn",
+      "field": "height_mm",
+      "message": "长度(132.6) 小于 宽度(140.2)，可能折叠态或长宽互换",
+      "value": "132.6x140.2"
+    },
+    {
+      "id": "oppo-find-n2",
+      "brand": "OPPO",
+      "model": "Find N2",
+      "severity": "warn",
+      "field": "height_mm",
+      "message": "长度(132.2) 小于 宽度(140.5)，可能折叠态或长宽互换",
+      "value": "132.2x140.5"
+    },
+    {
+      "id": "xiaomi-xiaomi-18-fold",
+      "brand": "小米",
+      "model": "Xiaomi 18 Fold",
+      "severity": "warn",
+      "field": "height_mm",
+      "message": "长度(117.8) 小于 宽度(163.8)，可能折叠态或长宽互换",
+      "value": "117.8x163.8"
+    }
+  ]
+}

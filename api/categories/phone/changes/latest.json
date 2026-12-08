@@ -1,24 +1,60 @@
 {
   "category": "phone",
-  "version": "2026.12.08.2349",
-  "generated_at": "2026-12-08T23:49:11+08:00",
-  "count": 1,
+  "version": "2026.12.08.2353",
+  "generated_at": "2026-12-08T23:53:49+08:00",
+  "count": 3,
   "events": [
     {
-      "id": "honor-honor-win-turbo2",
-      "brand": "荣耀",
-      "model": "荣耀WIN Turbo2",
-      "at": "2026-12-08T23:49:11+08:00",
+      "id": "apple-iphone-12-pro-max",
+      "brand": "苹果",
+      "model": "iPhone 12 Pro Max",
+      "at": "2026-12-08T23:53:49+08:00",
       "diffs": [
         {
           "field": "price_configs",
-          "old": "共 5 个配置：8GB+256GB ¥3199 / 12GB+256GB ¥3499 / 16GB+256GB ¥3899 / 12GB+512GB ¥4199 / 16GB+512GB ¥4499",
-          "new": "共 5 个配置：8GB+256GB ¥3499 / 12GB+256GB ¥3799 / 16GB+256GB ¥4199 / 12GB+512GB ¥4499 / 16GB+512GB ¥4799"
+          "old": "共 6 个配置：6GB+256GB ¥7500 / 6GB+128GB ¥7599 / 6GB+512GB ¥7900 / 128GB ¥9299 / 256GB ¥10099 / 512GB ¥11899",
+          "new": "共 3 个配置：128GB ¥9299 / 256GB ¥10099 / 512GB ¥11899"
         },
         {
           "field": "price.from_cny",
-          "old": 3199,
-          "new": 3499
+          "old": 7500,
+          "new": 9299
+        }
+      ]
+    },
+    {
+      "id": "apple-iphone-12",
+      "brand": "苹果",
+      "model": "iPhone 12",
+      "at": "2026-12-08T23:53:49+08:00",
+      "diffs": [
+        {
+          "field": "price_configs",
+          "old": "共 6 个配置：4GB+128GB ¥4400 / 4GB+64GB ¥4899 / 4GB+256GB ¥4900 / 64GB ¥6299 / 128GB ¥6799 / 256GB ¥7599",
+          "new": "共 3 个配置：64GB ¥6299 / 128GB ¥6799 / 256GB ¥7599"
+        },
+        {
+          "field": "price.from_cny",
+          "old": 4400,
+          "new": 6299
+        }
+      ]
+    },
+    {
+      "id": "honor-honor50-se",
+      "brand": "荣耀",
+      "model": "荣耀50 SE",
+      "at": "2026-12-08T23:53:49+08:00",
+      "diffs": [
+        {
+          "field": "price_configs",
+          "old": "共 3 个配置：12GB+256GB ¥1958 / 8GB+128GB ¥2399 / 8GB+256GB ¥2699",
+          "new": "共 2 个配置：8GB+128GB ¥2399 / 8GB+256GB ¥2699"
+        },
+        {
+          "field": "price.from_cny",
+          "old": 1958,
+          "new": 2399
         }
       ]
     }

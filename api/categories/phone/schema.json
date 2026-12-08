@@ -1,6 +1,6 @@
 {
   "category": "phone",
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "groups": [
     {
       "id": "identity",
@@ -55,498 +55,729 @@
       "name": "其他"
     }
   ],
-  "fields": [
-    {
-      "key": "brand",
-      "name": "品牌",
-      "group": "identity",
-      "unit": null
-    },
-    {
-      "key": "model",
-      "name": "型号",
-      "group": "identity",
-      "unit": null
-    },
-    {
-      "key": "cert_model",
-      "name": "入网/3C 认证型号",
-      "group": "identity",
-      "unit": null
-    },
-    {
-      "key": "marketing_name",
-      "name": "产品名称",
-      "group": "identity",
-      "unit": null
-    },
+  "core_fields": [
     {
       "key": "release_date",
-      "name": "发布/上市时间",
+      "name": "发布时间",
       "group": "identity",
-      "unit": null
+      "unit": null,
+      "tier": "core"
     },
     {
-      "key": "colors",
-      "name": "配色",
-      "group": "identity",
-      "unit": null
+      "key": "soc",
+      "name": "处理器芯片",
+      "group": "performance",
+      "unit": null,
+      "tier": "core"
     },
     {
-      "key": "height_mm",
-      "name": "长度",
-      "group": "body",
-      "unit": "mm"
-    },
-    {
-      "key": "width_mm",
-      "name": "宽度",
-      "group": "body",
-      "unit": "mm"
-    },
-    {
-      "key": "thickness_mm",
-      "name": "厚度",
-      "group": "body",
-      "unit": "mm"
-    },
-    {
-      "key": "weight_g",
-      "name": "重量",
-      "group": "body",
-      "unit": "g"
-    },
-    {
-      "key": "frame_material",
-      "name": "中框材质",
-      "group": "body",
-      "unit": null
-    },
-    {
-      "key": "back_material",
-      "name": "后盖材质",
-      "group": "body",
-      "unit": null
-    },
-    {
-      "key": "ip_rating",
-      "name": "防护等级",
-      "group": "body",
-      "unit": null
+      "key": "os",
+      "name": "操作系统",
+      "group": "system",
+      "unit": null,
+      "tier": "core"
     },
     {
       "key": "size_inch",
       "name": "屏幕尺寸",
       "group": "display",
-      "unit": "inch"
+      "unit": "inch",
+      "tier": "core"
+    },
+    {
+      "key": "panel_type",
+      "name": "屏幕材质",
+      "group": "display",
+      "unit": null,
+      "tier": "core"
     },
     {
       "key": "resolution",
-      "name": "分辨率",
+      "name": "屏幕分辨率",
       "group": "display",
-      "unit": "px"
+      "unit": "px",
+      "tier": "core"
     },
     {
       "key": "refresh_rate",
       "name": "最高刷新率",
       "group": "display",
-      "unit": "Hz"
-    },
-    {
-      "key": "touch_sampling",
-      "name": "触控采样率",
-      "group": "display",
-      "unit": "Hz"
-    },
-    {
-      "key": "panel_type",
-      "name": "面板类型",
-      "group": "display",
-      "unit": null
-    },
-    {
-      "key": "brightness_nits",
-      "name": "峰值亮度",
-      "group": "display",
-      "unit": "nits"
-    },
-    {
-      "key": "hdr",
-      "name": "HDR 显示",
-      "group": "display",
-      "unit": null
-    },
-    {
-      "key": "color_depth",
-      "name": "屏幕色彩",
-      "group": "display",
-      "unit": null
-    },
-    {
-      "key": "gamut",
-      "name": "色域",
-      "group": "display",
-      "unit": null
-    },
-    {
-      "key": "ppi",
-      "name": "像素密度",
-      "group": "display",
-      "unit": "ppi"
-    },
-    {
-      "key": "screen_to_body",
-      "name": "屏占比",
-      "group": "display",
-      "unit": "%"
-    },
-    {
-      "key": "glass",
-      "name": "盖板玻璃",
-      "group": "display",
-      "unit": null
-    },
-    {
-      "key": "dimming_mode",
-      "name": "调光方式",
-      "group": "display",
-      "unit": null
-    },
-    {
-      "key": "pwm_hz",
-      "name": "PWM 频率",
-      "group": "display",
-      "unit": "Hz"
-    },
-    {
-      "key": "eye_care",
-      "name": "护眼特性",
-      "group": "display",
-      "unit": null
-    },
-    {
-      "key": "display_features",
-      "name": "显示特性",
-      "group": "display",
-      "unit": null
-    },
-    {
-      "key": "soc",
-      "name": "处理器 (SoC)",
-      "group": "performance",
-      "unit": null
-    },
-    {
-      "key": "cpu_cores",
-      "name": "CPU 架构/核心",
-      "group": "performance",
-      "unit": null
-    },
-    {
-      "key": "gpu",
-      "name": "GPU",
-      "group": "performance",
-      "unit": null
-    },
-    {
-      "key": "process_nm",
-      "name": "工艺制程",
-      "group": "performance",
-      "unit": "nm"
-    },
-    {
-      "key": "cooling",
-      "name": "散热系统",
-      "group": "performance",
-      "unit": null
-    },
-    {
-      "key": "ram_options",
-      "name": "运行内存",
-      "group": "memory",
-      "unit": null
-    },
-    {
-      "key": "ram_type",
-      "name": "内存规格",
-      "group": "memory",
-      "unit": null
-    },
-    {
-      "key": "rom_options",
-      "name": "机身存储",
-      "group": "memory",
-      "unit": null
-    },
-    {
-      "key": "rom_type",
-      "name": "闪存规格",
-      "group": "memory",
-      "unit": null
-    },
-    {
-      "key": "storage_card",
-      "name": "存储卡扩展",
-      "group": "memory",
-      "unit": null
-    },
-    {
-      "key": "otg",
-      "name": "OTG",
-      "group": "memory",
-      "unit": null
-    },
-    {
-      "key": "rear_main_mp",
-      "name": "后置主摄",
-      "group": "camera",
-      "unit": "MP"
-    },
-    {
-      "key": "rear_aperture",
-      "name": "主摄光圈",
-      "group": "camera",
-      "unit": null
-    },
-    {
-      "key": "rear_ois",
-      "name": "光学防抖",
-      "group": "camera",
-      "unit": null
-    },
-    {
-      "key": "rear_ultrawide_mp",
-      "name": "超广角",
-      "group": "camera",
-      "unit": "MP"
-    },
-    {
-      "key": "rear_tele_mp",
-      "name": "长焦",
-      "group": "camera",
-      "unit": "MP"
-    },
-    {
-      "key": "rear_tele_focal",
-      "name": "长焦等效焦距",
-      "group": "camera",
-      "unit": "mm"
-    },
-    {
-      "key": "rear_macro",
-      "name": "微距",
-      "group": "camera",
-      "unit": null
-    },
-    {
-      "key": "rear_video_max",
-      "name": "最高录像规格",
-      "group": "camera",
-      "unit": null
-    },
-    {
-      "key": "rear_slowmo",
-      "name": "慢动作",
-      "group": "camera",
-      "unit": null
-    },
-    {
-      "key": "rear_flash",
-      "name": "闪光灯",
-      "group": "camera",
-      "unit": null
-    },
-    {
-      "key": "front_mp",
-      "name": "前置摄像头",
-      "group": "camera",
-      "unit": "MP"
-    },
-    {
-      "key": "front_aperture",
-      "name": "前摄光圈",
-      "group": "camera",
-      "unit": null
-    },
-    {
-      "key": "front_video",
-      "name": "前置视频",
-      "group": "camera",
-      "unit": null
+      "unit": "Hz",
+      "tier": "core"
     },
     {
       "key": "battery_mah",
       "name": "电池容量",
       "group": "battery",
-      "unit": "mAh"
+      "unit": "mAh",
+      "tier": "core"
     },
     {
       "key": "wired_w",
-      "name": "有线充电",
+      "name": "有线快充",
       "group": "battery",
-      "unit": "W"
+      "unit": "W",
+      "tier": "core"
     },
     {
       "key": "wireless_w",
-      "name": "无线充电",
+      "name": "无线快充",
       "group": "battery",
-      "unit": "W"
+      "unit": "W",
+      "tier": "core"
     },
     {
-      "key": "reverse_w",
-      "name": "反向充电",
-      "group": "battery",
-      "unit": "W"
+      "key": "rear_main_mp",
+      "name": "后置主摄",
+      "group": "camera",
+      "unit": "MP",
+      "tier": "core"
     },
     {
-      "key": "charge_time",
-      "name": "充电时间",
-      "group": "battery",
-      "unit": null
+      "key": "rear_ultrawide_mp",
+      "name": "后置超广角",
+      "group": "camera",
+      "unit": "MP",
+      "tier": "core"
     },
     {
-      "key": "battery_type",
-      "name": "电池类型",
-      "group": "battery",
-      "unit": null
+      "key": "rear_tele_mp",
+      "name": "后置长焦",
+      "group": "camera",
+      "unit": "MP",
+      "tier": "core"
     },
     {
-      "key": "network",
-      "name": "网络制式",
-      "group": "connectivity",
-      "unit": null
+      "key": "front_mp",
+      "name": "前置镜头",
+      "group": "camera",
+      "unit": "MP",
+      "tier": "core"
     },
     {
-      "key": "sim",
-      "name": "SIM 卡",
-      "group": "connectivity",
-      "unit": null
+      "key": "weight_g",
+      "name": "机身重量",
+      "group": "body",
+      "unit": "g",
+      "tier": "core"
     },
     {
-      "key": "wifi",
-      "name": "WLAN / Wi-Fi",
-      "group": "connectivity",
-      "unit": null
+      "key": "thickness_mm",
+      "name": "机身厚度",
+      "group": "body",
+      "unit": "mm",
+      "tier": "core"
     },
     {
-      "key": "bluetooth",
-      "name": "蓝牙",
-      "group": "connectivity",
-      "unit": null
+      "key": "biometrics",
+      "name": "生物识别",
+      "group": "sensor",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "ip_rating",
+      "name": "防尘防水",
+      "group": "body",
+      "unit": null,
+      "tier": "core"
     },
     {
       "key": "nfc",
       "name": "NFC",
       "group": "connectivity",
-      "unit": null
+      "unit": null,
+      "tier": "core"
     },
     {
       "key": "usb",
       "name": "数据接口",
       "group": "connectivity",
-      "unit": null
+      "unit": null,
+      "tier": "core"
+    }
+  ],
+  "fields": [
+    {
+      "key": "release_date",
+      "name": "发布时间",
+      "group": "identity",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "soc",
+      "name": "处理器芯片",
+      "group": "performance",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "os",
+      "name": "操作系统",
+      "group": "system",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "size_inch",
+      "name": "屏幕尺寸",
+      "group": "display",
+      "unit": "inch",
+      "tier": "core"
+    },
+    {
+      "key": "panel_type",
+      "name": "屏幕材质",
+      "group": "display",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "resolution",
+      "name": "屏幕分辨率",
+      "group": "display",
+      "unit": "px",
+      "tier": "core"
+    },
+    {
+      "key": "refresh_rate",
+      "name": "最高刷新率",
+      "group": "display",
+      "unit": "Hz",
+      "tier": "core"
+    },
+    {
+      "key": "battery_mah",
+      "name": "电池容量",
+      "group": "battery",
+      "unit": "mAh",
+      "tier": "core"
+    },
+    {
+      "key": "wired_w",
+      "name": "有线快充",
+      "group": "battery",
+      "unit": "W",
+      "tier": "core"
+    },
+    {
+      "key": "wireless_w",
+      "name": "无线快充",
+      "group": "battery",
+      "unit": "W",
+      "tier": "core"
+    },
+    {
+      "key": "rear_main_mp",
+      "name": "后置主摄",
+      "group": "camera",
+      "unit": "MP",
+      "tier": "core"
+    },
+    {
+      "key": "rear_ultrawide_mp",
+      "name": "后置超广角",
+      "group": "camera",
+      "unit": "MP",
+      "tier": "core"
+    },
+    {
+      "key": "rear_tele_mp",
+      "name": "后置长焦",
+      "group": "camera",
+      "unit": "MP",
+      "tier": "core"
+    },
+    {
+      "key": "front_mp",
+      "name": "前置镜头",
+      "group": "camera",
+      "unit": "MP",
+      "tier": "core"
+    },
+    {
+      "key": "weight_g",
+      "name": "机身重量",
+      "group": "body",
+      "unit": "g",
+      "tier": "core"
+    },
+    {
+      "key": "thickness_mm",
+      "name": "机身厚度",
+      "group": "body",
+      "unit": "mm",
+      "tier": "core"
+    },
+    {
+      "key": "biometrics",
+      "name": "生物识别",
+      "group": "sensor",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "ip_rating",
+      "name": "防尘防水",
+      "group": "body",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "nfc",
+      "name": "NFC",
+      "group": "connectivity",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "usb",
+      "name": "数据接口",
+      "group": "connectivity",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "brand",
+      "name": "品牌",
+      "group": "identity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "model",
+      "name": "型号",
+      "group": "identity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "cert_model",
+      "name": "入网/3C 认证型号",
+      "group": "identity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "marketing_name",
+      "name": "产品名称",
+      "group": "identity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "colors",
+      "name": "配色",
+      "group": "identity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "height_mm",
+      "name": "长度",
+      "group": "body",
+      "unit": "mm",
+      "tier": "extra"
+    },
+    {
+      "key": "width_mm",
+      "name": "宽度",
+      "group": "body",
+      "unit": "mm",
+      "tier": "extra"
+    },
+    {
+      "key": "frame_material",
+      "name": "中框材质",
+      "group": "body",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "back_material",
+      "name": "后盖材质",
+      "group": "body",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "touch_sampling",
+      "name": "触控采样率",
+      "group": "display",
+      "unit": "Hz",
+      "tier": "extra"
+    },
+    {
+      "key": "brightness_nits",
+      "name": "峰值亮度",
+      "group": "display",
+      "unit": "nits",
+      "tier": "extra"
+    },
+    {
+      "key": "hdr",
+      "name": "HDR 显示",
+      "group": "display",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "color_depth",
+      "name": "屏幕色彩",
+      "group": "display",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "gamut",
+      "name": "色域",
+      "group": "display",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "ppi",
+      "name": "像素密度",
+      "group": "display",
+      "unit": "ppi",
+      "tier": "extra"
+    },
+    {
+      "key": "screen_to_body",
+      "name": "屏占比",
+      "group": "display",
+      "unit": "%",
+      "tier": "extra"
+    },
+    {
+      "key": "glass",
+      "name": "盖板玻璃",
+      "group": "display",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "dimming_mode",
+      "name": "调光方式",
+      "group": "display",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "pwm_hz",
+      "name": "PWM 频率",
+      "group": "display",
+      "unit": "Hz",
+      "tier": "extra"
+    },
+    {
+      "key": "eye_care",
+      "name": "护眼特性",
+      "group": "display",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "display_features",
+      "name": "显示特性",
+      "group": "display",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "cpu_cores",
+      "name": "CPU 架构/核心",
+      "group": "performance",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "gpu",
+      "name": "GPU",
+      "group": "performance",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "process_nm",
+      "name": "工艺制程",
+      "group": "performance",
+      "unit": "nm",
+      "tier": "extra"
+    },
+    {
+      "key": "cooling",
+      "name": "散热系统",
+      "group": "performance",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "ram_options",
+      "name": "运行内存",
+      "group": "memory",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "ram_type",
+      "name": "内存规格",
+      "group": "memory",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "rom_options",
+      "name": "机身存储",
+      "group": "memory",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "rom_type",
+      "name": "闪存规格",
+      "group": "memory",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "storage_card",
+      "name": "存储卡扩展",
+      "group": "memory",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "otg",
+      "name": "OTG",
+      "group": "memory",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "rear_aperture",
+      "name": "主摄光圈",
+      "group": "camera",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "rear_ois",
+      "name": "光学防抖",
+      "group": "camera",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "rear_tele_focal",
+      "name": "长焦等效焦距",
+      "group": "camera",
+      "unit": "mm",
+      "tier": "extra"
+    },
+    {
+      "key": "rear_macro",
+      "name": "微距",
+      "group": "camera",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "rear_video_max",
+      "name": "最高录像规格",
+      "group": "camera",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "rear_slowmo",
+      "name": "慢动作",
+      "group": "camera",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "rear_flash",
+      "name": "闪光灯",
+      "group": "camera",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "front_aperture",
+      "name": "前摄光圈",
+      "group": "camera",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "front_video",
+      "name": "前置视频",
+      "group": "camera",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "reverse_w",
+      "name": "反向充电",
+      "group": "battery",
+      "unit": "W",
+      "tier": "extra"
+    },
+    {
+      "key": "charge_time",
+      "name": "充电时间",
+      "group": "battery",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "battery_type",
+      "name": "电池类型",
+      "group": "battery",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "network",
+      "name": "网络制式",
+      "group": "connectivity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "sim",
+      "name": "SIM 卡",
+      "group": "connectivity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "wifi",
+      "name": "WLAN / Wi-Fi",
+      "group": "connectivity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "bluetooth",
+      "name": "蓝牙",
+      "group": "connectivity",
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "gps",
       "name": "卫星定位",
       "group": "connectivity",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "infrared",
       "name": "红外遥控",
       "group": "connectivity",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "satellite",
       "name": "卫星通信",
       "group": "connectivity",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "speakers",
       "name": "扬声器",
       "group": "audio",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "audio_codec",
       "name": "音频解码",
       "group": "audio",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "mic",
       "name": "麦克风",
       "group": "audio",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "fingerprint",
       "name": "指纹识别",
       "group": "sensor",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "face",
       "name": "人脸识别",
       "group": "sensor",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "gyro",
       "name": "陀螺仪/重力",
       "group": "sensor",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "compass",
       "name": "指南针",
       "group": "sensor",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "proximity",
       "name": "接近传感",
       "group": "sensor",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "light_sensor",
       "name": "环境光传感",
       "group": "sensor",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "barometer",
       "name": "气压计",
       "group": "sensor",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "vibrator",
       "name": "振动马达",
       "group": "sensor",
-      "unit": null
-    },
-    {
-      "key": "os",
-      "name": "出厂系统",
-      "group": "system",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "ui",
       "name": "系统界面",
       "group": "system",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     },
     {
       "key": "box_items",
       "name": "包装清单",
       "group": "package",
-      "unit": null
+      "unit": null,
+      "tier": "extra"
     }
   ],
   "field_notes": {

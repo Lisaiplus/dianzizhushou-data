@@ -1,45 +1,45 @@
 {
-  "app" : "电子助手",
-  "categories" : [
+  "app": "电子助手",
+  "version": "2026.12.08.2155",
+  "generated_at": "2026-12-08T21:55:49+08:00",
+  "categories": [
     {
-      "brands_count" : 10,
-      "count" : 486,
-      "id" : "phone",
-      "name" : "智能手机",
-      "schema_version" : "2.0.0",
-      "short" : "手机",
-      "status" : "active",
-      "version" : "2026.12.08.2144"
+      "id": "phone",
+      "name": "智能手机",
+      "short": "手机",
+      "count": 485,
+      "brands_count": 10,
+      "version": "2026.12.08.2155",
+      "schema_version": "2.0.0",
+      "status": "active"
     },
     {
-      "count" : 0,
-      "id" : "tablet",
-      "name" : "平板电脑",
-      "short" : "平板",
-      "status" : "planned"
+      "id": "tablet",
+      "name": "平板电脑",
+      "short": "平板",
+      "count": 0,
+      "status": "planned"
     },
     {
-      "count" : 0,
-      "id" : "audio",
-      "name" : "无线耳机",
-      "short" : "耳机",
-      "status" : "planned"
+      "id": "audio",
+      "name": "无线耳机",
+      "short": "耳机",
+      "count": 0,
+      "status": "planned"
     },
     {
-      "count" : 0,
-      "id" : "watch",
-      "name" : "智能手表",
-      "short" : "手表",
-      "status" : "planned"
+      "id": "watch",
+      "name": "智能手表",
+      "short": "手表",
+      "count": 0,
+      "status": "planned"
     },
     {
-      "count" : 0,
-      "id" : "laptop",
-      "name" : "笔记本电脑",
-      "short" : "电脑",
-      "status" : "planned"
+      "id": "laptop",
+      "name": "笔记本电脑",
+      "short": "电脑",
+      "count": 0,
+      "status": "planned"
     }
-  ],
-  "generated_at" : "2026-12-08T21:44:37+08:00",
-  "version" : "2026.12.08.2144"
+  ]
 }

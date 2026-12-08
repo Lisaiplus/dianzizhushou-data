@@ -1,7 +1,7 @@
 {
   "app": "电子助手",
-  "version": "2026.12.08.2259",
-  "generated_at": "2026-12-08T22:59:52+08:00",
+  "version": "2026.12.08.2324",
+  "generated_at": "2026-12-08T23:24:27+08:00",
   "categories": [
     {
       "id": "phone",
@@ -9,7 +9,7 @@
       "short": "手机",
       "count": 485,
       "brands_count": 10,
-      "version": "2026.12.08.2259",
+      "version": "2026.12.08.2324",
       "schema_version": "2.0.0",
       "status": "active"
     },

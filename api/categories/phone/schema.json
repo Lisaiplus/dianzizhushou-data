@@ -64,6 +64,20 @@
       "tier": "core"
     },
     {
+      "key": "price_configs",
+      "name": "版本与价格",
+      "group": "identity",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "colors",
+      "name": "官方配色",
+      "group": "identity",
+      "unit": null,
+      "tier": "core"
+    },
+    {
       "key": "soc",
       "name": "处理器芯片",
       "group": "performance",
@@ -201,6 +215,20 @@
     {
       "key": "release_date",
       "name": "发布时间",
+      "group": "identity",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "price_configs",
+      "name": "版本与价格",
+      "group": "identity",
+      "unit": null,
+      "tier": "core"
+    },
+    {
+      "key": "colors",
+      "name": "官方配色",
       "group": "identity",
       "unit": null,
       "tier": "core"
@@ -362,13 +390,6 @@
     {
       "key": "marketing_name",
       "name": "产品名称",
-      "group": "identity",
-      "unit": null,
-      "tier": "extra"
-    },
-    {
-      "key": "colors",
-      "name": "配色",
       "group": "identity",
       "unit": null,
       "tier": "extra"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:59:53+08:00",
+  "generated_at": "2026-12-08T23:24:27+08:00",
   "total_items": 485,
   "total_brands": 10,
   "core_fields": [
@@ -106,7 +106,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 40.4
+      "avg_fields": 42.3
     },
     {
       "brand": "OPPO",
@@ -161,7 +161,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 41.0
+      "avg_fields": 42.6
     },
     {
       "brand": "华为",
@@ -216,7 +216,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 34.0
+      "avg_fields": 35.9
     },
     {
       "brand": "苹果",
@@ -271,7 +271,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 38.2
+      "avg_fields": 39.2
     },
     {
       "brand": "vivo",
@@ -326,7 +326,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 47.3
+      "avg_fields": 48.3
     },
     {
       "brand": "红米",
@@ -381,7 +381,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 32.2
+      "avg_fields": 34.0
     },
     {
       "brand": "一加",
@@ -436,7 +436,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 47.4
+      "avg_fields": 48.4
     },
     {
       "brand": "小米",
@@ -491,7 +491,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 32.8
+      "avg_fields": 34.1
     },
     {
       "brand": "realme",
@@ -546,7 +546,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 35.1
+      "avg_fields": 37.0
     },
     {
       "brand": "iQOO",
@@ -601,7 +601,7 @@
           "pct": 100.0
         }
       },
-      "avg_fields": 47.5
+      "avg_fields": 48.5
     }
   ],
   "summary": {

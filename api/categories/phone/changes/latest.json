@@ -1,210 +1,24 @@
 {
   "category": "phone",
-  "version": "2026.12.08.2346",
-  "generated_at": "2026-12-08T23:46:02+08:00",
-  "count": 13,
+  "version": "2026.12.08.2349",
+  "generated_at": "2026-12-08T23:49:11+08:00",
+  "count": 1,
   "events": [
     {
-      "id": "oppo-a1",
-      "brand": "OPPO",
-      "model": "A1",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price.from_cny",
-          "old": 1000,
-          "new": 1799
-        }
-      ]
-    },
-    {
-      "id": "oppo-a5",
-      "brand": "OPPO",
-      "model": "A5",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price.from_cny",
-          "old": 999,
-          "new": 1299
-        }
-      ]
-    },
-    {
-      "id": "oppo-reno16",
-      "brand": "OPPO",
-      "model": "Reno16",
-      "at": "2026-12-08T23:46:02+08:00",
+      "id": "honor-honor-win-turbo2",
+      "brand": "荣耀",
+      "model": "荣耀WIN Turbo2",
+      "at": "2026-12-08T23:49:11+08:00",
       "diffs": [
         {
           "field": "price_configs",
-          "old": "共 5 个配置：12GB+256GB ¥3899 / 16GB+256GB ¥3899 / 12GB+512GB ¥4399 / 16GB+512GB ¥4699 / 16GB+1TB ¥4899",
-          "new": "共 5 个配置：12GB+256GB ¥3499 / 16GB+256GB ¥3899 / 12GB+512GB ¥3999 / 16GB+512GB ¥4299 / 16GB+1TB ¥4899"
+          "old": "共 5 个配置：8GB+256GB ¥3199 / 12GB+256GB ¥3499 / 16GB+256GB ¥3899 / 12GB+512GB ¥4199 / 16GB+512GB ¥4499",
+          "new": "共 5 个配置：8GB+256GB ¥3499 / 12GB+256GB ¥3799 / 16GB+256GB ¥4199 / 12GB+512GB ¥4499 / 16GB+512GB ¥4799"
         },
         {
           "field": "price.from_cny",
-          "old": 3899,
+          "old": 3199,
           "new": 3499
-        }
-      ]
-    },
-    {
-      "id": "oneplus-16",
-      "brand": "一加",
-      "model": "16",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price_configs",
-          "old": "共 4 个配置：12GB+256GB ¥5699 / 12GB+512GB ¥6799 / 16GB+512GB ¥7499 / 16GB+1TB ¥8499",
-          "new": "共 4 个配置：12GB+256GB ¥5999 / 12GB+512GB ¥6799 / 16GB+512GB ¥7499 / 16GB+1TB ¥8499"
-        },
-        {
-          "field": "price.from_cny",
-          "old": 5699,
-          "new": 5999
-        }
-      ]
-    },
-    {
-      "id": "oneplus-turbo-6",
-      "brand": "一加",
-      "model": "Turbo 6",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price_configs",
-          "old": "共 4 个配置：12GB+256GB ¥2099 / 16GB+256GB ¥2399 / 12GB+512GB ¥2599 / 16GB+512GB ¥2899",
-          "new": "共 4 个配置：12GB+256GB ¥2299 / 16GB+256GB ¥2599 / 12GB+512GB ¥2799 / 16GB+512GB ¥3099"
-        },
-        {
-          "field": "price.from_cny",
-          "old": 2099,
-          "new": 2299
-        }
-      ]
-    },
-    {
-      "id": "huawei-pura90-pro",
-      "brand": "华为",
-      "model": "HUAWEI Pura 90 Pro",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price_configs",
-          "old": "共 2 个配置：12GB+512GB ¥5999 / 16GB+512GB ¥6499",
-          "new": "共 3 个配置：12GB+256GB ¥5499 / 12GB+512GB ¥5999 / 16GB+512GB ¥6499"
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-17-ultra",
-      "brand": "小米",
-      "model": "Xiaomi 17 Ultra",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price_configs",
-          "old": "共 3 个配置：12GB+512GB ¥6499 / 16GB+512GB ¥7499 / 16GB+1TB ¥8499",
-          "new": "共 3 个配置：12GB+512GB ¥6999 / 16GB+512GB ¥7499 / 16GB+1TB ¥8499"
-        },
-        {
-          "field": "price.from_cny",
-          "old": 6499,
-          "new": 6999
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-18-fold",
-      "brand": "小米",
-      "model": "Xiaomi 18 Fold",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price_configs",
-          "old": "共 4 个配置：12GB+256GB ¥11999 / 12GB+512GB ¥12999 / 16GB+512GB ¥13999 / 16GB+1TB ¥15999",
-          "new": "共 4 个配置：12GB+256GB ¥10999 / 12GB+512GB ¥11999 / 16GB+512GB ¥12999 / 16GB+1TB ¥14999"
-        },
-        {
-          "field": "price.from_cny",
-          "old": 11999,
-          "new": 10999
-        }
-      ]
-    },
-    {
-      "id": "apple-iphone-17",
-      "brand": "苹果",
-      "model": "iPhone 17",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price_configs",
-          "old": "共 2 个配置：256GB ¥6799 / 512GB ¥8799",
-          "new": "共 2 个配置：256GB ¥5999 / 512GB ¥7999"
-        },
-        {
-          "field": "price.from_cny",
-          "old": 6799,
-          "new": 5999
-        }
-      ]
-    },
-    {
-      "id": "apple-iphone-17e",
-      "brand": "苹果",
-      "model": "iPhone 17e",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price_configs",
-          "old": "共 2 个配置：256GB ¥5299 / 512GB ¥7299",
-          "new": "共 2 个配置：256GB ¥4499 / 512GB ¥6499"
-        },
-        {
-          "field": "price.from_cny",
-          "old": 5299,
-          "new": 4499
-        }
-      ]
-    },
-    {
-      "id": "honor-honor-700",
-      "brand": "荣耀",
-      "model": "荣耀700",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price.from_cny",
-          "old": 3699,
-          "new": 3999
-        }
-      ]
-    },
-    {
-      "id": "honor-honor-win-rt2",
-      "brand": "荣耀",
-      "model": "荣耀WIN RT2",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price.from_cny",
-          "old": 3299,
-          "new": 4499
-        }
-      ]
-    },
-    {
-      "id": "honor-honor-win2",
-      "brand": "荣耀",
-      "model": "荣耀WIN2",
-      "at": "2026-12-08T23:46:02+08:00",
-      "diffs": [
-        {
-          "field": "price.from_cny",
-          "old": 4999,
-          "new": 5499
         }
       ]
     }

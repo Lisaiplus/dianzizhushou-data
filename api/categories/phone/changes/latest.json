@@ -1,19 +1,19 @@
 {
   "category": "phone",
-  "version": "2026.12.09.1224",
-  "generated_at": "2026-12-09T12:24:20+08:00",
-  "count": 87,
+  "version": "2026.12.09.1233",
+  "generated_at": "2026-12-09T12:33:45+08:00",
+  "count": 73,
   "events": [
     {
       "id": "iqoo-iqoo10pro",
       "brand": "iQOO",
       "model": "10 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 200,
-          "new": 50
+          "field": "biometrics",
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
         }
       ]
     },
@@ -21,155 +21,61 @@
       "id": "iqoo-iqoo11pro",
       "brand": "iQOO",
       "model": "11 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 200,
-          "new": 50
+          "field": "biometrics",
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
         }
       ]
     },
     {
-      "id": "iqoo-iqoo12pro",
-      "brand": "iQOO",
-      "model": "12 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 120,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "iqoo-iqoo15",
-      "brand": "iQOO",
-      "model": "15",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "iqoo-iqoo15edition",
-      "brand": "iQOO",
-      "model": "15 王者荣耀十周年典藏版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "iqoo-iqoo15ultra",
-      "brand": "iQOO",
-      "model": "15 Ultra",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "iqoo-iqoo16",
-      "brand": "iQOO",
-      "model": "16",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-n",
+      "id": "oppo-a1-energy-edition-5g",
       "brand": "OPPO",
-      "model": "Find N",
-      "at": "2026-12-09T12:24:20+08:00",
+      "model": "A1 活力版 5G",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 33,
-          "new": 15
+          "field": "release_date",
+          "old": "2023-05-21",
+          "new": "2023-05"
         }
       ]
     },
     {
-      "id": "oppo-find-n5-satellite",
+      "id": "oppo-a1",
       "brand": "OPPO",
-      "model": "Find N5 卫星通信版",
-      "at": "2026-12-09T12:24:20+08:00",
+      "model": "A1",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
+          "field": "price_configs",
+          "old": "共 2 个配置：8GB+256GB ¥1799 / 12GB+256GB ¥1999",
+          "new": "共 2 个配置（8GB+256GB / 12GB+256GB，暂无公开报价）"
+        },
+        {
+          "field": "release_date",
+          "old": "2018-04-01",
+          "new": "2023-04-20"
         }
       ]
     },
     {
-      "id": "oppo-find-n5",
+      "id": "oppo-a5",
       "brand": "OPPO",
-      "model": "Find N5",
-      "at": "2026-12-09T12:24:20+08:00",
+      "model": "A5",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-n6-satellite",
-      "brand": "OPPO",
-      "model": "Find N6 卫星通信版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
+          "field": "price_configs",
+          "old": "共 4 个配置：8GB+128GB ¥1299 / 8GB+256GB ¥1499 / 12GB+256GB ¥1799 / 12GB+512GB ¥1999",
+          "new": "共 4 个配置（8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB，暂无公开报价）"
+        },
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-n6",
-      "brand": "OPPO",
-      "model": "Find N6",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x10-e",
-      "brand": "OPPO",
-      "model": "Find X10 E",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
+          "field": "release_date",
+          "old": "2018-07-05",
+          "new": "2025-03-18"
         }
       ]
     },
@@ -177,194 +83,17 @@
       "id": "oppo-find-x10-pro-max",
       "brand": "OPPO",
       "model": "Find X10 Pro Max",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x10",
-      "brand": "OPPO",
-      "model": "Find X10",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
+          "field": "biometrics",
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        },
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x3-pro-lensman",
-      "brand": "OPPO",
-      "model": "Find X3 Pro 摄影师版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 65,
-          "new": 30
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x3-pro-mars",
-      "brand": "OPPO",
-      "model": "Find X3 Pro 火星探索版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 65,
-          "new": 30
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x3-series",
-      "brand": "OPPO",
-      "model": "Find X3 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 65,
-          "new": 30
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x3",
-      "brand": "OPPO",
-      "model": "Find X3",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 65,
-          "new": 30
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x5-pro-dimensity",
-      "brand": "OPPO",
-      "model": "Find X5 Pro 天玑版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x5-pro",
-      "brand": "OPPO",
-      "model": "Find X5 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x5",
-      "brand": "OPPO",
-      "model": "Find X5",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 30
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x6-pro",
-      "brand": "OPPO",
-      "model": "Find X6 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x7-ultra-satellite",
-      "brand": "OPPO",
-      "model": "Find X7 Ultra 卫星通信版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x7-ultra",
-      "brand": "OPPO",
-      "model": "Find X7 Ultra",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x8-pro-satellite",
-      "brand": "OPPO",
-      "model": "Find X8 Pro 卫星通信版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x8-pro",
-      "brand": "OPPO",
-      "model": "Find X8 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x8-ultra-satellite",
-      "brand": "OPPO",
-      "model": "Find X8 Ultra 卫星通信版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
+          "field": "refresh_rate",
+          "old": 120,
+          "new": 144
         }
       ]
     },
@@ -372,51 +101,17 @@
       "id": "oppo-find-x8-ultra",
       "brand": "OPPO",
       "model": "Find X8 Ultra",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x8",
-      "brand": "OPPO",
-      "model": "Find X8",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
+          "field": "biometrics",
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        },
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x8s-plus",
-      "brand": "OPPO",
-      "model": "Find X8s+",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x8s",
-      "brand": "OPPO",
-      "model": "Find X8s",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
+          "field": "ip_rating",
+          "old": "IP68",
+          "new": "IP68 / IP69"
         }
       ]
     },
@@ -424,12 +119,12 @@
       "id": "oppo-find-x9-pro-satellite",
       "brand": "OPPO",
       "model": "Find X9 Pro 卫星通信版",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
+          "field": "biometrics",
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
         }
       ]
     },
@@ -437,12 +132,17 @@
       "id": "oppo-find-x9-pro",
       "brand": "OPPO",
       "model": "Find X9 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
+          "field": "biometrics",
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        },
+        {
+          "field": "ip_rating",
+          "old": "IP66 / IP68 / IP69",
+          "new": "IP68 / IP69"
         }
       ]
     },
@@ -450,12 +150,12 @@
       "id": "oppo-find-x9-ultra-satellite",
       "brand": "OPPO",
       "model": "Find X9 Ultra 卫星通信版",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
+          "field": "biometrics",
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
         }
       ]
     },
@@ -463,25 +163,17 @@
       "id": "oppo-find-x9-ultra",
       "brand": "OPPO",
       "model": "Find X9 Ultra",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-find-x9",
-      "brand": "OPPO",
-      "model": "Find X9",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
+          "field": "biometrics",
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        },
         {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
+          "field": "ip_rating",
+          "old": "IP66 / IP68 / IP69",
+          "new": "IP68 / IP69"
         }
       ]
     },
@@ -489,116 +181,81 @@
       "id": "oppo-find-x9s-pro",
       "brand": "OPPO",
       "model": "Find X9s Pro 卫星通信版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-reno13-pro",
-      "brand": "OPPO",
-      "model": "Reno13 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-reno15-pro",
-      "brand": "OPPO",
-      "model": "Reno15 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "oppo-reno16-pro",
-      "brand": "OPPO",
-      "model": "Reno16 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "realme-realme-q2-pro",
-      "brand": "realme",
-      "model": "真我 Q2 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
           "field": "biometrics",
-          "old": "屏下指纹",
-          "new": "屏下光学指纹 + 人脸识别"
+          "old": "屏下光学指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        },
+        {
+          "field": "ip_rating",
+          "old": "IP66 / IP68 / IP69",
+          "new": "IP68 / IP69"
         }
       ]
     },
     {
-      "id": "vivo-s50promini",
-      "brand": "vivo",
-      "model": "S50 Pro mini",
-      "at": "2026-12-09T12:24:20+08:00",
+      "id": "oppo-reno14-pro",
+      "brand": "OPPO",
+      "model": "Reno14 Pro",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 90,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "vivo-x100pro",
-      "brand": "vivo",
-      "model": "X100 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
+          "field": "ip_rating",
+          "old": "IP66 / IP68 / IP69",
+          "new": "IP68 / IP69"
+        },
         {
           "field": "wireless_w",
-          "old": 100,
+          "old": "不支持",
           "new": 50
         }
       ]
     },
     {
-      "id": "vivo-x300pro",
-      "brand": "vivo",
-      "model": "X300 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "id": "realme-realme-13-pro",
+      "brand": "realme",
+      "model": "真我13 Pro",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 90,
-          "new": 40
+          "field": "release_date",
+          "old": "2024-09-03",
+          "new": "2024-08-22"
+        },
+        {
+          "field": "weight_g",
+          "old": 185,
+          "new": 188
+        },
+        {
+          "field": "wired_w",
+          "old": 80,
+          "new": 45
         }
       ]
     },
     {
-      "id": "vivo-x300s",
-      "brand": "vivo",
-      "model": "X300s",
-      "at": "2026-12-09T12:24:20+08:00",
+      "id": "realme-realme-15-t",
+      "brand": "realme",
+      "model": "真我15T",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 90,
-          "new": 40
+          "field": "release_date",
+          "old": "2025-09-16",
+          "new": "2025-09"
+        },
+        {
+          "field": "weight_g",
+          "old": 181,
+          "new": 182
+        },
+        {
+          "field": "wired_w",
+          "old": 80,
+          "new": 60
         }
       ]
     },
@@ -606,90 +263,12 @@
       "id": "vivo-x300ultra",
       "brand": "vivo",
       "model": "X300 Ultra",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "vivo-x500",
-      "brand": "vivo",
-      "model": "X500",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 90,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "vivo-x500pro",
-      "brand": "vivo",
-      "model": "X500 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 90,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "vivo-x500promax",
-      "brand": "vivo",
-      "model": "X500 Pro Max",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 90,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "vivo-x90pro",
-      "brand": "vivo",
-      "model": "X90 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 120,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "vivo-xfold6",
-      "brand": "vivo",
-      "model": "X Fold6",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "wireless_w",
-          "old": 80,
-          "new": 40
-        }
-      ]
-    },
-    {
-      "id": "oneplus-10-pro",
-      "brand": "一加",
-      "model": "10 Pro 5G",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "屏下光学指纹 + 人脸识别"
+          "field": "refresh_rate",
+          "old": 144,
+          "new": 120
         }
       ]
     },
@@ -697,12 +276,12 @@
       "id": "oneplus-11",
       "brand": "一加",
       "model": "11",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "屏下光学指纹 + 人脸识别"
+          "field": "wired_w",
+          "old": 33,
+          "new": 100
         }
       ]
     },
@@ -710,12 +289,12 @@
       "id": "oneplus-12",
       "brand": "一加",
       "model": "12",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "屏下光学指纹 + 人脸识别"
+          "field": "release_date",
+          "old": "2023-12-08",
+          "new": "2023-12-05"
         }
       ]
     },
@@ -723,38 +302,22 @@
       "id": "oneplus-13",
       "brand": "一加",
       "model": "13",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "oneplus-15",
-      "brand": "一加",
-      "model": "15",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
+          "field": "os",
+          "old": "ColorOS 15",
+          "new": "ColorOS"
+        },
         {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "oneplus-15t",
-      "brand": "一加",
-      "model": "15T",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
+          "field": "rear_main_mp",
+          "old": 50,
+          "new": 32
+        },
         {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
+          "field": "wireless_w",
+          "old": 10,
+          "new": 50
         }
       ]
     },
@@ -762,12 +325,12 @@
       "id": "oneplus-16",
       "brand": "一加",
       "model": "16",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
+          "field": "wireless_w",
+          "old": "不支持",
+          "new": 50
         }
       ]
     },
@@ -775,38 +338,246 @@
       "id": "oneplus-9-pro",
       "brand": "一加",
       "model": "OnePlus 9 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "屏下光学指纹 + 人脸识别"
+          "field": "wired_w",
+          "old": 50,
+          "new": 65
         }
       ]
     },
     {
-      "id": "oneplus-ace-3-pro",
+      "id": "oneplus-ace-6-ultra",
       "brand": "一加",
-      "model": "Ace 3 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "model": "Ace 6 至尊版",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
           "field": "biometrics",
           "old": "屏下指纹 + 人脸识别",
-          "new": "屏下光学指纹 + 人脸识别"
+          "new": "超声波屏下指纹 + 人脸识别"
         }
       ]
     },
     {
-      "id": "oneplus-ace-5",
+      "id": "oneplus-ace-6t",
       "brand": "一加",
-      "model": "Ace 5",
-      "at": "2026-12-09T12:24:20+08:00",
+      "model": "Ace 6T",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
           "field": "biometrics",
           "old": "屏下指纹 + 人脸识别",
-          "new": "屏下光学指纹 + 人脸识别"
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "oneplus-ace-7-pro",
+      "brand": "一加",
+      "model": "Ace 7 Pro",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "屏下指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "oneplus-ace-7",
+      "brand": "一加",
+      "model": "Ace 7",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "屏下指纹 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "huawei-changxiang-100",
+      "brand": "华为",
+      "model": "华为畅享 100",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "refresh_rate",
+          "old": 180,
+          "new": 90
+        }
+      ]
+    },
+    {
+      "id": "huawei-changxiang-70s",
+      "brand": "华为",
+      "model": "华为畅享 70S",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2024-05-31",
+          "new": "2024-05"
+        }
+      ]
+    },
+    {
+      "id": "huawei-changxiang-70x",
+      "brand": "华为",
+      "model": "华为畅享 70X",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-01-03",
+          "new": "2025-01"
+        }
+      ]
+    },
+    {
+      "id": "huawei-changxiang-80",
+      "brand": "华为",
+      "model": "华为畅享 80",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-04-25",
+          "new": "2025-04"
+        }
+      ]
+    },
+    {
+      "id": "huawei-mate-x7",
+      "brand": "华为",
+      "model": "HUAWEI Mate X7",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-11-25",
+          "new": "2025-11"
+        }
+      ]
+    },
+    {
+      "id": "huawei-mate-xts-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate XTs 非凡大师",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-09-04",
+          "new": "2025-09"
+        }
+      ]
+    },
+    {
+      "id": "huawei-mate70-pro-youxiangban",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70 Pro 优享版",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-03-05",
+          "new": "2025-03"
+        }
+      ]
+    },
+    {
+      "id": "huawei-nova14-huoliban",
+      "brand": "华为",
+      "model": "HUAWEI nova 14 活力版",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-10-17",
+          "new": "2025-06"
+        }
+      ]
+    },
+    {
+      "id": "huawei-nova15-pro",
+      "brand": "华为",
+      "model": "HUAWEI nova 15 Pro",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-12-22",
+          "new": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "huawei-nova15-ultra",
+      "brand": "华为",
+      "model": "HUAWEI nova 15 Ultra",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-12-22",
+          "new": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "huawei-nova15",
+      "brand": "华为",
+      "model": "HUAWEI nova 15",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2025-12-22",
+          "new": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "huawei-pura-x-max",
+      "brand": "华为",
+      "model": "HUAWEI Pura X Max",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2026-04-20",
+          "new": "2026-03"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-xiaomi-13-pro",
+      "brand": "小米",
+      "model": "Xiaomi 13 Pro",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wireless_w",
+          "old": "不支持",
+          "new": 50
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-xiaomi-13",
+      "brand": "小米",
+      "model": "Xiaomi 13",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wireless_w",
+          "old": "不支持",
+          "new": 50
         }
       ]
     },
@@ -814,29 +585,24 @@
       "id": "xiaomi-xiaomi-14-ultra",
       "brand": "小米",
       "model": "Xiaomi 14 Ultra",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "biometrics",
-          "old": "屏下光学指纹",
-          "new": "屏下光学指纹 + 人脸识别"
+          "field": "wireless_w",
+          "old": "不支持",
+          "new": 80
         }
       ]
     },
     {
-      "id": "xiaomi-xiaomi-15-pro",
+      "id": "xiaomi-xiaomi-14",
       "brand": "小米",
-      "model": "Xiaomi 15 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "model": "Xiaomi 14",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
           "field": "wireless_w",
-          "old": 90,
+          "old": "不支持",
           "new": 50
         }
       ]
@@ -845,71 +611,12 @@
       "id": "xiaomi-xiaomi-15-ultra",
       "brand": "小米",
       "model": "Xiaomi 15 Ultra",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
           "field": "wireless_w",
-          "old": 90,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-15",
-      "brand": "小米",
-      "model": "Xiaomi 15",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": 90,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-15s-pro",
-      "brand": "小米",
-      "model": "Xiaomi 15S Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": "不支持",
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-17-pro",
-      "brand": "小米",
-      "model": "Xiaomi 17 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
+          "old": 50,
+          "new": 80
         }
       ]
     },
@@ -917,296 +624,402 @@
       "id": "xiaomi-xiaomi-17-ultra",
       "brand": "小米",
       "model": "Xiaomi 17 Ultra",
-      "at": "2026-12-09T12:24:20+08:00",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": 90,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-17",
-      "brand": "小米",
-      "model": "Xiaomi 17",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-18-fold",
-      "brand": "小米",
-      "model": "Xiaomi 18 Fold",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "侧边指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": "不支持",
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-18-pro-max",
-      "brand": "小米",
-      "model": "Xiaomi 18 Pro Max",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下指纹 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
         {
           "field": "resolution",
           "old": "3200×1440",
-          "new": "2624×1208"
-        },
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
+          "new": "2608×1200"
         }
       ]
     },
     {
-      "id": "xiaomi-xiaomi-18-pro",
-      "brand": "小米",
-      "model": "Xiaomi 18 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
+      "id": "redmi-redmi-13c",
+      "brand": "红米",
+      "model": "Redmi 13C",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2023-12-30",
+          "new": "2023-11"
+        }
+      ]
+    },
+    {
+      "id": "redmi-redmi-note-13-pro",
+      "brand": "红米",
+      "model": "Redmi Note 13 Pro",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "resolution",
+          "old": "2400×1080",
+          "new": "2712×1220"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-changwan30-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30 Plus",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wired_w",
+          "old": 33,
+          "new": 22.5
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic3-pro-series",
+      "brand": "荣耀",
+      "model": "荣耀Magic3 Pro",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wired_w",
+          "old": 50,
+          "new": 66
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic7-rsr-porsche-design",
+      "brand": "荣耀",
+      "model": "荣耀Magic7 RSR 保时捷设计",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 3D 人脸识别",
+          "new": "超声波屏下指纹 + 3D 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic8-pro-air",
+      "brand": "荣耀",
+      "model": "荣耀Magic8 Pro Air",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic8-pro",
+      "brand": "荣耀",
+      "model": "荣耀Magic8 Pro",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 3D 人脸识别",
+          "new": "超声波屏下指纹 + 3D 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic8-rsr-porsche-design",
+      "brand": "荣耀",
+      "model": "荣耀Magic8 RSR 保时捷设计",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 3D 人脸识别",
+          "new": "超声波屏下指纹 + 3D 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic8",
+      "brand": "荣耀",
+      "model": "荣耀Magic8",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic9-pro-max",
+      "brand": "荣耀",
+      "model": "荣耀Magic9 Pro Max",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 3D 人脸识别",
+          "new": "超声波屏下指纹 + 3D 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic9-super-power",
+      "brand": "荣耀",
+      "model": "荣耀Magic9 超能版",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-magic9",
+      "brand": "荣耀",
+      "model": "荣耀Magic9",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-play11-plus",
+      "brand": "荣耀",
+      "model": "荣耀Play11 Plus",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "release_date",
+          "old": "2026-04",
+          "new": "2026-09"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-play6t",
+      "brand": "荣耀",
+      "model": "荣耀Play6T",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wired_w",
+          "old": 33,
+          "new": 22.5
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-play8t",
+      "brand": "荣耀",
+      "model": "荣耀Play8T",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wired_w",
+          "old": 35.2,
+          "new": 35
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-power2",
+      "brand": "荣耀",
+      "model": "荣耀Power2",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wired_w",
+          "old": 27,
+          "new": 80
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-robot-phone",
+      "brand": "荣耀",
+      "model": "荣耀Robot Phone",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-win-rt",
+      "brand": "荣耀",
+      "model": "荣耀WIN RT",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-win-rt2",
+      "brand": "荣耀",
+      "model": "荣耀WIN RT2",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "refresh_rate",
+          "old": 144,
+          "new": 185
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-win-turbo",
+      "brand": "荣耀",
+      "model": "荣耀WIN Turbo",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-win-turbo2",
+      "brand": "荣耀",
+      "model": "荣耀WIN Turbo2",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "refresh_rate",
+          "old": 144,
+          "new": 185
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-win",
+      "brand": "荣耀",
+      "model": "荣耀WIN",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "biometrics",
+          "old": "指纹识别 + 人脸识别",
+          "new": "超声波屏下指纹 + 人脸识别"
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-win2-depl",
+      "brand": "荣耀",
+      "model": "荣耀WIN2 三角洲行动职业赛事联名款",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "refresh_rate",
+          "old": 144,
+          "new": 185
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-win2",
+      "brand": "荣耀",
+      "model": "荣耀WIN2",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "refresh_rate",
+          "old": 144,
+          "new": 185
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-x40i",
+      "brand": "荣耀",
+      "model": "荣耀X40i",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "refresh_rate",
+          "old": 60,
+          "new": 90
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-x50-gt",
+      "brand": "荣耀",
+      "model": "荣耀X50 GT",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wired_w",
+          "old": 35.2,
+          "new": 35
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-x70",
+      "brand": "荣耀",
+      "model": "荣耀X70",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "weight_g",
+          "old": 256,
+          "new": 199
+        }
+      ]
+    },
+    {
+      "id": "honor-honor-x80-pro-max",
+      "brand": "荣耀",
+      "model": "荣耀X80 Pro Max",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wired_w",
+          "old": 27,
+          "new": 80
+        }
+      ]
+    },
+    {
+      "id": "honor-honorx30-max",
+      "brand": "荣耀",
+      "model": "荣耀X30 Max",
+      "at": "2026-12-09T12:33:45+08:00",
+      "diffs": [
+        {
+          "field": "wired_w",
+          "old": 33,
+          "new": 22.5
+        }
+      ]
+    },
+    {
+      "id": "oneplus-ace-6",
+      "brand": "一加",
+      "model": "Ace 6",
+      "at": "2026-12-09T12:33:45+08:00",
       "diffs": [
         {
           "field": "biometrics",
           "old": "屏下指纹 + 人脸识别",
           "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
-          "field": "resolution",
-          "old": "2670×1200",
-          "new": "2436×1120"
-        },
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-civi-4-pro",
-      "brand": "小米",
-      "model": "Xiaomi Civi 4 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下光学指纹",
-          "new": "屏下光学指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-civi-5-pro",
-      "brand": "小米",
-      "model": "Xiaomi Civi 5 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下光学指纹",
-          "new": "屏下光学指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "xiaomi-xiaomi-mix-fold-4",
-      "brand": "小米",
-      "model": "Xiaomi MIX Fold 4",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "侧边指纹",
-          "new": "侧边指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": 67,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-k70-ultra",
-      "brand": "红米",
-      "model": "Redmi K70 至尊版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "指纹识别 + 人脸识别",
-          "new": "屏下光学指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-k80-pro",
-      "brand": "红米",
-      "model": "REDMI K80 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "指纹识别 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": 120,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-k80-ultra",
-      "brand": "红米",
-      "model": "REDMI K80 至尊版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-k80",
-      "brand": "红米",
-      "model": "REDMI K80",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "指纹识别 + 人脸识别",
-          "new": "超声波屏下指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-k90-max",
-      "brand": "红米",
-      "model": "REDMI K90 Max",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-k90-pro-max",
-      "brand": "红米",
-      "model": "REDMI K90 Pro Max",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        },
-        {
-          "field": "wireless_w",
-          "old": 100,
-          "new": 50
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-k90-ultra",
-      "brand": "红米",
-      "model": "REDMI K90 至尊版",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-k90",
-      "brand": "红米",
-      "model": "REDMI K90",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "超声波屏下指纹",
-          "new": "超声波屏下指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-note-14-pro",
-      "brand": "红米",
-      "model": "Redmi Note 14 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下光学指纹",
-          "new": "屏下光学指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-turbo-4-pro",
-      "brand": "红米",
-      "model": "REDMI Turbo 4 Pro",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下光学指纹",
-          "new": "屏下光学指纹 + 人脸识别"
-        }
-      ]
-    },
-    {
-      "id": "redmi-redmi-turbo-4",
-      "brand": "红米",
-      "model": "REDMI Turbo 4",
-      "at": "2026-12-09T12:24:20+08:00",
-      "diffs": [
-        {
-          "field": "biometrics",
-          "old": "屏下光学指纹",
-          "new": "屏下光学指纹 + 人脸识别"
         }
       ]
     }

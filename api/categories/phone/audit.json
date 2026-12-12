@@ -1,23 +1,43 @@
 {
-  "generated_at": "2026-12-09T12:38:29+08:00",
-  "total_items": 485,
+  "generated_at": "2026-12-12T21:37:03+08:00",
+  "total_items": 491,
   "total_brands": 10,
   "core_fields": [
     {
+      "key": "release_date",
+      "name": "发布时间"
+    },
+    {
+      "key": "price_configs",
+      "name": "版本与价格"
+    },
+    {
+      "key": "colors",
+      "name": "官方配色"
+    },
+    {
       "key": "soc",
-      "name": "处理器"
+      "name": "处理器芯片"
+    },
+    {
+      "key": "os",
+      "name": "操作系统"
     },
     {
       "key": "size_inch",
       "name": "屏幕尺寸"
     },
     {
+      "key": "panel_type",
+      "name": "屏幕材质"
+    },
+    {
       "key": "resolution",
-      "name": "分辨率"
+      "name": "屏幕分辨率"
     },
     {
       "key": "refresh_rate",
-      "name": "刷新率"
+      "name": "最高刷新率"
     },
     {
       "key": "battery_mah",
@@ -29,27 +49,47 @@
     },
     {
       "key": "wireless_w",
-      "name": "无线充电"
+      "name": "无线快充"
     },
     {
       "key": "rear_main_mp",
       "name": "后置主摄"
     },
     {
+      "key": "rear_ultrawide_mp",
+      "name": "后置超广角"
+    },
+    {
       "key": "rear_tele_mp",
-      "name": "长焦"
+      "name": "后置长焦"
+    },
+    {
+      "key": "front_mp",
+      "name": "前置镜头"
     },
     {
       "key": "weight_g",
-      "name": "重量"
+      "name": "机身重量"
     },
     {
       "key": "thickness_mm",
-      "name": "厚度"
+      "name": "机身厚度"
     },
     {
-      "key": "release_date",
-      "name": "发布日期"
+      "key": "biometrics",
+      "name": "生物识别"
+    },
+    {
+      "key": "ip_rating",
+      "name": "防尘防水"
+    },
+    {
+      "key": "nfc",
+      "name": "NFC"
+    },
+    {
+      "key": "usb",
+      "name": "数据接口"
     }
   ],
   "brand_matrix": [
@@ -57,568 +97,2657 @@
       "brand": "荣耀",
       "count": 146,
       "fields": {
+        "release_date": {
+          "hit": 119,
+          "pct": 81.5,
+          "by_source": {
+            "中关村在线": 119
+          }
+        },
+        "price_configs": {
+          "hit": 121,
+          "pct": 82.9,
+          "by_source": {
+            "中关村在线": 121
+          }
+        },
+        "colors": {
+          "hit": 18,
+          "pct": 12.3,
+          "by_source": {
+            "官网原文派生": 18
+          }
+        },
         "soc": {
+          "hit": 138,
+          "pct": 94.5,
+          "by_source": {
+            "官网原文派生": 138
+          }
+        },
+        "os": {
           "hit": 146,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 146
+          }
         },
         "size_inch": {
+          "hit": 141,
+          "pct": 96.6,
+          "by_source": {
+            "官网原文": 130,
+            "官网原文派生": 11
+          }
+        },
+        "panel_type": {
           "hit": 146,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 146
+          }
         },
         "resolution": {
           "hit": 146,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 146
+          }
         },
         "refresh_rate": {
-          "hit": 146,
-          "pct": 100.0
+          "hit": 48,
+          "pct": 32.9,
+          "by_source": {
+            "官网原文派生": 46,
+            "官网原文补提取": 2
+          }
         },
         "battery_mah": {
           "hit": 146,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 146
+          }
         },
         "wired_w": {
-          "hit": 146,
-          "pct": 100.0
+          "hit": 115,
+          "pct": 78.8,
+          "by_source": {
+            "官网原文": 69,
+            "官网原文补提取": 38,
+            "官网原文派生": 8
+          }
         },
         "wireless_w": {
-          "hit": 146,
-          "pct": 100.0
+          "hit": 37,
+          "pct": 25.3,
+          "by_source": {
+            "官网原文派生": 37
+          }
         },
         "rear_main_mp": {
-          "hit": 146,
-          "pct": 100.0
+          "hit": 145,
+          "pct": 99.3,
+          "by_source": {
+            "官网原文": 145
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 76,
+          "pct": 52.1,
+          "by_source": {
+            "官网原文派生": 76
+          }
         },
         "rear_tele_mp": {
-          "hit": 146,
-          "pct": 100.0
+          "hit": 46,
+          "pct": 31.5,
+          "by_source": {
+            "官网原文派生": 46
+          }
+        },
+        "front_mp": {
+          "hit": 144,
+          "pct": 98.6,
+          "by_source": {
+            "官网原文": 144
+          }
         },
         "weight_g": {
           "hit": 146,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 146
+          }
         },
         "thickness_mm": {
           "hit": 146,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 146
+          }
         },
-        "release_date": {
-          "hit": 146,
-          "pct": 100.0
+        "biometrics": {
+          "hit": 145,
+          "pct": 99.3,
+          "by_source": {
+            "官网原文补提取": 138,
+            "官网原文派生": 7
+          }
+        },
+        "ip_rating": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
+        },
+        "nfc": {
+          "hit": 76,
+          "pct": 52.1,
+          "by_source": {
+            "官网原文派生": 76
+          }
+        },
+        "usb": {
+          "hit": 145,
+          "pct": 99.3,
+          "by_source": {
+            "官网原文派生": 145
+          }
         }
       },
-      "avg_fields": 42.3
+      "avg_fields": 36.2,
+      "avg_core": 16.4
     },
     {
       "brand": "OPPO",
-      "count": 122,
+      "count": 123,
       "fields": {
+        "release_date": {
+          "hit": 99,
+          "pct": 80.5,
+          "by_source": {
+            "中关村在线": 99
+          }
+        },
+        "price_configs": {
+          "hit": 103,
+          "pct": 83.7,
+          "by_source": {
+            "中关村在线": 103
+          }
+        },
+        "colors": {
+          "hit": 48,
+          "pct": 39.0,
+          "by_source": {
+            "官网原文派生": 48
+          }
+        },
         "soc": {
+          "hit": 115,
+          "pct": 93.5,
+          "by_source": {
+            "官网原文派生": 115
+          }
+        },
+        "os": {
           "hit": 122,
-          "pct": 100.0
+          "pct": 99.2,
+          "by_source": {
+            "官网原文派生": 122
+          }
         },
         "size_inch": {
           "hit": 122,
-          "pct": 100.0
+          "pct": 99.2,
+          "by_source": {
+            "官网原文": 113,
+            "官网原文派生": 9
+          }
+        },
+        "panel_type": {
+          "hit": 69,
+          "pct": 56.1,
+          "by_source": {
+            "官网原文派生": 69
+          }
         },
         "resolution": {
-          "hit": 122,
-          "pct": 100.0
+          "hit": 123,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 123
+          }
         },
         "refresh_rate": {
-          "hit": 122,
-          "pct": 100.0
+          "hit": 121,
+          "pct": 98.4,
+          "by_source": {
+            "官网原文补提取": 55,
+            "官网原文派生": 66
+          }
         },
         "battery_mah": {
-          "hit": 122,
-          "pct": 100.0
+          "hit": 123,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 123
+          }
         },
         "wired_w": {
-          "hit": 122,
-          "pct": 100.0
+          "hit": 123,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 123
+          }
         },
         "wireless_w": {
-          "hit": 122,
-          "pct": 100.0
+          "hit": 34,
+          "pct": 27.6,
+          "by_source": {
+            "官网原文派生": 34
+          }
         },
         "rear_main_mp": {
-          "hit": 122,
-          "pct": 100.0
+          "hit": 123,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 123
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 69,
+          "pct": 56.1,
+          "by_source": {
+            "官网原文派生": 69
+          }
         },
         "rear_tele_mp": {
-          "hit": 122,
-          "pct": 100.0
+          "hit": 49,
+          "pct": 39.8,
+          "by_source": {
+            "官网原文派生": 49
+          }
+        },
+        "front_mp": {
+          "hit": 123,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 123
+          }
         },
         "weight_g": {
           "hit": 122,
-          "pct": 100.0
+          "pct": 99.2,
+          "by_source": {
+            "官网原文": 122
+          }
         },
         "thickness_mm": {
           "hit": 122,
-          "pct": 100.0
+          "pct": 99.2,
+          "by_source": {
+            "官网原文": 122
+          }
         },
-        "release_date": {
-          "hit": 122,
-          "pct": 100.0
+        "biometrics": {
+          "hit": 123,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 121,
+            "官网原文派生": 2
+          }
+        },
+        "ip_rating": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
+        },
+        "nfc": {
+          "hit": 84,
+          "pct": 68.3,
+          "by_source": {
+            "官网原文派生": 84
+          }
+        },
+        "usb": {
+          "hit": 123,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 123
+          }
         }
       },
-      "avg_fields": 42.6
+      "avg_fields": 38.7,
+      "avg_core": 17.4
     },
     {
       "brand": "华为",
       "count": 57,
       "fields": {
+        "release_date": {
+          "hit": 49,
+          "pct": 86.0,
+          "by_source": {
+            "中关村在线": 49
+          }
+        },
+        "price_configs": {
+          "hit": 53,
+          "pct": 93.0,
+          "by_source": {
+            "官网原文": 40,
+            "中关村在线": 13
+          }
+        },
+        "colors": {
+          "hit": 10,
+          "pct": 17.5,
+          "by_source": {
+            "官网原文派生": 9,
+            "官网原文": 1
+          }
+        },
         "soc": {
-          "hit": 57,
-          "pct": 100.0
+          "hit": 34,
+          "pct": 59.6,
+          "by_source": {
+            "官网原文派生": 33,
+            "官网原文补提取": 1
+          }
+        },
+        "os": {
+          "hit": 54,
+          "pct": 94.7,
+          "by_source": {
+            "官网原文派生": 54
+          }
         },
         "size_inch": {
+          "hit": 56,
+          "pct": 98.2,
+          "by_source": {
+            "官网原文": 48,
+            "官网原文派生": 4,
+            "官网原文补提取": 4
+          }
+        },
+        "panel_type": {
           "hit": 57,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 53,
+            "官网原文补提取": 4
+          }
         },
         "resolution": {
           "hit": 57,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 53,
+            "官网原文补提取": 4
+          }
         },
         "refresh_rate": {
-          "hit": 57,
-          "pct": 100.0
+          "hit": 56,
+          "pct": 98.2,
+          "by_source": {
+            "官网原文派生": 52,
+            "官网原文补提取": 4
+          }
         },
         "battery_mah": {
           "hit": 57,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 56,
+            "官网原文派生": 1
+          }
         },
         "wired_w": {
-          "hit": 57,
-          "pct": 100.0
+          "hit": 56,
+          "pct": 98.2,
+          "by_source": {
+            "官网原文": 38,
+            "官网原文补提取": 3,
+            "官网原文派生": 15
+          }
         },
         "wireless_w": {
-          "hit": 57,
-          "pct": 100.0
+          "hit": 36,
+          "pct": 63.2,
+          "by_source": {
+            "官网原文派生": 36
+          }
         },
         "rear_main_mp": {
-          "hit": 57,
-          "pct": 100.0
+          "hit": 51,
+          "pct": 89.5,
+          "by_source": {
+            "官网原文": 49,
+            "官网原文补提取": 2
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 41,
+          "pct": 71.9,
+          "by_source": {
+            "官网原文派生": 39,
+            "官网原文补提取": 2
+          }
         },
         "rear_tele_mp": {
-          "hit": 57,
-          "pct": 100.0
+          "hit": 43,
+          "pct": 75.4,
+          "by_source": {
+            "官网原文派生": 41,
+            "官网原文补提取": 2
+          }
+        },
+        "front_mp": {
+          "hit": 56,
+          "pct": 98.2,
+          "by_source": {
+            "官网原文": 44,
+            "官网原文补提取": 12
+          }
         },
         "weight_g": {
           "hit": 57,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 57
+          }
         },
         "thickness_mm": {
-          "hit": 57,
-          "pct": 100.0
+          "hit": 54,
+          "pct": 94.7,
+          "by_source": {
+            "官网原文": 52,
+            "官网原文补提取": 2
+          }
         },
-        "release_date": {
+        "biometrics": {
           "hit": 57,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 57
+          }
+        },
+        "ip_rating": {
+          "hit": 41,
+          "pct": 71.9,
+          "by_source": {
+            "官网原文派生": 41
+          }
+        },
+        "nfc": {
+          "hit": 55,
+          "pct": 96.5,
+          "by_source": {
+            "官网原文派生": 55
+          }
+        },
+        "usb": {
+          "hit": 57,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 56,
+            "官网原文补提取": 1
+          }
         }
       },
-      "avg_fields": 35.9
+      "avg_fields": 34.4,
+      "avg_core": 19.1
     },
     {
       "brand": "苹果",
       "count": 42,
       "fields": {
-        "soc": {
+        "release_date": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
+        },
+        "price_configs": {
           "hit": 42,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "中关村在线": 37,
+            "官网原文": 5
+          }
+        },
+        "colors": {
+          "hit": 42,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 42
+          }
+        },
+        "soc": {
+          "hit": 30,
+          "pct": 71.4,
+          "by_source": {
+            "官网原文派生": 30
+          }
+        },
+        "os": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
         },
         "size_inch": {
           "hit": 42,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 41,
+            "官网原文派生": 1
+          }
+        },
+        "panel_type": {
+          "hit": 42,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 42
+          }
         },
         "resolution": {
           "hit": 42,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 42
+          }
         },
         "refresh_rate": {
-          "hit": 42,
-          "pct": 100.0
+          "hit": 15,
+          "pct": 35.7,
+          "by_source": {
+            "官网原文派生": 15
+          }
         },
         "battery_mah": {
-          "hit": 42,
-          "pct": 100.0
+          "hit": 25,
+          "pct": 59.5,
+          "by_source": {
+            "中关村在线": 25
+          }
         },
         "wired_w": {
-          "hit": 42,
-          "pct": 100.0
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
         },
         "wireless_w": {
-          "hit": 42,
-          "pct": 100.0
+          "hit": 28,
+          "pct": 66.7,
+          "by_source": {
+            "官网原文派生": 28
+          }
         },
         "rear_main_mp": {
-          "hit": 42,
-          "pct": 100.0
+          "hit": 39,
+          "pct": 92.9,
+          "by_source": {
+            "官网原文": 31,
+            "官网原文补提取": 8
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
         },
         "rear_tele_mp": {
+          "hit": 4,
+          "pct": 9.5,
+          "by_source": {
+            "官网原文补提取": 4
+          }
+        },
+        "front_mp": {
           "hit": 42,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 42
+          }
         },
         "weight_g": {
           "hit": 42,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 42
+          }
         },
         "thickness_mm": {
           "hit": 42,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 42
+          }
         },
-        "release_date": {
+        "biometrics": {
           "hit": 42,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 35,
+            "官网原文派生": 7
+          }
+        },
+        "ip_rating": {
+          "hit": 42,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 42
+          }
+        },
+        "nfc": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
+        },
+        "usb": {
+          "hit": 42,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 42
+          }
         }
       },
-      "avg_fields": 39.2
+      "avg_fields": 31.6,
+      "avg_core": 14.4
     },
     {
       "brand": "vivo",
       "count": 26,
       "fields": {
-        "soc": {
+        "release_date": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 26
+          }
+        },
+        "price_configs": {
+          "hit": 26,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 23,
+            "中关村在线": 3
+          }
+        },
+        "colors": {
+          "hit": 26,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 26
+          }
+        },
+        "soc": {
+          "hit": 24,
+          "pct": 92.3,
+          "by_source": {
+            "官网原文派生": 24
+          }
+        },
+        "os": {
+          "hit": 26,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 26
+          }
         },
         "size_inch": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 25,
+            "官网原文派生": 1
+          }
+        },
+        "panel_type": {
+          "hit": 26,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 26
+          }
         },
         "resolution": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 26
+          }
         },
         "refresh_rate": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 26
+          }
         },
         "battery_mah": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 26
+          }
         },
         "wired_w": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 26
+          }
         },
         "wireless_w": {
-          "hit": 26,
-          "pct": 100.0
+          "hit": 10,
+          "pct": 38.5,
+          "by_source": {
+            "官网原文派生": 10
+          }
         },
         "rear_main_mp": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 26
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 13,
+          "pct": 50.0,
+          "by_source": {
+            "官网原文派生": 13
+          }
         },
         "rear_tele_mp": {
+          "hit": 16,
+          "pct": 61.5,
+          "by_source": {
+            "官网原文派生": 16
+          }
+        },
+        "front_mp": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 26
+          }
         },
         "weight_g": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 26
+          }
         },
         "thickness_mm": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 26
+          }
         },
-        "release_date": {
+        "biometrics": {
           "hit": 26,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 25,
+            "官网原文派生": 1
+          }
+        },
+        "ip_rating": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
+        },
+        "nfc": {
+          "hit": 23,
+          "pct": 88.5,
+          "by_source": {
+            "官网原文派生": 23
+          }
+        },
+        "usb": {
+          "hit": 26,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 26
+          }
         }
       },
-      "avg_fields": 48.3
+      "avg_fields": 50.0,
+      "avg_core": 19.3
     },
     {
       "brand": "红米",
-      "count": 20,
+      "count": 22,
       "fields": {
+        "release_date": {
+          "hit": 16,
+          "pct": 72.7,
+          "by_source": {
+            "中关村在线": 16
+          }
+        },
+        "price_configs": {
+          "hit": 21,
+          "pct": 95.5,
+          "by_source": {
+            "中关村在线": 16,
+            "官网原文": 5
+          }
+        },
+        "colors": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
+        },
         "soc": {
-          "hit": 20,
-          "pct": 100.0
+          "hit": 9,
+          "pct": 40.9,
+          "by_source": {
+            "官网原文派生": 7,
+            "官网原文补提取": 2
+          }
+        },
+        "os": {
+          "hit": 8,
+          "pct": 36.4,
+          "by_source": {
+            "官网原文派生": 8
+          }
         },
         "size_inch": {
-          "hit": 20,
-          "pct": 100.0
+          "hit": 16,
+          "pct": 72.7,
+          "by_source": {
+            "官网原文": 16
+          }
+        },
+        "panel_type": {
+          "hit": 10,
+          "pct": 45.5,
+          "by_source": {
+            "官网原文派生": 9,
+            "官网原文补提取": 1
+          }
         },
         "resolution": {
           "hit": 20,
-          "pct": 100.0
+          "pct": 90.9,
+          "by_source": {
+            "官网原文派生": 20
+          }
         },
         "refresh_rate": {
+          "hit": 22,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 22
+          }
+        },
+        "battery_mah": {
+          "hit": 22,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 6,
+            "官网原文": 16
+          }
+        },
+        "wired_w": {
+          "hit": 22,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 22
+          }
+        },
+        "wireless_w": {
+          "hit": 4,
+          "pct": 18.2,
+          "by_source": {
+            "官网原文派生": 4
+          }
+        },
+        "rear_main_mp": {
+          "hit": 16,
+          "pct": 72.7,
+          "by_source": {
+            "官网原文": 15,
+            "官网原文补提取": 1
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 14,
+          "pct": 63.6,
+          "by_source": {
+            "官网原文": 14
+          }
+        },
+        "rear_tele_mp": {
+          "hit": 5,
+          "pct": 22.7,
+          "by_source": {
+            "官网原文": 5
+          }
+        },
+        "front_mp": {
+          "hit": 12,
+          "pct": 54.5,
+          "by_source": {
+            "官网原文": 12
+          }
+        },
+        "weight_g": {
+          "hit": 22,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 6,
+            "官网原文": 16
+          }
+        },
+        "thickness_mm": {
+          "hit": 22,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 6,
+            "官网原文": 16
+          }
+        },
+        "biometrics": {
+          "hit": 21,
+          "pct": 95.5,
+          "by_source": {
+            "官网原文补提取": 17,
+            "官网原文派生": 4
+          }
+        },
+        "ip_rating": {
+          "hit": 11,
+          "pct": 50.0,
+          "by_source": {
+            "官网原文补提取": 11
+          }
+        },
+        "nfc": {
+          "hit": 16,
+          "pct": 72.7,
+          "by_source": {
+            "官网原文派生": 5,
+            "官网原文补提取": 11
+          }
+        },
+        "usb": {
+          "hit": 17,
+          "pct": 77.3,
+          "by_source": {
+            "官网原文补提取": 17
+          }
+        }
+      },
+      "avg_fields": 26.6,
+      "avg_core": 14.8
+    },
+    {
+      "brand": "小米",
+      "count": 22,
+      "fields": {
+        "release_date": {
+          "hit": 18,
+          "pct": 81.8,
+          "by_source": {
+            "中关村在线": 17,
+            "人工核验": 1
+          }
+        },
+        "price_configs": {
           "hit": 20,
-          "pct": 100.0
+          "pct": 90.9,
+          "by_source": {
+            "中关村在线": 16,
+            "官网原文": 3,
+            "人工核验": 1
+          }
+        },
+        "colors": {
+          "hit": 9,
+          "pct": 40.9,
+          "by_source": {
+            "官网原文派生": 9
+          }
+        },
+        "soc": {
+          "hit": 15,
+          "pct": 68.2,
+          "by_source": {
+            "官网原文派生": 15
+          }
+        },
+        "os": {
+          "hit": 22,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 22
+          }
+        },
+        "size_inch": {
+          "hit": 15,
+          "pct": 68.2,
+          "by_source": {
+            "官网原文": 3,
+            "官网原文派生": 7,
+            "官网原文补提取": 4,
+            "人工核验": 1
+          }
+        },
+        "panel_type": {
+          "hit": 20,
+          "pct": 90.9,
+          "by_source": {
+            "官网原文补提取": 5,
+            "官网原文派生": 15
+          }
+        },
+        "resolution": {
+          "hit": 20,
+          "pct": 90.9,
+          "by_source": {
+            "官网原文补提取": 4,
+            "官网原文派生": 16
+          }
+        },
+        "refresh_rate": {
+          "hit": 19,
+          "pct": 86.4,
+          "by_source": {
+            "官网原文派生": 18,
+            "官网原文补提取": 1
+          }
         },
         "battery_mah": {
           "hit": 20,
-          "pct": 100.0
+          "pct": 90.9,
+          "by_source": {
+            "官网原文补提取": 4,
+            "官网原文": 15,
+            "中关村在线": 1
+          }
         },
         "wired_w": {
-          "hit": 20,
-          "pct": 100.0
+          "hit": 17,
+          "pct": 77.3,
+          "by_source": {
+            "官网原文": 16,
+            "官网原文补提取": 1
+          }
         },
         "wireless_w": {
-          "hit": 20,
-          "pct": 100.0
+          "hit": 12,
+          "pct": 54.5,
+          "by_source": {
+            "官网原文派生": 12
+          }
         },
         "rear_main_mp": {
-          "hit": 20,
-          "pct": 100.0
+          "hit": 19,
+          "pct": 86.4,
+          "by_source": {
+            "官网原文": 17,
+            "官网原文补提取": 2
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 16,
+          "pct": 72.7,
+          "by_source": {
+            "官网原文": 16
+          }
         },
         "rear_tele_mp": {
-          "hit": 20,
-          "pct": 100.0
+          "hit": 16,
+          "pct": 72.7,
+          "by_source": {
+            "官网原文补提取": 1,
+            "官网原文": 15
+          }
+        },
+        "front_mp": {
+          "hit": 17,
+          "pct": 77.3,
+          "by_source": {
+            "官网原文补提取": 1,
+            "官网原文": 16
+          }
         },
         "weight_g": {
-          "hit": 20,
-          "pct": 100.0
+          "hit": 21,
+          "pct": 95.5,
+          "by_source": {
+            "官网原文派生": 4,
+            "官网原文": 16,
+            "官网原文补提取": 1
+          }
         },
         "thickness_mm": {
-          "hit": 20,
-          "pct": 100.0
+          "hit": 21,
+          "pct": 95.5,
+          "by_source": {
+            "官网原文派生": 4,
+            "官网原文": 16,
+            "官网原文补提取": 1
+          }
         },
-        "release_date": {
-          "hit": 20,
-          "pct": 100.0
+        "biometrics": {
+          "hit": 22,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 19,
+            "官网原文派生": 3
+          }
+        },
+        "ip_rating": {
+          "hit": 9,
+          "pct": 40.9,
+          "by_source": {
+            "官网原文补提取": 8,
+            "人工核验": 1
+          }
+        },
+        "nfc": {
+          "hit": 21,
+          "pct": 95.5,
+          "by_source": {
+            "官网原文派生": 21
+          }
+        },
+        "usb": {
+          "hit": 19,
+          "pct": 86.4,
+          "by_source": {
+            "官网原文补提取": 10,
+            "官网原文派生": 9
+          }
         }
       },
-      "avg_fields": 34.0
+      "avg_fields": 31.2,
+      "avg_core": 17.6
     },
     {
       "brand": "一加",
       "count": 19,
       "fields": {
-        "soc": {
+        "release_date": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "中关村在线": 19
+          }
+        },
+        "price_configs": {
+          "hit": 19,
+          "pct": 100.0,
+          "by_source": {
+            "中关村在线": 19
+          }
+        },
+        "colors": {
+          "hit": 13,
+          "pct": 68.4,
+          "by_source": {
+            "官网原文": 12,
+            "官网原文派生": 1
+          }
+        },
+        "soc": {
+          "hit": 15,
+          "pct": 78.9,
+          "by_source": {
+            "官网原文派生": 14,
+            "官网原文补提取": 1
+          }
+        },
+        "os": {
+          "hit": 14,
+          "pct": 73.7,
+          "by_source": {
+            "官网原文派生": 14
+          }
         },
         "size_inch": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 19
+          }
+        },
+        "panel_type": {
+          "hit": 5,
+          "pct": 26.3,
+          "by_source": {
+            "官网原文派生": 4,
+            "官网原文补提取": 1
+          }
         },
         "resolution": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 19
+          }
         },
         "refresh_rate": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 18,
+            "官网原文补提取": 1
+          }
         },
         "battery_mah": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 1,
+            "官网原文派生": 2,
+            "官网原文": 16
+          }
         },
         "wired_w": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 7,
+            "官网原文": 12
+          }
         },
         "wireless_w": {
-          "hit": 19,
-          "pct": 100.0
+          "hit": 6,
+          "pct": 31.6,
+          "by_source": {
+            "官网原文补提取": 4,
+            "官网原文派生": 2
+          }
         },
         "rear_main_mp": {
-          "hit": 19,
-          "pct": 100.0
+          "hit": 18,
+          "pct": 94.7,
+          "by_source": {
+            "官网原文补提取": 1,
+            "官网原文": 17
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 13,
+          "pct": 68.4,
+          "by_source": {
+            "官网原文": 5,
+            "官网原文补提取": 2,
+            "官网原文派生": 6
+          }
         },
         "rear_tele_mp": {
+          "hit": 9,
+          "pct": 47.4,
+          "by_source": {
+            "官网原文补提取": 5,
+            "官网原文派生": 4
+          }
+        },
+        "front_mp": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 3,
+            "官网原文": 16
+          }
         },
         "weight_g": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 19
+          }
         },
         "thickness_mm": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 19
+          }
         },
-        "release_date": {
+        "biometrics": {
+          "hit": 6,
+          "pct": 31.6,
+          "by_source": {
+            "官网原文补提取": 3,
+            "官网原文派生": 3
+          }
+        },
+        "ip_rating": {
+          "hit": 16,
+          "pct": 84.2,
+          "by_source": {
+            "官网原文补提取": 4,
+            "官网原文派生": 12
+          }
+        },
+        "nfc": {
           "hit": 19,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 19
+          }
+        },
+        "usb": {
+          "hit": 17,
+          "pct": 89.5,
+          "by_source": {
+            "官网原文派生": 17
+          }
         }
       },
-      "avg_fields": 48.4
-    },
-    {
-      "brand": "小米",
-      "count": 19,
-      "fields": {
-        "soc": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "size_inch": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "resolution": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "refresh_rate": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "battery_mah": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "wired_w": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "wireless_w": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "rear_main_mp": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "rear_tele_mp": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "weight_g": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "thickness_mm": {
-          "hit": 19,
-          "pct": 100.0
-        },
-        "release_date": {
-          "hit": 19,
-          "pct": 100.0
-        }
-      },
-      "avg_fields": 34.1
+      "avg_fields": 42.3,
+      "avg_core": 17.9
     },
     {
       "brand": "realme",
       "count": 18,
       "fields": {
-        "soc": {
+        "release_date": {
           "hit": 18,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "中关村在线": 18
+          }
+        },
+        "price_configs": {
+          "hit": 18,
+          "pct": 100.0,
+          "by_source": {
+            "中关村在线": 18
+          }
+        },
+        "colors": {
+          "hit": 2,
+          "pct": 11.1,
+          "by_source": {
+            "官网原文派生": 2
+          }
+        },
+        "soc": {
+          "hit": 9,
+          "pct": 50.0,
+          "by_source": {
+            "官网原文补提取": 6,
+            "官网原文派生": 3
+          }
+        },
+        "os": {
+          "hit": 14,
+          "pct": 77.8,
+          "by_source": {
+            "官网原文派生": 14
+          }
         },
         "size_inch": {
           "hit": 18,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 8,
+            "官网原文派生": 9,
+            "官网原文补提取": 1
+          }
+        },
+        "panel_type": {
+          "hit": 9,
+          "pct": 50.0,
+          "by_source": {
+            "官网原文派生": 7,
+            "官网原文补提取": 2
+          }
         },
         "resolution": {
-          "hit": 18,
-          "pct": 100.0
+          "hit": 15,
+          "pct": 83.3,
+          "by_source": {
+            "官网原文派生": 15
+          }
         },
         "refresh_rate": {
-          "hit": 18,
-          "pct": 100.0
+          "hit": 10,
+          "pct": 55.6,
+          "by_source": {
+            "官网原文补提取": 4,
+            "官网原文派生": 6
+          }
         },
         "battery_mah": {
           "hit": 18,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 15,
+            "官网原文": 3
+          }
         },
         "wired_w": {
           "hit": 18,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 15,
+            "官网原文": 3
+          }
         },
         "wireless_w": {
-          "hit": 18,
-          "pct": 100.0
+          "hit": 1,
+          "pct": 5.6,
+          "by_source": {
+            "官网原文补提取": 1
+          }
         },
         "rear_main_mp": {
-          "hit": 18,
-          "pct": 100.0
+          "hit": 11,
+          "pct": 61.1,
+          "by_source": {
+            "官网原文补提取": 7,
+            "官网原文": 4
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 13,
+          "pct": 72.2,
+          "by_source": {
+            "官网原文补提取": 13
+          }
         },
         "rear_tele_mp": {
-          "hit": 18,
-          "pct": 100.0
+          "hit": 4,
+          "pct": 22.2,
+          "by_source": {
+            "官网原文补提取": 4
+          }
+        },
+        "front_mp": {
+          "hit": 8,
+          "pct": 44.4,
+          "by_source": {
+            "官网原文补提取": 5,
+            "官网原文": 3
+          }
         },
         "weight_g": {
-          "hit": 18,
-          "pct": 100.0
+          "hit": 16,
+          "pct": 88.9,
+          "by_source": {
+            "官网原文补提取": 9,
+            "官网原文派生": 4,
+            "官网原文": 3
+          }
         },
         "thickness_mm": {
-          "hit": 18,
-          "pct": 100.0
+          "hit": 12,
+          "pct": 66.7,
+          "by_source": {
+            "官网原文补提取": 4,
+            "官网原文": 4,
+            "官网原文派生": 4
+          }
         },
-        "release_date": {
+        "biometrics": {
+          "hit": 13,
+          "pct": 72.2,
+          "by_source": {
+            "官网原文补提取": 13
+          }
+        },
+        "ip_rating": {
+          "hit": 8,
+          "pct": 44.4,
+          "by_source": {
+            "官网原文补提取": 8
+          }
+        },
+        "nfc": {
+          "hit": 17,
+          "pct": 94.4,
+          "by_source": {
+            "官网原文补提取": 14,
+            "官网原文派生": 3
+          }
+        },
+        "usb": {
           "hit": 18,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 15,
+            "官网原文派生": 3
+          }
         }
       },
-      "avg_fields": 37.0
+      "avg_fields": 29.9,
+      "avg_core": 15.0
     },
     {
       "brand": "iQOO",
       "count": 16,
       "fields": {
-        "soc": {
+        "release_date": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 16
+          }
+        },
+        "price_configs": {
+          "hit": 15,
+          "pct": 93.8,
+          "by_source": {
+            "官网原文": 15
+          }
+        },
+        "colors": {
+          "hit": 15,
+          "pct": 93.8,
+          "by_source": {
+            "官网原文": 15
+          }
+        },
+        "soc": {
+          "hit": 15,
+          "pct": 93.8,
+          "by_source": {
+            "官网原文派生": 15
+          }
+        },
+        "os": {
+          "hit": 16,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 16
+          }
         },
         "size_inch": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 16
+          }
+        },
+        "panel_type": {
+          "hit": 16,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 16
+          }
         },
         "resolution": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 16
+          }
         },
         "refresh_rate": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 16
+          }
         },
         "battery_mah": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 16
+          }
         },
         "wired_w": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 16
+          }
         },
         "wireless_w": {
-          "hit": 16,
-          "pct": 100.0
+          "hit": 7,
+          "pct": 43.8,
+          "by_source": {
+            "官网原文派生": 7
+          }
         },
         "rear_main_mp": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 16
+          }
+        },
+        "rear_ultrawide_mp": {
+          "hit": 14,
+          "pct": 87.5,
+          "by_source": {
+            "官网原文派生": 14
+          }
         },
         "rear_tele_mp": {
+          "hit": 7,
+          "pct": 43.8,
+          "by_source": {
+            "官网原文派生": 7
+          }
+        },
+        "front_mp": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 16
+          }
         },
         "weight_g": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 16
+          }
         },
         "thickness_mm": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文": 16
+          }
         },
-        "release_date": {
+        "biometrics": {
           "hit": 16,
-          "pct": 100.0
+          "pct": 100.0,
+          "by_source": {
+            "官网原文补提取": 16
+          }
+        },
+        "ip_rating": {
+          "hit": 0,
+          "pct": 0.0,
+          "by_source": {}
+        },
+        "nfc": {
+          "hit": 16,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 16
+          }
+        },
+        "usb": {
+          "hit": 16,
+          "pct": 100.0,
+          "by_source": {
+            "官网原文派生": 16
+          }
         }
       },
-      "avg_fields": 48.5
+      "avg_fields": 50.3,
+      "avg_core": 19.6
     }
   ],
+  "field_coverage": [
+    {
+      "key": "release_date",
+      "name": "发布时间",
+      "hit": 380,
+      "pct": 77.4,
+      "by_source": {
+        "中关村在线": 337,
+        "官网原文": 42,
+        "人工核验": 1
+      }
+    },
+    {
+      "key": "price_configs",
+      "name": "版本与价格",
+      "hit": 438,
+      "pct": 89.2,
+      "by_source": {
+        "中关村在线": 346,
+        "官网原文": 91,
+        "人工核验": 1
+      }
+    },
+    {
+      "key": "colors",
+      "name": "官方配色",
+      "hit": 183,
+      "pct": 37.3,
+      "by_source": {
+        "官网原文派生": 87,
+        "官网原文": 96
+      }
+    },
+    {
+      "key": "soc",
+      "name": "处理器芯片",
+      "hit": 404,
+      "pct": 82.3,
+      "by_source": {
+        "官网原文派生": 394,
+        "官网原文补提取": 10
+      }
+    },
+    {
+      "key": "os",
+      "name": "操作系统",
+      "hit": 422,
+      "pct": 85.9,
+      "by_source": {
+        "官网原文派生": 422
+      }
+    },
+    {
+      "key": "size_inch",
+      "name": "屏幕尺寸",
+      "hit": 471,
+      "pct": 95.9,
+      "by_source": {
+        "官网原文": 419,
+        "官网原文派生": 42,
+        "官网原文补提取": 9,
+        "人工核验": 1
+      }
+    },
+    {
+      "key": "panel_type",
+      "name": "屏幕材质",
+      "hit": 400,
+      "pct": 81.5,
+      "by_source": {
+        "官网原文派生": 387,
+        "官网原文补提取": 13
+      }
+    },
+    {
+      "key": "resolution",
+      "name": "屏幕分辨率",
+      "hit": 484,
+      "pct": 98.6,
+      "by_source": {
+        "官网原文派生": 476,
+        "官网原文补提取": 8
+      }
+    },
+    {
+      "key": "refresh_rate",
+      "name": "最高刷新率",
+      "hit": 352,
+      "pct": 71.7,
+      "by_source": {
+        "官网原文派生": 285,
+        "官网原文补提取": 67
+      }
+    },
+    {
+      "key": "battery_mah",
+      "name": "电池容量",
+      "hit": 472,
+      "pct": 96.1,
+      "by_source": {
+        "官网原文": 417,
+        "官网原文派生": 3,
+        "中关村在线": 26,
+        "官网原文补提取": 26
+      }
+    },
+    {
+      "key": "wired_w",
+      "name": "有线快充",
+      "hit": 412,
+      "pct": 83.9,
+      "by_source": {
+        "官网原文": 325,
+        "官网原文补提取": 64,
+        "官网原文派生": 23
+      }
+    },
+    {
+      "key": "wireless_w",
+      "name": "无线快充",
+      "hit": 175,
+      "pct": 35.6,
+      "by_source": {
+        "官网原文派生": 170,
+        "官网原文补提取": 5
+      }
+    },
+    {
+      "key": "rear_main_mp",
+      "name": "后置主摄",
+      "hit": 464,
+      "pct": 94.5,
+      "by_source": {
+        "官网原文": 443,
+        "官网原文补提取": 21
+      }
+    },
+    {
+      "key": "rear_ultrawide_mp",
+      "name": "后置超广角",
+      "hit": 269,
+      "pct": 54.8,
+      "by_source": {
+        "官网原文派生": 217,
+        "官网原文补提取": 17,
+        "官网原文": 35
+      }
+    },
+    {
+      "key": "rear_tele_mp",
+      "name": "后置长焦",
+      "hit": 199,
+      "pct": 40.5,
+      "by_source": {
+        "官网原文派生": 163,
+        "官网原文补提取": 16,
+        "官网原文": 20
+      }
+    },
+    {
+      "key": "front_mp",
+      "name": "前置镜头",
+      "hit": 463,
+      "pct": 94.3,
+      "by_source": {
+        "官网原文": 442,
+        "官网原文补提取": 21
+      }
+    },
+    {
+      "key": "weight_g",
+      "name": "机身重量",
+      "hit": 487,
+      "pct": 99.2,
+      "by_source": {
+        "官网原文": 463,
+        "官网原文派生": 14,
+        "官网原文补提取": 10
+      }
+    },
+    {
+      "key": "thickness_mm",
+      "name": "机身厚度",
+      "hit": 480,
+      "pct": 97.8,
+      "by_source": {
+        "官网原文": 459,
+        "官网原文补提取": 7,
+        "官网原文派生": 14
+      }
+    },
+    {
+      "key": "biometrics",
+      "name": "生物识别",
+      "hit": 471,
+      "pct": 95.9,
+      "by_source": {
+        "官网原文补提取": 444,
+        "官网原文派生": 27
+      }
+    },
+    {
+      "key": "ip_rating",
+      "name": "防尘防水",
+      "hit": 127,
+      "pct": 25.9,
+      "by_source": {
+        "官网原文派生": 95,
+        "官网原文补提取": 31,
+        "人工核验": 1
+      }
+    },
+    {
+      "key": "nfc",
+      "name": "NFC",
+      "hit": 327,
+      "pct": 66.6,
+      "by_source": {
+        "官网原文派生": 302,
+        "官网原文补提取": 25
+      }
+    },
+    {
+      "key": "usb",
+      "name": "数据接口",
+      "hit": 480,
+      "pct": 97.8,
+      "by_source": {
+        "官网原文派生": 437,
+        "官网原文补提取": 43
+      }
+    }
+  ],
+  "source_counts": {
+    "中关村在线": 709,
+    "官网原文": 3252,
+    "官网原文派生": 3558,
+    "官网原文补提取": 837,
+    "人工核验": 4
+  },
+  "total_core_cells": 10802,
+  "price_sources": {
+    "中关村在线参考价": 346,
+    "Apple 官方商城现价": 5,
+    "华为官方商城现价": 40,
+    "vivo 官网建议零售价": 38,
+    "小米官方商城现价（起售价）": 8,
+    "人工核验": 1
+  },
   "summary": {
     "error_count": 0,
-    "warn_count": 3,
-    "clean_items": 482,
-    "clean_ratio": 99.4
+    "warn_count": 762,
+    "clean_items": 491,
+    "clean_ratio": 100.0,
+    "by_rule": {
+      "warn:date": 76,
+      "warn:geometry": 3,
+      "warn:zol": 683
+    },
+    "pending_label_maps": 3
   },
   "issues": [
+    {
+      "id": "oppo-a1-energy-edition-5g",
+      "brand": "OPPO",
+      "model": "A1 活力版 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-05-21"
+    },
+    {
+      "id": "oppo-a1-energy-edition-5g",
+      "brand": "OPPO",
+      "model": "A1 活力版 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "oppo-a1-pro",
+      "brand": "OPPO",
+      "model": "A1 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-11-16"
+    },
+    {
+      "id": "oppo-a1-pro",
+      "brand": "OPPO",
+      "model": "A1 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-11-16"
+    },
+    {
+      "id": "oppo-a1-pro",
+      "brand": "OPPO",
+      "model": "A1 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "oppo-a1x",
+      "brand": "OPPO",
+      "model": "A1x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-03-30"
+    },
+    {
+      "id": "oppo-a1x",
+      "brand": "OPPO",
+      "model": "A1x",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1399"
+    },
+    {
+      "id": "oppo-a2",
+      "brand": "OPPO",
+      "model": "A2",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-11"
+    },
+    {
+      "id": "oppo-a2",
+      "brand": "OPPO",
+      "model": "A2",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1699"
+    },
+    {
+      "id": "oppo-a2-pro",
+      "brand": "OPPO",
+      "model": "A2 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-09-15"
+    },
+    {
+      "id": "oppo-a2-pro",
+      "brand": "OPPO",
+      "model": "A2 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "oppo-a2m",
+      "brand": "OPPO",
+      "model": "A2m",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-10-10"
+    },
+    {
+      "id": "oppo-a2m",
+      "brand": "OPPO",
+      "model": "A2m",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1499"
+    },
+    {
+      "id": "oppo-a2x",
+      "brand": "OPPO",
+      "model": "A2x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-10-10"
+    },
+    {
+      "id": "oppo-a2x",
+      "brand": "OPPO",
+      "model": "A2x",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1099"
+    },
+    {
+      "id": "oppo-a3",
+      "brand": "OPPO",
+      "model": "A3",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-07-02"
+    },
+    {
+      "id": "oppo-a3",
+      "brand": "OPPO",
+      "model": "A3",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1299"
+    },
+    {
+      "id": "oppo-a3-energy-edition",
+      "brand": "OPPO",
+      "model": "A3 活力版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-07"
+    },
+    {
+      "id": "oppo-a3-energy-edition",
+      "brand": "OPPO",
+      "model": "A3 活力版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "oppo-a3-pro",
+      "brand": "OPPO",
+      "model": "A3 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-04-12"
+    },
+    {
+      "id": "oppo-a3-pro",
+      "brand": "OPPO",
+      "model": "A3 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
+    {
+      "id": "oppo-a35",
+      "brand": "OPPO",
+      "model": "A35",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-04"
+    },
+    {
+      "id": "oppo-a35",
+      "brand": "OPPO",
+      "model": "A35",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-04"
+    },
+    {
+      "id": "oppo-a35",
+      "brand": "OPPO",
+      "model": "A35",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "899"
+    },
+    {
+      "id": "oppo-a36",
+      "brand": "OPPO",
+      "model": "A36",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-01"
+    },
+    {
+      "id": "oppo-a36",
+      "brand": "OPPO",
+      "model": "A36",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-01"
+    },
+    {
+      "id": "oppo-a36",
+      "brand": "OPPO",
+      "model": "A36",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1599"
+    },
+    {
+      "id": "oppo-a3x",
+      "brand": "OPPO",
+      "model": "A3x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-07"
+    },
+    {
+      "id": "oppo-a3x",
+      "brand": "OPPO",
+      "model": "A3x",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1199"
+    },
+    {
+      "id": "oppo-a5-energy-edition",
+      "brand": "OPPO",
+      "model": "A5 活力版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-03-18"
+    },
+    {
+      "id": "oppo-a5-energy-edition",
+      "brand": "OPPO",
+      "model": "A5 活力版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1199"
+    },
+    {
+      "id": "oppo-a5-pro",
+      "brand": "OPPO",
+      "model": "A5 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-12-24"
+    },
+    {
+      "id": "oppo-a5-pro",
+      "brand": "OPPO",
+      "model": "A5 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
+    {
+      "id": "oppo-a53",
+      "brand": "OPPO",
+      "model": "A53",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1299"
+    },
+    {
+      "id": "oppo-a56",
+      "brand": "OPPO",
+      "model": "A56",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-10"
+    },
+    {
+      "id": "oppo-a56",
+      "brand": "OPPO",
+      "model": "A56",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-10"
+    },
+    {
+      "id": "oppo-a56",
+      "brand": "OPPO",
+      "model": "A56",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1499"
+    },
+    {
+      "id": "oppo-a57",
+      "brand": "OPPO",
+      "model": "A57",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-04-11"
+    },
+    {
+      "id": "oppo-a57",
+      "brand": "OPPO",
+      "model": "A57",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-04-11"
+    },
+    {
+      "id": "oppo-a57",
+      "brand": "OPPO",
+      "model": "A57",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1499"
+    },
+    {
+      "id": "oppo-a58",
+      "brand": "OPPO",
+      "model": "A58 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-11"
+    },
+    {
+      "id": "oppo-a58",
+      "brand": "OPPO",
+      "model": "A58 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-11"
+    },
+    {
+      "id": "oppo-a58",
+      "brand": "OPPO",
+      "model": "A58 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1699"
+    },
+    {
+      "id": "oppo-a58x",
+      "brand": "OPPO",
+      "model": "A58x 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-12-16"
+    },
+    {
+      "id": "oppo-a58x",
+      "brand": "OPPO",
+      "model": "A58x 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-12-16"
+    },
+    {
+      "id": "oppo-a58x",
+      "brand": "OPPO",
+      "model": "A58x 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1200"
+    },
+    {
+      "id": "oppo-a6-pro",
+      "brand": "OPPO",
+      "model": "A6 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-09-09"
+    },
+    {
+      "id": "oppo-a6-pro",
+      "brand": "OPPO",
+      "model": "A6 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "oppo-a6s-pro",
+      "brand": "OPPO",
+      "model": "A6s Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-14"
+    },
+    {
+      "id": "oppo-a6s-pro",
+      "brand": "OPPO",
+      "model": "A6s Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2199"
+    },
+    {
+      "id": "oppo-a7-pro",
+      "brand": "OPPO",
+      "model": "A7 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-09-11"
+    },
+    {
+      "id": "oppo-a7-pro",
+      "brand": "OPPO",
+      "model": "A7 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2199"
+    },
+    {
+      "id": "oppo-a7-pro-max",
+      "brand": "OPPO",
+      "model": "A7 Pro Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-08-04"
+    },
+    {
+      "id": "oppo-a7-pro-max",
+      "brand": "OPPO",
+      "model": "A7 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2199"
+    },
+    {
+      "id": "oppo-a93",
+      "brand": "OPPO",
+      "model": "A93",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-01-20"
+    },
+    {
+      "id": "oppo-a93",
+      "brand": "OPPO",
+      "model": "A93",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-01-20"
+    },
+    {
+      "id": "oppo-a93",
+      "brand": "OPPO",
+      "model": "A93",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1699"
+    },
+    {
+      "id": "oppo-a95",
+      "brand": "OPPO",
+      "model": "A95",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-04-23"
+    },
+    {
+      "id": "oppo-a95",
+      "brand": "OPPO",
+      "model": "A95",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-04-23"
+    },
+    {
+      "id": "oppo-a95",
+      "brand": "OPPO",
+      "model": "A95",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "oppo-a96",
+      "brand": "OPPO",
+      "model": "A96",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-01"
+    },
+    {
+      "id": "oppo-a96",
+      "brand": "OPPO",
+      "model": "A96",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-01"
+    },
+    {
+      "id": "oppo-a96",
+      "brand": "OPPO",
+      "model": "A96",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1699"
+    },
+    {
+      "id": "oppo-a97",
+      "brand": "OPPO",
+      "model": "A97 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-07-09"
+    },
+    {
+      "id": "oppo-a97",
+      "brand": "OPPO",
+      "model": "A97 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-07-09"
+    },
+    {
+      "id": "oppo-a97",
+      "brand": "OPPO",
+      "model": "A97 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
     {
       "id": "oppo-find-n",
       "brand": "OPPO",
       "model": "Find N",
       "severity": "warn",
       "field": "height_mm",
-      "message": "长度(132.6) 小于 宽度(140.2)，可能折叠态或长宽互换",
+      "rule": "geometry",
+      "message": "长度(132.6) 小于宽度(140.2)，可能是折叠态或长宽互换",
       "value": "132.6x140.2"
+    },
+    {
+      "id": "oppo-find-n",
+      "brand": "OPPO",
+      "model": "Find N",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-12-15"
+    },
+    {
+      "id": "oppo-find-n",
+      "brand": "OPPO",
+      "model": "Find N",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-12-15"
+    },
+    {
+      "id": "oppo-find-n",
+      "brand": "OPPO",
+      "model": "Find N",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7699"
     },
     {
       "id": "oppo-find-n2",
@@ -626,8 +2755,3359 @@
       "model": "Find N2",
       "severity": "warn",
       "field": "height_mm",
-      "message": "长度(132.2) 小于 宽度(140.5)，可能折叠态或长宽互换",
+      "rule": "geometry",
+      "message": "长度(132.2) 小于宽度(140.5)，可能是折叠态或长宽互换",
       "value": "132.2x140.5"
+    },
+    {
+      "id": "oppo-find-n2",
+      "brand": "OPPO",
+      "model": "Find N2",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-12-15"
+    },
+    {
+      "id": "oppo-find-n2",
+      "brand": "OPPO",
+      "model": "Find N2",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-12-15"
+    },
+    {
+      "id": "oppo-find-n2",
+      "brand": "OPPO",
+      "model": "Find N2",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7999"
+    },
+    {
+      "id": "oppo-find-n2-flip",
+      "brand": "OPPO",
+      "model": "Find N2 Flip",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-12-15"
+    },
+    {
+      "id": "oppo-find-n2-flip",
+      "brand": "OPPO",
+      "model": "Find N2 Flip",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-12-15"
+    },
+    {
+      "id": "oppo-find-n2-flip",
+      "brand": "OPPO",
+      "model": "Find N2 Flip",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "oppo-find-n3",
+      "brand": "OPPO",
+      "model": "Find N3",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-10-19"
+    },
+    {
+      "id": "oppo-find-n3",
+      "brand": "OPPO",
+      "model": "Find N3",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "9999"
+    },
+    {
+      "id": "oppo-find-n3-flip",
+      "brand": "OPPO",
+      "model": "Find N3 Flip",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-08-29"
+    },
+    {
+      "id": "oppo-find-n3-flip",
+      "brand": "OPPO",
+      "model": "Find N3 Flip",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6799"
+    },
+    {
+      "id": "oppo-find-n5",
+      "brand": "OPPO",
+      "model": "Find N5",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-02-20"
+    },
+    {
+      "id": "oppo-find-n5",
+      "brand": "OPPO",
+      "model": "Find N5",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8999"
+    },
+    {
+      "id": "oppo-find-n6",
+      "brand": "OPPO",
+      "model": "Find N6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-03-17"
+    },
+    {
+      "id": "oppo-find-n6",
+      "brand": "OPPO",
+      "model": "Find N6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "9999"
+    },
+    {
+      "id": "oppo-find-x10",
+      "brand": "OPPO",
+      "model": "Find X10",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-09-22"
+    },
+    {
+      "id": "oppo-find-x10",
+      "brand": "OPPO",
+      "model": "Find X10",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5499"
+    },
+    {
+      "id": "oppo-find-x10-e",
+      "brand": "OPPO",
+      "model": "Find X10 E",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-09-22"
+    },
+    {
+      "id": "oppo-find-x10-e",
+      "brand": "OPPO",
+      "model": "Find X10 E",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4999"
+    },
+    {
+      "id": "oppo-find-x10-pro-max",
+      "brand": "OPPO",
+      "model": "Find X10 Pro Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-09-22"
+    },
+    {
+      "id": "oppo-find-x10-pro-max",
+      "brand": "OPPO",
+      "model": "Find X10 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6799"
+    },
+    {
+      "id": "oppo-find-x3",
+      "brand": "OPPO",
+      "model": "Find X3",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-03-11"
+    },
+    {
+      "id": "oppo-find-x3",
+      "brand": "OPPO",
+      "model": "Find X3",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-03-11"
+    },
+    {
+      "id": "oppo-find-x3",
+      "brand": "OPPO",
+      "model": "Find X3",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "oppo-find-x3-pro-lensman",
+      "brand": "OPPO",
+      "model": "Find X3 Pro 摄影师版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-09-16"
+    },
+    {
+      "id": "oppo-find-x3-pro-lensman",
+      "brand": "OPPO",
+      "model": "Find X3 Pro 摄影师版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-09-16"
+    },
+    {
+      "id": "oppo-find-x3-pro-lensman",
+      "brand": "OPPO",
+      "model": "Find X3 Pro 摄影师版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6499"
+    },
+    {
+      "id": "oppo-find-x3-series",
+      "brand": "OPPO",
+      "model": "Find X3 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-03-11"
+    },
+    {
+      "id": "oppo-find-x3-series",
+      "brand": "OPPO",
+      "model": "Find X3 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-03-11"
+    },
+    {
+      "id": "oppo-find-x3-series",
+      "brand": "OPPO",
+      "model": "Find X3 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4999"
+    },
+    {
+      "id": "oppo-find-x5",
+      "brand": "OPPO",
+      "model": "Find X5",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-02-24"
+    },
+    {
+      "id": "oppo-find-x5",
+      "brand": "OPPO",
+      "model": "Find X5",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-02-24"
+    },
+    {
+      "id": "oppo-find-x5",
+      "brand": "OPPO",
+      "model": "Find X5",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "oppo-find-x5-pro",
+      "brand": "OPPO",
+      "model": "Find X5 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-02-24"
+    },
+    {
+      "id": "oppo-find-x5-pro",
+      "brand": "OPPO",
+      "model": "Find X5 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-02-24"
+    },
+    {
+      "id": "oppo-find-x5-pro",
+      "brand": "OPPO",
+      "model": "Find X5 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "oppo-find-x5-pro-dimensity",
+      "brand": "OPPO",
+      "model": "Find X5 Pro 天玑版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-02-24"
+    },
+    {
+      "id": "oppo-find-x5-pro-dimensity",
+      "brand": "OPPO",
+      "model": "Find X5 Pro 天玑版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-02-24"
+    },
+    {
+      "id": "oppo-find-x5-pro-dimensity",
+      "brand": "OPPO",
+      "model": "Find X5 Pro 天玑版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5799"
+    },
+    {
+      "id": "oppo-find-x6",
+      "brand": "OPPO",
+      "model": "Find X6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-03-21"
+    },
+    {
+      "id": "oppo-find-x6",
+      "brand": "OPPO",
+      "model": "Find X6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4499"
+    },
+    {
+      "id": "oppo-find-x6-pro",
+      "brand": "OPPO",
+      "model": "Find X6 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-03-21"
+    },
+    {
+      "id": "oppo-find-x6-pro",
+      "brand": "OPPO",
+      "model": "Find X6 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "oppo-find-x7",
+      "brand": "OPPO",
+      "model": "Find X7",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-01-08"
+    },
+    {
+      "id": "oppo-find-x7",
+      "brand": "OPPO",
+      "model": "Find X7",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "oppo-find-x7-ultra",
+      "brand": "OPPO",
+      "model": "Find X7 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-01-08"
+    },
+    {
+      "id": "oppo-find-x7-ultra",
+      "brand": "OPPO",
+      "model": "Find X7 Ultra",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "oppo-find-x8",
+      "brand": "OPPO",
+      "model": "Find X8",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-10-24"
+    },
+    {
+      "id": "oppo-find-x8",
+      "brand": "OPPO",
+      "model": "Find X8",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4199"
+    },
+    {
+      "id": "oppo-find-x8-pro",
+      "brand": "OPPO",
+      "model": "Find X8 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-10-24"
+    },
+    {
+      "id": "oppo-find-x8-pro",
+      "brand": "OPPO",
+      "model": "Find X8 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5299"
+    },
+    {
+      "id": "oppo-find-x8-ultra",
+      "brand": "OPPO",
+      "model": "Find X8 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-04-10"
+    },
+    {
+      "id": "oppo-find-x8-ultra",
+      "brand": "OPPO",
+      "model": "Find X8 Ultra",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6499"
+    },
+    {
+      "id": "oppo-find-x8s",
+      "brand": "OPPO",
+      "model": "Find X8s",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-04-10"
+    },
+    {
+      "id": "oppo-find-x8s",
+      "brand": "OPPO",
+      "model": "Find X8s",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4199"
+    },
+    {
+      "id": "oppo-find-x8s-plus",
+      "brand": "OPPO",
+      "model": "Find X8s+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-04-10"
+    },
+    {
+      "id": "oppo-find-x8s-plus",
+      "brand": "OPPO",
+      "model": "Find X8s+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4199"
+    },
+    {
+      "id": "oppo-find-x9",
+      "brand": "OPPO",
+      "model": "Find X9",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-16"
+    },
+    {
+      "id": "oppo-find-x9",
+      "brand": "OPPO",
+      "model": "Find X9",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4399"
+    },
+    {
+      "id": "oppo-find-x9-pro",
+      "brand": "OPPO",
+      "model": "Find X9 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-16"
+    },
+    {
+      "id": "oppo-find-x9-pro",
+      "brand": "OPPO",
+      "model": "Find X9 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5299"
+    },
+    {
+      "id": "oppo-find-x9-ultra",
+      "brand": "OPPO",
+      "model": "Find X9 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-21"
+    },
+    {
+      "id": "oppo-find-x9-ultra",
+      "brand": "OPPO",
+      "model": "Find X9 Ultra",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7499"
+    },
+    {
+      "id": "oppo-find-x9s-pro",
+      "brand": "OPPO",
+      "model": "Find X9s Pro 卫星通信版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-21"
+    },
+    {
+      "id": "oppo-find-x9s-pro",
+      "brand": "OPPO",
+      "model": "Find X9s Pro 卫星通信版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5299"
+    },
+    {
+      "id": "oppo-k10",
+      "brand": "OPPO",
+      "model": "K10",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-04-24"
+    },
+    {
+      "id": "oppo-k10",
+      "brand": "OPPO",
+      "model": "K10",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-04-24"
+    },
+    {
+      "id": "oppo-k10",
+      "brand": "OPPO",
+      "model": "K10",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
+    {
+      "id": "oppo-k10-pro",
+      "brand": "OPPO",
+      "model": "K10 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-04-24"
+    },
+    {
+      "id": "oppo-k10-pro",
+      "brand": "OPPO",
+      "model": "K10 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-04-24"
+    },
+    {
+      "id": "oppo-k10-pro",
+      "brand": "OPPO",
+      "model": "K10 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "oppo-k10x",
+      "brand": "OPPO",
+      "model": "K10x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-09-10"
+    },
+    {
+      "id": "oppo-k10x",
+      "brand": "OPPO",
+      "model": "K10x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-09-10"
+    },
+    {
+      "id": "oppo-k10x",
+      "brand": "OPPO",
+      "model": "K10x",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1499"
+    },
+    {
+      "id": "oppo-k11",
+      "brand": "OPPO",
+      "model": "K11",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-07-25"
+    },
+    {
+      "id": "oppo-k11",
+      "brand": "OPPO",
+      "model": "K11",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1899"
+    },
+    {
+      "id": "oppo-k11x",
+      "brand": "OPPO",
+      "model": "K11x",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1499"
+    },
+    {
+      "id": "oppo-k12",
+      "brand": "OPPO",
+      "model": "K12",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-04-24"
+    },
+    {
+      "id": "oppo-k12",
+      "brand": "OPPO",
+      "model": "K12",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1899"
+    },
+    {
+      "id": "oppo-k12-plus",
+      "brand": "OPPO",
+      "model": "K12 Plus",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-10-11"
+    },
+    {
+      "id": "oppo-k12-plus",
+      "brand": "OPPO",
+      "model": "K12 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1899"
+    },
+    {
+      "id": "oppo-k12s",
+      "brand": "OPPO",
+      "model": "K12s",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-04-22"
+    },
+    {
+      "id": "oppo-k12s",
+      "brand": "OPPO",
+      "model": "K12s",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1199"
+    },
+    {
+      "id": "oppo-k12x",
+      "brand": "OPPO",
+      "model": "K12x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-05-14"
+    },
+    {
+      "id": "oppo-k12x",
+      "brand": "OPPO",
+      "model": "K12x",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1299"
+    },
+    {
+      "id": "oppo-k13-turbo",
+      "brand": "OPPO",
+      "model": "K13 Turbo",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-07-21"
+    },
+    {
+      "id": "oppo-k13-turbo",
+      "brand": "OPPO",
+      "model": "K13 Turbo",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "oppo-k13-turbo-pro",
+      "brand": "OPPO",
+      "model": "K13 Turbo Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-07-23"
+    },
+    {
+      "id": "oppo-k13-turbo-pro",
+      "brand": "OPPO",
+      "model": "K13 Turbo Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
+    {
+      "id": "oppo-k15-pro",
+      "brand": "OPPO",
+      "model": "K15 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-01"
+    },
+    {
+      "id": "oppo-k15-pro",
+      "brand": "OPPO",
+      "model": "K15 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3199"
+    },
+    {
+      "id": "oppo-k15-pro-plus",
+      "brand": "OPPO",
+      "model": "K15 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-01"
+    },
+    {
+      "id": "oppo-k15-pro-plus",
+      "brand": "OPPO",
+      "model": "K15 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3499"
+    },
+    {
+      "id": "oppo-k9",
+      "brand": "OPPO",
+      "model": "K9",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1749"
+    },
+    {
+      "id": "oppo-k9-pro",
+      "brand": "OPPO",
+      "model": "K9 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-09-26"
+    },
+    {
+      "id": "oppo-k9-pro",
+      "brand": "OPPO",
+      "model": "K9 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-09-26"
+    },
+    {
+      "id": "oppo-k9-pro",
+      "brand": "OPPO",
+      "model": "K9 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1789"
+    },
+    {
+      "id": "oppo-k9s",
+      "brand": "OPPO",
+      "model": "K9s",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-10-20"
+    },
+    {
+      "id": "oppo-k9s",
+      "brand": "OPPO",
+      "model": "K9s",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-10-20"
+    },
+    {
+      "id": "oppo-k9s",
+      "brand": "OPPO",
+      "model": "K9s",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1669"
+    },
+    {
+      "id": "oppo-k9x",
+      "brand": "OPPO",
+      "model": "K9x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-12-27"
+    },
+    {
+      "id": "oppo-k9x",
+      "brand": "OPPO",
+      "model": "K9x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-12-27"
+    },
+    {
+      "id": "oppo-k9x",
+      "brand": "OPPO",
+      "model": "K9x",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1399"
+    },
+    {
+      "id": "oppo-reno10",
+      "brand": "OPPO",
+      "model": "Reno10",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-05-24"
+    },
+    {
+      "id": "oppo-reno10",
+      "brand": "OPPO",
+      "model": "Reno10",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "oppo-reno10-pro",
+      "brand": "OPPO",
+      "model": "Reno10 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-05-24"
+    },
+    {
+      "id": "oppo-reno10-pro",
+      "brand": "OPPO",
+      "model": "Reno10 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3499"
+    },
+    {
+      "id": "oppo-reno10-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno10 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-05-24"
+    },
+    {
+      "id": "oppo-reno10-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno10 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3899"
+    },
+    {
+      "id": "oppo-reno11",
+      "brand": "OPPO",
+      "model": "Reno11",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-11-23"
+    },
+    {
+      "id": "oppo-reno11",
+      "brand": "OPPO",
+      "model": "Reno11",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "oppo-reno11-pro",
+      "brand": "OPPO",
+      "model": "Reno11 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-11-23"
+    },
+    {
+      "id": "oppo-reno11-pro",
+      "brand": "OPPO",
+      "model": "Reno11 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3499"
+    },
+    {
+      "id": "oppo-reno12",
+      "brand": "OPPO",
+      "model": "Reno12",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-05-23"
+    },
+    {
+      "id": "oppo-reno12",
+      "brand": "OPPO",
+      "model": "Reno12",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2699"
+    },
+    {
+      "id": "oppo-reno12-pro",
+      "brand": "OPPO",
+      "model": "Reno12 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-05-23"
+    },
+    {
+      "id": "oppo-reno12-pro",
+      "brand": "OPPO",
+      "model": "Reno12 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3399"
+    },
+    {
+      "id": "oppo-reno13",
+      "brand": "OPPO",
+      "model": "Reno13",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-25"
+    },
+    {
+      "id": "oppo-reno13",
+      "brand": "OPPO",
+      "model": "Reno13",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2699"
+    },
+    {
+      "id": "oppo-reno13-pro",
+      "brand": "OPPO",
+      "model": "Reno13 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-25"
+    },
+    {
+      "id": "oppo-reno13-pro",
+      "brand": "OPPO",
+      "model": "Reno13 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3399"
+    },
+    {
+      "id": "oppo-reno14",
+      "brand": "OPPO",
+      "model": "Reno14",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-15"
+    },
+    {
+      "id": "oppo-reno14",
+      "brand": "OPPO",
+      "model": "Reno14",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2799"
+    },
+    {
+      "id": "oppo-reno14-pro",
+      "brand": "OPPO",
+      "model": "Reno14 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-15"
+    },
+    {
+      "id": "oppo-reno14-pro",
+      "brand": "OPPO",
+      "model": "Reno14 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3449"
+    },
+    {
+      "id": "oppo-reno15",
+      "brand": "OPPO",
+      "model": "Reno15",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-17"
+    },
+    {
+      "id": "oppo-reno15",
+      "brand": "OPPO",
+      "model": "Reno15",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2999"
+    },
+    {
+      "id": "oppo-reno15-pro",
+      "brand": "OPPO",
+      "model": "Reno15 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-17"
+    },
+    {
+      "id": "oppo-reno15-pro",
+      "brand": "OPPO",
+      "model": "Reno15 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3699"
+    },
+    {
+      "id": "oppo-reno15c",
+      "brand": "OPPO",
+      "model": "Reno15c",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-12-19"
+    },
+    {
+      "id": "oppo-reno15c",
+      "brand": "OPPO",
+      "model": "Reno15c",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2899"
+    },
+    {
+      "id": "oppo-reno16",
+      "brand": "OPPO",
+      "model": "Reno16",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-05-25"
+    },
+    {
+      "id": "oppo-reno16",
+      "brand": "OPPO",
+      "model": "Reno16",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3499"
+    },
+    {
+      "id": "oppo-reno16-pro",
+      "brand": "OPPO",
+      "model": "Reno16 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-05-25"
+    },
+    {
+      "id": "oppo-reno16-pro",
+      "brand": "OPPO",
+      "model": "Reno16 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4499"
+    },
+    {
+      "id": "oppo-reno17",
+      "brand": "OPPO",
+      "model": "Reno17",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-11-16"
+    },
+    {
+      "id": "oppo-reno17",
+      "brand": "OPPO",
+      "model": "Reno17",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3599"
+    },
+    {
+      "id": "oppo-reno17-pro",
+      "brand": "OPPO",
+      "model": "Reno17 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-11-16"
+    },
+    {
+      "id": "oppo-reno17-pro",
+      "brand": "OPPO",
+      "model": "Reno17 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4199"
+    },
+    {
+      "id": "oppo-reno6",
+      "brand": "OPPO",
+      "model": "Reno6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-05-27"
+    },
+    {
+      "id": "oppo-reno6",
+      "brand": "OPPO",
+      "model": "Reno6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-05-27"
+    },
+    {
+      "id": "oppo-reno6",
+      "brand": "OPPO",
+      "model": "Reno6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2799"
+    },
+    {
+      "id": "oppo-reno6-pro",
+      "brand": "OPPO",
+      "model": "Reno6 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-05-27"
+    },
+    {
+      "id": "oppo-reno6-pro",
+      "brand": "OPPO",
+      "model": "Reno6 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-05-27"
+    },
+    {
+      "id": "oppo-reno6-pro",
+      "brand": "OPPO",
+      "model": "Reno6 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3399"
+    },
+    {
+      "id": "oppo-reno6-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno6 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-05-27"
+    },
+    {
+      "id": "oppo-reno6-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno6 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-05-27"
+    },
+    {
+      "id": "oppo-reno6-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno6 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "oppo-reno7-5g",
+      "brand": "OPPO",
+      "model": "Reno7 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-11-25"
+    },
+    {
+      "id": "oppo-reno7-5g",
+      "brand": "OPPO",
+      "model": "Reno7 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-11-25"
+    },
+    {
+      "id": "oppo-reno7-5g",
+      "brand": "OPPO",
+      "model": "Reno7 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "oppo-reno7-pro-5g",
+      "brand": "OPPO",
+      "model": "Reno7 Pro 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-11-25"
+    },
+    {
+      "id": "oppo-reno7-pro-5g",
+      "brand": "OPPO",
+      "model": "Reno7 Pro 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-11-25"
+    },
+    {
+      "id": "oppo-reno7-pro-5g",
+      "brand": "OPPO",
+      "model": "Reno7 Pro 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3699"
+    },
+    {
+      "id": "oppo-reno7-se-5g",
+      "brand": "OPPO",
+      "model": "Reno7 SE 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-11-25"
+    },
+    {
+      "id": "oppo-reno7-se-5g",
+      "brand": "OPPO",
+      "model": "Reno7 SE 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-11-25"
+    },
+    {
+      "id": "oppo-reno7-se-5g",
+      "brand": "OPPO",
+      "model": "Reno7 SE 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2199"
+    },
+    {
+      "id": "oppo-reno8",
+      "brand": "OPPO",
+      "model": "Reno8",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-05-23"
+    },
+    {
+      "id": "oppo-reno8",
+      "brand": "OPPO",
+      "model": "Reno8",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-05-23"
+    },
+    {
+      "id": "oppo-reno8",
+      "brand": "OPPO",
+      "model": "Reno8",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "oppo-reno8-pro",
+      "brand": "OPPO",
+      "model": "Reno8 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-05-23"
+    },
+    {
+      "id": "oppo-reno8-pro",
+      "brand": "OPPO",
+      "model": "Reno8 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-05-23"
+    },
+    {
+      "id": "oppo-reno8-pro",
+      "brand": "OPPO",
+      "model": "Reno8 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2699"
+    },
+    {
+      "id": "oppo-reno8-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno8 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3699"
+    },
+    {
+      "id": "oppo-reno9-pro",
+      "brand": "OPPO",
+      "model": "Reno9 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-11-24"
+    },
+    {
+      "id": "oppo-reno9-pro",
+      "brand": "OPPO",
+      "model": "Reno9 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-11-24"
+    },
+    {
+      "id": "oppo-reno9-pro",
+      "brand": "OPPO",
+      "model": "Reno9 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3499"
+    },
+    {
+      "id": "oppo-reno9-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno9 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-11-24"
+    },
+    {
+      "id": "oppo-reno9-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno9 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-11-24"
+    },
+    {
+      "id": "oppo-reno9-pro-plus",
+      "brand": "OPPO",
+      "model": "Reno9 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "realme-realme-13-pro",
+      "brand": "realme",
+      "model": "真我13 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-09-03"
+    },
+    {
+      "id": "realme-realme-13-pro",
+      "brand": "realme",
+      "model": "真我13 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1599"
+    },
+    {
+      "id": "realme-realme-13pro-plus",
+      "brand": "realme",
+      "model": "真我13 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-08-22"
+    },
+    {
+      "id": "realme-realme-13pro-plus",
+      "brand": "realme",
+      "model": "真我13 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
+    {
+      "id": "realme-realme-15-pro",
+      "brand": "realme",
+      "model": "真我15Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-09-16"
+    },
+    {
+      "id": "realme-realme-15-pro",
+      "brand": "realme",
+      "model": "真我15Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2199"
+    },
+    {
+      "id": "realme-realme-15-t",
+      "brand": "realme",
+      "model": "真我15T",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-09-16"
+    },
+    {
+      "id": "realme-realme-15-t",
+      "brand": "realme",
+      "model": "真我15T",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1199"
+    },
+    {
+      "id": "realme-realme-gt-6",
+      "brand": "realme",
+      "model": "真我GT6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-07-09"
+    },
+    {
+      "id": "realme-realme-gt-6",
+      "brand": "realme",
+      "model": "真我GT6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2799"
+    },
+    {
+      "id": "realme-realme-gt-7",
+      "brand": "realme",
+      "model": "真我GT7",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-04-23"
+    },
+    {
+      "id": "realme-realme-gt-7",
+      "brand": "realme",
+      "model": "真我GT7",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "realme-realme-gt-7-pro",
+      "brand": "realme",
+      "model": "真我GT7 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-04"
+    },
+    {
+      "id": "realme-realme-gt-7-pro",
+      "brand": "realme",
+      "model": "真我GT7 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3599"
+    },
+    {
+      "id": "realme-realme-gt-7pro-jingsu",
+      "brand": "realme",
+      "model": "真我GT7 Pro竞速版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-02-13"
+    },
+    {
+      "id": "realme-realme-gt-7pro-jingsu",
+      "brand": "realme",
+      "model": "真我GT7 Pro竞速版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3099"
+    },
+    {
+      "id": "realme-realme-gt-8",
+      "brand": "realme",
+      "model": "真我GT8",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-21"
+    },
+    {
+      "id": "realme-realme-gt-8",
+      "brand": "realme",
+      "model": "真我GT8",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2899"
+    },
+    {
+      "id": "realme-realme-gt-8-pro",
+      "brand": "realme",
+      "model": "真我GT8 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-21"
+    },
+    {
+      "id": "realme-realme-gt-8-pro",
+      "brand": "realme",
+      "model": "真我GT8 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "realme-realme-gt-neo-6",
+      "brand": "realme",
+      "model": "真我GT Neo6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-05-09"
+    },
+    {
+      "id": "realme-realme-gt-neo-6",
+      "brand": "realme",
+      "model": "真我GT Neo6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2099"
+    },
+    {
+      "id": "realme-realme-gt-neo-6-se",
+      "brand": "realme",
+      "model": "真我GT Neo6 SE",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-04-11"
+    },
+    {
+      "id": "realme-realme-gt-neo-6-se",
+      "brand": "realme",
+      "model": "真我GT Neo6 SE",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1699"
+    },
+    {
+      "id": "realme-realme-neo-7",
+      "brand": "realme",
+      "model": "真我 Neo7",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-12-11"
+    },
+    {
+      "id": "realme-realme-neo-7",
+      "brand": "realme",
+      "model": "真我 Neo7",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2199"
+    },
+    {
+      "id": "realme-realme-neo-7-se",
+      "brand": "realme",
+      "model": "真我 Neo7 SE",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-02-25"
+    },
+    {
+      "id": "realme-realme-neo-7-se",
+      "brand": "realme",
+      "model": "真我 Neo7 SE",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "realme-realme-neo-7-turbo",
+      "brand": "realme",
+      "model": "真我 Neo7 Turbo",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-29"
+    },
+    {
+      "id": "realme-realme-neo-7-turbo",
+      "brand": "realme",
+      "model": "真我 Neo7 Turbo",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
+    {
+      "id": "realme-realme-neo-7x",
+      "brand": "realme",
+      "model": "真我 Neo7x",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-02-25"
+    },
+    {
+      "id": "realme-realme-neo-7x",
+      "brand": "realme",
+      "model": "真我 Neo7x",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1299"
+    },
+    {
+      "id": "realme-realme-neo-8",
+      "brand": "realme",
+      "model": "真我 Neo8",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-01-22"
+    },
+    {
+      "id": "realme-realme-neo-8",
+      "brand": "realme",
+      "model": "真我 Neo8",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "realme-realme-q2-pro",
+      "brand": "realme",
+      "model": "真我 Q2 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2020-10-13"
+    },
+    {
+      "id": "realme-realme-q2-pro",
+      "brand": "realme",
+      "model": "真我 Q2 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2020-10-13"
+    },
+    {
+      "id": "realme-realme-q2-pro",
+      "brand": "realme",
+      "model": "真我 Q2 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1599"
+    },
+    {
+      "id": "vivo-x300pro",
+      "brand": "vivo",
+      "model": "X300 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5299"
+    },
+    {
+      "id": "vivo-y6",
+      "brand": "vivo",
+      "model": "Y6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "vivo-y600i",
+      "brand": "vivo",
+      "model": "Y600i",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1699"
+    },
+    {
+      "id": "oneplus-10-pro",
+      "brand": "一加",
+      "model": "10 Pro 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-01-11"
+    },
+    {
+      "id": "oneplus-10-pro",
+      "brand": "一加",
+      "model": "10 Pro 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-01-11"
+    },
+    {
+      "id": "oneplus-10-pro",
+      "brand": "一加",
+      "model": "10 Pro 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4699"
+    },
+    {
+      "id": "oneplus-11",
+      "brand": "一加",
+      "model": "11",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-01-04"
+    },
+    {
+      "id": "oneplus-11",
+      "brand": "一加",
+      "model": "11",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "oneplus-12",
+      "brand": "一加",
+      "model": "12",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-12-08"
+    },
+    {
+      "id": "oneplus-12",
+      "brand": "一加",
+      "model": "12",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4299"
+    },
+    {
+      "id": "oneplus-13",
+      "brand": "一加",
+      "model": "13",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-10-31"
+    },
+    {
+      "id": "oneplus-13",
+      "brand": "一加",
+      "model": "13",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4499"
+    },
+    {
+      "id": "oneplus-15",
+      "brand": "一加",
+      "model": "15",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-27"
+    },
+    {
+      "id": "oneplus-15",
+      "brand": "一加",
+      "model": "15",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "oneplus-15t",
+      "brand": "一加",
+      "model": "15T",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-03-24"
+    },
+    {
+      "id": "oneplus-15t",
+      "brand": "一加",
+      "model": "15T",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4299"
+    },
+    {
+      "id": "oneplus-16",
+      "brand": "一加",
+      "model": "16",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-12"
+    },
+    {
+      "id": "oneplus-16",
+      "brand": "一加",
+      "model": "16",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "oneplus-9-pro",
+      "brand": "一加",
+      "model": "OnePlus 9 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-03-24"
+    },
+    {
+      "id": "oneplus-9-pro",
+      "brand": "一加",
+      "model": "OnePlus 9 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-03-24"
+    },
+    {
+      "id": "oneplus-9-pro",
+      "brand": "一加",
+      "model": "OnePlus 9 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4999"
+    },
+    {
+      "id": "oneplus-ace-3-pro",
+      "brand": "一加",
+      "model": "Ace 3 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-06-27"
+    },
+    {
+      "id": "oneplus-ace-3-pro",
+      "brand": "一加",
+      "model": "Ace 3 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3199"
+    },
+    {
+      "id": "oneplus-ace-5",
+      "brand": "一加",
+      "model": "Ace 5",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-12-26"
+    },
+    {
+      "id": "oneplus-ace-5",
+      "brand": "一加",
+      "model": "Ace 5",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2299"
+    },
+    {
+      "id": "oneplus-ace-6",
+      "brand": "一加",
+      "model": "Ace 6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-27"
+    },
+    {
+      "id": "oneplus-ace-6",
+      "brand": "一加",
+      "model": "Ace 6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "oneplus-ace-6-ultra",
+      "brand": "一加",
+      "model": "Ace 6 至尊版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-28"
+    },
+    {
+      "id": "oneplus-ace-6-ultra",
+      "brand": "一加",
+      "model": "Ace 6 至尊版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3799"
+    },
+    {
+      "id": "oneplus-ace-6t",
+      "brand": "一加",
+      "model": "Ace 6T",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-12-03"
+    },
+    {
+      "id": "oneplus-ace-6t",
+      "brand": "一加",
+      "model": "Ace 6T",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "oneplus-ace-7",
+      "brand": "一加",
+      "model": "Ace 7",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-29"
+    },
+    {
+      "id": "oneplus-ace-7",
+      "brand": "一加",
+      "model": "Ace 7",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4399"
+    },
+    {
+      "id": "oneplus-ace-7-pro",
+      "brand": "一加",
+      "model": "Ace 7 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-29"
+    },
+    {
+      "id": "oneplus-ace-7-pro",
+      "brand": "一加",
+      "model": "Ace 7 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4799"
+    },
+    {
+      "id": "oneplus-turbo-6",
+      "brand": "一加",
+      "model": "Turbo 6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-01-08"
+    },
+    {
+      "id": "oneplus-turbo-6",
+      "brand": "一加",
+      "model": "Turbo 6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2299"
+    },
+    {
+      "id": "oneplus-turbo-6v",
+      "brand": "一加",
+      "model": "Turbo 6V",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-01-08"
+    },
+    {
+      "id": "oneplus-turbo-6v",
+      "brand": "一加",
+      "model": "Turbo 6V",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1899"
+    },
+    {
+      "id": "oneplus-turbo-6x",
+      "brand": "一加",
+      "model": "Turbo 6X",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-06-10"
+    },
+    {
+      "id": "oneplus-turbo-6x",
+      "brand": "一加",
+      "model": "Turbo 6X",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1899"
+    },
+    {
+      "id": "oneplus-turbo-6x-pro",
+      "brand": "一加",
+      "model": "Turbo 6X Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-06-10"
+    },
+    {
+      "id": "oneplus-turbo-6x-pro",
+      "brand": "一加",
+      "model": "Turbo 6X Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
+    {
+      "id": "huawei-changxiang-100",
+      "brand": "华为",
+      "model": "华为畅享 100",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-28"
+    },
+    {
+      "id": "huawei-changxiang-100-pro",
+      "brand": "华为",
+      "model": "华为畅享 100 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-28"
+    },
+    {
+      "id": "huawei-changxiang-100-pro-max",
+      "brand": "华为",
+      "model": "华为畅享 100 Pro Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-28"
+    },
+    {
+      "id": "huawei-changxiang-70s",
+      "brand": "华为",
+      "model": "华为畅享 70S",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-05-31"
+    },
+    {
+      "id": "huawei-changxiang-70s",
+      "brand": "华为",
+      "model": "华为畅享 70S",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1199"
+    },
+    {
+      "id": "huawei-changxiang-70x",
+      "brand": "华为",
+      "model": "华为畅享 70X",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-01-03"
+    },
+    {
+      "id": "huawei-changxiang-70x",
+      "brand": "华为",
+      "model": "华为畅享 70X",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1799"
+    },
+    {
+      "id": "huawei-changxiang-80",
+      "brand": "华为",
+      "model": "华为畅享 80",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-04-25"
+    },
+    {
+      "id": "huawei-changxiang-80",
+      "brand": "华为",
+      "model": "华为畅享 80",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1199"
+    },
+    {
+      "id": "huawei-mate-x6",
+      "brand": "华为",
+      "model": "HUAWEI Mate X6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-26"
+    },
+    {
+      "id": "huawei-mate-x7",
+      "brand": "华为",
+      "model": "HUAWEI Mate X7",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-25"
+    },
+    {
+      "id": "huawei-mate-x8",
+      "brand": "华为",
+      "model": "HUAWEI Mate X8",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-11-24"
+    },
+    {
+      "id": "huawei-mate-xt-2-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate XT 2 非凡大师",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-09-07"
+    },
+    {
+      "id": "huawei-mate-xt-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate XT 非凡大师",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-09-10"
+    },
+    {
+      "id": "huawei-mate-xt-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate XT 非凡大师",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "21999"
+    },
+    {
+      "id": "huawei-mate-xts-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate XTs 非凡大师",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-09-04"
+    },
+    {
+      "id": "huawei-mate70",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-26"
+    },
+    {
+      "id": "huawei-mate70",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "huawei-mate70-pro",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-26"
+    },
+    {
+      "id": "huawei-mate70-pro-plus",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-26"
+    },
+    {
+      "id": "huawei-mate70-pro-plus",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8499"
+    },
+    {
+      "id": "huawei-mate70-pro-youxiangban",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70 Pro 优享版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-03-05"
+    },
+    {
+      "id": "huawei-mate70-rs-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70 RS 非凡大师",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-26"
+    },
+    {
+      "id": "huawei-mate70-rs-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate 70 RS 非凡大师",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "11999"
+    },
+    {
+      "id": "huawei-mate80",
+      "brand": "华为",
+      "model": "HUAWEI Mate 80",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-25"
+    },
+    {
+      "id": "huawei-mate80-pro",
+      "brand": "华为",
+      "model": "HUAWEI Mate 80 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-25"
+    },
+    {
+      "id": "huawei-mate80-pro-max",
+      "brand": "华为",
+      "model": "HUAWEI Mate 80 Pro Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-25"
+    },
+    {
+      "id": "huawei-mate80-pro-max-fengchiban",
+      "brand": "华为",
+      "model": "HUAWEI Mate 80 Pro Max 风驰版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-03-23"
+    },
+    {
+      "id": "huawei-mate80-rs-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate 80 RS 非凡大师",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-25"
+    },
+    {
+      "id": "huawei-mate90",
+      "brand": "华为",
+      "model": "HUAWEI Mate 90",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-01"
+    },
+    {
+      "id": "huawei-mate90-air",
+      "brand": "华为",
+      "model": "HUAWEI Mate 90 Air",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-11-24"
+    },
+    {
+      "id": "huawei-mate90-pro",
+      "brand": "华为",
+      "model": "HUAWEI Mate 90 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-01"
+    },
+    {
+      "id": "huawei-mate90-pro-max",
+      "brand": "华为",
+      "model": "HUAWEI Mate 90 Pro Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-01"
+    },
+    {
+      "id": "huawei-mate90-rs-ultimate-design",
+      "brand": "华为",
+      "model": "HUAWEI Mate 90 RS 非凡大师",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-01"
+    },
+    {
+      "id": "huawei-nova14",
+      "brand": "华为",
+      "model": "HUAWEI nova 14",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-19"
+    },
+    {
+      "id": "huawei-nova14",
+      "brand": "华为",
+      "model": "HUAWEI nova 14",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2699"
+    },
+    {
+      "id": "huawei-nova14-huoliban",
+      "brand": "华为",
+      "model": "HUAWEI nova 14 活力版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-17"
+    },
+    {
+      "id": "huawei-nova14-pro",
+      "brand": "华为",
+      "model": "HUAWEI nova 14 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-19"
+    },
+    {
+      "id": "huawei-nova14-pro",
+      "brand": "华为",
+      "model": "HUAWEI nova 14 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3499"
+    },
+    {
+      "id": "huawei-nova14-ultra",
+      "brand": "华为",
+      "model": "HUAWEI nova 14 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-19"
+    },
+    {
+      "id": "huawei-nova15",
+      "brand": "华为",
+      "model": "HUAWEI nova 15",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-12-22"
+    },
+    {
+      "id": "huawei-nova15-pro",
+      "brand": "华为",
+      "model": "HUAWEI nova 15 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-12-22"
+    },
+    {
+      "id": "huawei-nova15-ultra",
+      "brand": "华为",
+      "model": "HUAWEI nova 15 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-12-22"
+    },
+    {
+      "id": "huawei-nova16",
+      "brand": "华为",
+      "model": "HUAWEI nova 16",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-06-01"
+    },
+    {
+      "id": "huawei-nova16-pro",
+      "brand": "华为",
+      "model": "HUAWEI nova 16 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-06-01"
+    },
+    {
+      "id": "huawei-nova16-se",
+      "brand": "华为",
+      "model": "HUAWEI nova 16 SE",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-08-05"
+    },
+    {
+      "id": "huawei-nova16-ultra",
+      "brand": "华为",
+      "model": "HUAWEI nova 16 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-06-01"
+    },
+    {
+      "id": "huawei-nova16-z",
+      "brand": "华为",
+      "model": "HUAWEI nova 16z",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-06-01"
+    },
+    {
+      "id": "huawei-pura-x",
+      "brand": "华为",
+      "model": "HUAWEI Pura X",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-03-20"
+    },
+    {
+      "id": "huawei-pura-x-max",
+      "brand": "华为",
+      "model": "HUAWEI Pura X Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-20"
+    },
+    {
+      "id": "huawei-pura-x-view",
+      "brand": "华为",
+      "model": "HUAWEI Pura X View",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-08-20"
+    },
+    {
+      "id": "huawei-pura80",
+      "brand": "华为",
+      "model": "HUAWEI Pura 80",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-06-11"
+    },
+    {
+      "id": "huawei-pura80",
+      "brand": "华为",
+      "model": "HUAWEI Pura 80",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4699"
+    },
+    {
+      "id": "huawei-pura80-pro",
+      "brand": "华为",
+      "model": "HUAWEI Pura 80 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-06-11"
+    },
+    {
+      "id": "huawei-pura80-pro",
+      "brand": "华为",
+      "model": "HUAWEI Pura 80 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6499"
+    },
+    {
+      "id": "huawei-pura80-pro-plus",
+      "brand": "华为",
+      "model": "HUAWEI Pura 80 Pro+",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-06-11"
+    },
+    {
+      "id": "huawei-pura80-pro-plus",
+      "brand": "华为",
+      "model": "HUAWEI Pura 80 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7999"
+    },
+    {
+      "id": "huawei-pura80-ultra",
+      "brand": "华为",
+      "model": "HUAWEI Pura 80 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-06-11"
+    },
+    {
+      "id": "huawei-pura80-ultra",
+      "brand": "华为",
+      "model": "HUAWEI Pura 80 Ultra",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "9999"
+    },
+    {
+      "id": "huawei-pura90-plus",
+      "brand": "华为",
+      "model": "HUAWEI Pura 90 Plus",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-10-28"
+    },
+    {
+      "id": "huawei-pura90-pro",
+      "brand": "华为",
+      "model": "HUAWEI Pura 90 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-20"
+    },
+    {
+      "id": "huawei-pura90-pro-max",
+      "brand": "华为",
+      "model": "HUAWEI Pura 90 Pro Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-20"
+    },
+    {
+      "id": "xiaomi-xiaomi-13",
+      "brand": "小米",
+      "model": "Xiaomi 13",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-12-11"
+    },
+    {
+      "id": "xiaomi-xiaomi-13",
+      "brand": "小米",
+      "model": "Xiaomi 13",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-12-11"
+    },
+    {
+      "id": "xiaomi-xiaomi-13",
+      "brand": "小米",
+      "model": "Xiaomi 13",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "xiaomi-xiaomi-13-pro",
+      "brand": "小米",
+      "model": "Xiaomi 13 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-12-11"
+    },
+    {
+      "id": "xiaomi-xiaomi-13-pro",
+      "brand": "小米",
+      "model": "Xiaomi 13 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-12-11"
+    },
+    {
+      "id": "xiaomi-xiaomi-13-pro",
+      "brand": "小米",
+      "model": "Xiaomi 13 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4999"
+    },
+    {
+      "id": "xiaomi-xiaomi-14",
+      "brand": "小米",
+      "model": "Xiaomi 14",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-10-26"
+    },
+    {
+      "id": "xiaomi-xiaomi-14",
+      "brand": "小米",
+      "model": "Xiaomi 14",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "xiaomi-xiaomi-14-ultra",
+      "brand": "小米",
+      "model": "Xiaomi 14 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-02-22"
+    },
+    {
+      "id": "xiaomi-xiaomi-14-ultra",
+      "brand": "小米",
+      "model": "Xiaomi 14 Ultra",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6499"
+    },
+    {
+      "id": "xiaomi-xiaomi-15",
+      "brand": "小米",
+      "model": "Xiaomi 15",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-10-29"
+    },
+    {
+      "id": "xiaomi-xiaomi-15",
+      "brand": "小米",
+      "model": "Xiaomi 15",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4499"
+    },
+    {
+      "id": "xiaomi-xiaomi-15-pro",
+      "brand": "小米",
+      "model": "Xiaomi 15 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-10-29"
+    },
+    {
+      "id": "xiaomi-xiaomi-15-pro",
+      "brand": "小米",
+      "model": "Xiaomi 15 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5299"
+    },
+    {
+      "id": "xiaomi-xiaomi-15-ultra",
+      "brand": "小米",
+      "model": "Xiaomi 15 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-02-27"
+    },
+    {
+      "id": "xiaomi-xiaomi-15-ultra",
+      "brand": "小米",
+      "model": "Xiaomi 15 Ultra",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6499"
+    },
+    {
+      "id": "xiaomi-xiaomi-15s-pro",
+      "brand": "小米",
+      "model": "Xiaomi 15S Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-22"
+    },
+    {
+      "id": "xiaomi-xiaomi-15s-pro",
+      "brand": "小米",
+      "model": "Xiaomi 15S Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5499"
+    },
+    {
+      "id": "xiaomi-xiaomi-17",
+      "brand": "小米",
+      "model": "Xiaomi 17",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-09-25"
+    },
+    {
+      "id": "xiaomi-xiaomi-17",
+      "brand": "小米",
+      "model": "Xiaomi 17",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4499"
+    },
+    {
+      "id": "xiaomi-xiaomi-17-pro",
+      "brand": "小米",
+      "model": "Xiaomi 17 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-09-25"
+    },
+    {
+      "id": "xiaomi-xiaomi-17-pro",
+      "brand": "小米",
+      "model": "Xiaomi 17 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4999"
+    },
+    {
+      "id": "xiaomi-xiaomi-17-ultra",
+      "brand": "小米",
+      "model": "Xiaomi 17 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-12-25"
+    },
+    {
+      "id": "xiaomi-xiaomi-17-ultra",
+      "brand": "小米",
+      "model": "Xiaomi 17 Ultra",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6999"
     },
     {
       "id": "xiaomi-xiaomi-18-fold",
@@ -635,8 +6115,1939 @@
       "model": "Xiaomi 18 Fold",
       "severity": "warn",
       "field": "height_mm",
-      "message": "长度(117.8) 小于 宽度(163.8)，可能折叠态或长宽互换",
+      "rule": "geometry",
+      "message": "长度(117.8) 小于宽度(163.8)，可能是折叠态或长宽互换",
       "value": "117.8x163.8"
+    },
+    {
+      "id": "xiaomi-xiaomi-18-fold",
+      "brand": "小米",
+      "model": "Xiaomi 18 Fold",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-09-07"
+    },
+    {
+      "id": "xiaomi-xiaomi-18-pro",
+      "brand": "小米",
+      "model": "Xiaomi 18 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-09-23"
+    },
+    {
+      "id": "xiaomi-xiaomi-18-pro",
+      "brand": "小米",
+      "model": "Xiaomi 18 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "xiaomi-xiaomi-18-pro-max",
+      "brand": "小米",
+      "model": "Xiaomi 18 Pro Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-09-23"
+    },
+    {
+      "id": "xiaomi-xiaomi-18-pro-max",
+      "brand": "小米",
+      "model": "Xiaomi 18 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6999"
+    },
+    {
+      "id": "xiaomi-xiaomi-civi-4-pro",
+      "brand": "小米",
+      "model": "Xiaomi Civi 4 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-03-21"
+    },
+    {
+      "id": "xiaomi-xiaomi-civi-4-pro",
+      "brand": "小米",
+      "model": "Xiaomi Civi 4 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2999"
+    },
+    {
+      "id": "xiaomi-xiaomi-civi-5-pro",
+      "brand": "小米",
+      "model": "Xiaomi Civi 5 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-22"
+    },
+    {
+      "id": "xiaomi-xiaomi-civi-5-pro",
+      "brand": "小米",
+      "model": "Xiaomi Civi 5 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2999"
+    },
+    {
+      "id": "xiaomi-xiaomi-mix-fold-4",
+      "brand": "小米",
+      "model": "Xiaomi MIX Fold 4",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-07-19"
+    },
+    {
+      "id": "xiaomi-xiaomi-mix-fold-4",
+      "brand": "小米",
+      "model": "Xiaomi MIX Fold 4",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8999"
+    },
+    {
+      "id": "redmi-redmi-13c",
+      "brand": "红米",
+      "model": "Redmi 13C",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-12-30"
+    },
+    {
+      "id": "redmi-redmi-13c",
+      "brand": "红米",
+      "model": "Redmi 13C",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "799"
+    },
+    {
+      "id": "redmi-redmi-k70-ultra",
+      "brand": "红米",
+      "model": "Redmi K70 至尊版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-07-19"
+    },
+    {
+      "id": "redmi-redmi-k70-ultra",
+      "brand": "红米",
+      "model": "Redmi K70 至尊版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "redmi-redmi-k80",
+      "brand": "红米",
+      "model": "REDMI K80",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-27"
+    },
+    {
+      "id": "redmi-redmi-k80",
+      "brand": "红米",
+      "model": "REDMI K80",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "redmi-redmi-k80-pro",
+      "brand": "红米",
+      "model": "REDMI K80 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-11-27"
+    },
+    {
+      "id": "redmi-redmi-k80-pro",
+      "brand": "红米",
+      "model": "REDMI K80 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3699"
+    },
+    {
+      "id": "redmi-redmi-k80-ultra",
+      "brand": "红米",
+      "model": "REDMI K80 至尊版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-06-30"
+    },
+    {
+      "id": "redmi-redmi-k80-ultra",
+      "brand": "红米",
+      "model": "REDMI K80 至尊版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "redmi-redmi-k90",
+      "brand": "红米",
+      "model": "REDMI K90",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-23"
+    },
+    {
+      "id": "redmi-redmi-k90",
+      "brand": "红米",
+      "model": "REDMI K90",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "redmi-redmi-k90-max",
+      "brand": "红米",
+      "model": "REDMI K90 Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-04-21"
+    },
+    {
+      "id": "redmi-redmi-k90-max",
+      "brand": "红米",
+      "model": "REDMI K90 Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3199"
+    },
+    {
+      "id": "redmi-redmi-k90-pro-max",
+      "brand": "红米",
+      "model": "REDMI K90 Pro Max",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-10-23"
+    },
+    {
+      "id": "redmi-redmi-k90-pro-max",
+      "brand": "红米",
+      "model": "REDMI K90 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "redmi-redmi-k90-ultra",
+      "brand": "红米",
+      "model": "REDMI K90 至尊版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-06-30"
+    },
+    {
+      "id": "redmi-redmi-k90-ultra",
+      "brand": "红米",
+      "model": "REDMI K90 至尊版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2799"
+    },
+    {
+      "id": "redmi-redmi-note-12-pro",
+      "brand": "红米",
+      "model": "Redmi Note 12 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-10-27"
+    },
+    {
+      "id": "redmi-redmi-note-12-pro",
+      "brand": "红米",
+      "model": "Redmi Note 12 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-10-27"
+    },
+    {
+      "id": "redmi-redmi-note-12-pro",
+      "brand": "红米",
+      "model": "Redmi Note 12 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1699"
+    },
+    {
+      "id": "redmi-redmi-note-13",
+      "brand": "红米",
+      "model": "Redmi Note 13",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-09-21"
+    },
+    {
+      "id": "redmi-redmi-note-13",
+      "brand": "红米",
+      "model": "Redmi Note 13",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1099"
+    },
+    {
+      "id": "redmi-redmi-note-13-pro",
+      "brand": "红米",
+      "model": "Redmi Note 13 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-09-21"
+    },
+    {
+      "id": "redmi-redmi-note-13-pro",
+      "brand": "红米",
+      "model": "Redmi Note 13 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1399"
+    },
+    {
+      "id": "redmi-redmi-note-13-pro-5g",
+      "brand": "红米",
+      "model": "Redmi Note 13 Pro 5G",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-09-21"
+    },
+    {
+      "id": "redmi-redmi-note-13-pro-5g",
+      "brand": "红米",
+      "model": "Redmi Note 13 Pro 5G",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1399"
+    },
+    {
+      "id": "redmi-redmi-note-14",
+      "brand": "红米",
+      "model": "REDMI Note 14",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-09-26"
+    },
+    {
+      "id": "redmi-redmi-note-14",
+      "brand": "红米",
+      "model": "REDMI Note 14",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1099"
+    },
+    {
+      "id": "redmi-redmi-note-14-pro",
+      "brand": "红米",
+      "model": "Redmi Note 14 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-09-26"
+    },
+    {
+      "id": "redmi-redmi-note-14-pro",
+      "brand": "红米",
+      "model": "Redmi Note 14 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1399"
+    },
+    {
+      "id": "redmi-redmi-turbo-4-pro",
+      "brand": "红米",
+      "model": "REDMI Turbo 4 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-04-24"
+    },
+    {
+      "id": "redmi-redmi-turbo-4-pro",
+      "brand": "红米",
+      "model": "REDMI Turbo 4 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1999"
+    },
+    {
+      "id": "apple-iphone-11",
+      "brand": "苹果",
+      "model": "iPhone 11",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3599"
+    },
+    {
+      "id": "apple-iphone-11-pro",
+      "brand": "苹果",
+      "model": "iPhone 11 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4999"
+    },
+    {
+      "id": "apple-iphone-11-pro-max",
+      "brand": "苹果",
+      "model": "iPhone 11 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6329"
+    },
+    {
+      "id": "apple-iphone-12",
+      "brand": "苹果",
+      "model": "iPhone 12",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4400"
+    },
+    {
+      "id": "apple-iphone-12-mini",
+      "brand": "苹果",
+      "model": "iPhone 12 mini",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3599"
+    },
+    {
+      "id": "apple-iphone-12-pro",
+      "brand": "苹果",
+      "model": "iPhone 12 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6300"
+    },
+    {
+      "id": "apple-iphone-12-pro-max",
+      "brand": "苹果",
+      "model": "iPhone 12 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7500"
+    },
+    {
+      "id": "apple-iphone-13",
+      "brand": "苹果",
+      "model": "iPhone 13",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5070"
+    },
+    {
+      "id": "apple-iphone-13-mini",
+      "brand": "苹果",
+      "model": "iPhone 13 mini",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4450"
+    },
+    {
+      "id": "apple-iphone-13-pro",
+      "brand": "苹果",
+      "model": "iPhone 13 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7120"
+    },
+    {
+      "id": "apple-iphone-13-pro-max",
+      "brand": "苹果",
+      "model": "iPhone 13 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8240"
+    },
+    {
+      "id": "apple-iphone-14",
+      "brand": "苹果",
+      "model": "iPhone 14",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "apple-iphone-14-plus",
+      "brand": "苹果",
+      "model": "iPhone 14 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6999"
+    },
+    {
+      "id": "apple-iphone-14-pro",
+      "brand": "苹果",
+      "model": "iPhone 14 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7999"
+    },
+    {
+      "id": "apple-iphone-14-pro-max",
+      "brand": "苹果",
+      "model": "iPhone 14 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8999"
+    },
+    {
+      "id": "apple-iphone-15",
+      "brand": "苹果",
+      "model": "iPhone 15",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "apple-iphone-15-plus",
+      "brand": "苹果",
+      "model": "iPhone 15 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6999"
+    },
+    {
+      "id": "apple-iphone-15-pro",
+      "brand": "苹果",
+      "model": "iPhone 15 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7999"
+    },
+    {
+      "id": "apple-iphone-15-pro-max",
+      "brand": "苹果",
+      "model": "iPhone 15 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "9999"
+    },
+    {
+      "id": "apple-iphone-16-plus",
+      "brand": "苹果",
+      "model": "iPhone 16 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "6999"
+    },
+    {
+      "id": "apple-iphone-16-pro",
+      "brand": "苹果",
+      "model": "iPhone 16 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "7999"
+    },
+    {
+      "id": "apple-iphone-16-pro-max",
+      "brand": "苹果",
+      "model": "iPhone 16 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "9999"
+    },
+    {
+      "id": "apple-iphone-16e",
+      "brand": "苹果",
+      "model": "iPhone 16e",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4499"
+    },
+    {
+      "id": "apple-iphone-17",
+      "brand": "苹果",
+      "model": "iPhone 17",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "apple-iphone-17-pro",
+      "brand": "苹果",
+      "model": "iPhone 17 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8999"
+    },
+    {
+      "id": "apple-iphone-17-pro-max",
+      "brand": "苹果",
+      "model": "iPhone 17 Pro Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "9999"
+    },
+    {
+      "id": "apple-iphone-17e",
+      "brand": "苹果",
+      "model": "iPhone 17e",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4499"
+    },
+    {
+      "id": "apple-iphone-7",
+      "brand": "苹果",
+      "model": "iPhone 7",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2699"
+    },
+    {
+      "id": "apple-iphone-7-plus",
+      "brand": "苹果",
+      "model": "iPhone 7 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2999"
+    },
+    {
+      "id": "apple-iphone-8",
+      "brand": "苹果",
+      "model": "iPhone 8",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3098"
+    },
+    {
+      "id": "apple-iphone-8-plus",
+      "brand": "苹果",
+      "model": "iPhone 8 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3599"
+    },
+    {
+      "id": "apple-iphone-se-2",
+      "brand": "苹果",
+      "model": "iPhone SE (第二代)",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3099"
+    },
+    {
+      "id": "apple-iphone-se-3",
+      "brand": "苹果",
+      "model": "iPhone SE (第三代)",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2850"
+    },
+    {
+      "id": "apple-iphone-x",
+      "brand": "苹果",
+      "model": "iPhone X",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4899"
+    },
+    {
+      "id": "apple-iphone-xr",
+      "brand": "苹果",
+      "model": "iPhone XR",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3599"
+    },
+    {
+      "id": "apple-iphone-xs",
+      "brand": "苹果",
+      "model": "iPhone XS",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4909"
+    },
+    {
+      "id": "apple-iphone-xs-max",
+      "brand": "苹果",
+      "model": "iPhone XS Max",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5999"
+    },
+    {
+      "id": "honor-honor-100",
+      "brand": "荣耀",
+      "model": "荣耀100",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-11-23"
+    },
+    {
+      "id": "honor-honor-100",
+      "brand": "荣耀",
+      "model": "荣耀100",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "honor-honor-100-pro",
+      "brand": "荣耀",
+      "model": "荣耀100 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-11-23"
+    },
+    {
+      "id": "honor-honor-100-pro",
+      "brand": "荣耀",
+      "model": "荣耀100 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3399"
+    },
+    {
+      "id": "honor-honor-200",
+      "brand": "荣耀",
+      "model": "荣耀200焕新版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-05-27"
+    },
+    {
+      "id": "honor-honor-200",
+      "brand": "荣耀",
+      "model": "荣耀200焕新版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "honor-honor-200-pro",
+      "brand": "荣耀",
+      "model": "荣耀200 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-05-27"
+    },
+    {
+      "id": "honor-honor-200-pro",
+      "brand": "荣耀",
+      "model": "荣耀200 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3499"
+    },
+    {
+      "id": "honor-honor-300",
+      "brand": "荣耀",
+      "model": "荣耀300",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-12-02"
+    },
+    {
+      "id": "honor-honor-300",
+      "brand": "荣耀",
+      "model": "荣耀300",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2299"
+    },
+    {
+      "id": "honor-honor-300-pro",
+      "brand": "荣耀",
+      "model": "荣耀300 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-12-02"
+    },
+    {
+      "id": "honor-honor-300-pro",
+      "brand": "荣耀",
+      "model": "荣耀300 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3399"
+    },
+    {
+      "id": "honor-honor-300-ultra",
+      "brand": "荣耀",
+      "model": "荣耀300 Ultra",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-12-02"
+    },
+    {
+      "id": "honor-honor-300-ultra",
+      "brand": "荣耀",
+      "model": "荣耀300 Ultra",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4199"
+    },
+    {
+      "id": "honor-honor-400",
+      "brand": "荣耀",
+      "model": "荣耀400",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-28"
+    },
+    {
+      "id": "honor-honor-400",
+      "brand": "荣耀",
+      "model": "荣耀400",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "honor-honor-400-pro",
+      "brand": "荣耀",
+      "model": "荣耀400 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-05-28"
+    },
+    {
+      "id": "honor-honor-400-pro",
+      "brand": "荣耀",
+      "model": "荣耀400 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3399"
+    },
+    {
+      "id": "honor-honor-500",
+      "brand": "荣耀",
+      "model": "荣耀500",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-24"
+    },
+    {
+      "id": "honor-honor-500",
+      "brand": "荣耀",
+      "model": "荣耀500",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2699"
+    },
+    {
+      "id": "honor-honor-500-pro",
+      "brand": "荣耀",
+      "model": "荣耀500 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-11-24"
+    },
+    {
+      "id": "honor-honor-500-pro",
+      "brand": "荣耀",
+      "model": "荣耀500 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3599"
+    },
+    {
+      "id": "honor-honor-500-pro-molly",
+      "brand": "荣耀",
+      "model": "荣耀500 Pro MOLLY 20周年限定版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-01-19"
+    },
+    {
+      "id": "honor-honor-500-pro-molly",
+      "brand": "荣耀",
+      "model": "荣耀500 Pro MOLLY 20周年限定版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4999"
+    },
+    {
+      "id": "honor-honor-600",
+      "brand": "荣耀",
+      "model": "荣耀600 超级版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-05-25"
+    },
+    {
+      "id": "honor-honor-600",
+      "brand": "荣耀",
+      "model": "荣耀600 超级版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3299"
+    },
+    {
+      "id": "honor-honor-600-genki",
+      "brand": "荣耀",
+      "model": "荣耀600 元气版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-05-25"
+    },
+    {
+      "id": "honor-honor-600-genki",
+      "brand": "荣耀",
+      "model": "荣耀600 元气版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2699"
+    },
+    {
+      "id": "honor-honor-600-pro",
+      "brand": "荣耀",
+      "model": "荣耀600 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-05-25"
+    },
+    {
+      "id": "honor-honor-600-pro",
+      "brand": "荣耀",
+      "model": "荣耀600 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3899"
+    },
+    {
+      "id": "honor-honor-70",
+      "brand": "荣耀",
+      "model": "荣耀70",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-05-30"
+    },
+    {
+      "id": "honor-honor-70",
+      "brand": "荣耀",
+      "model": "荣耀70",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-05-30"
+    },
+    {
+      "id": "honor-honor-70",
+      "brand": "荣耀",
+      "model": "荣耀70",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2699"
+    },
+    {
+      "id": "honor-honor-70-pro",
+      "brand": "荣耀",
+      "model": "荣耀70 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-05-30"
+    },
+    {
+      "id": "honor-honor-70-pro",
+      "brand": "荣耀",
+      "model": "荣耀70 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-05-30"
+    },
+    {
+      "id": "honor-honor-70-pro",
+      "brand": "荣耀",
+      "model": "荣耀70 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3699"
+    },
+    {
+      "id": "honor-honor-70-pro-plus",
+      "brand": "荣耀",
+      "model": "荣耀70 Pro+",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4299"
+    },
+    {
+      "id": "honor-honor-700",
+      "brand": "荣耀",
+      "model": "荣耀700",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-11-13"
+    },
+    {
+      "id": "honor-honor-700",
+      "brand": "荣耀",
+      "model": "荣耀700",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3999"
+    },
+    {
+      "id": "honor-honor-700-pro",
+      "brand": "荣耀",
+      "model": "荣耀700 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-11-13"
+    },
+    {
+      "id": "honor-honor-700-pro",
+      "brand": "荣耀",
+      "model": "荣耀700 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4599"
+    },
+    {
+      "id": "honor-honor-80",
+      "brand": "荣耀",
+      "model": "荣耀80",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-11-23"
+    },
+    {
+      "id": "honor-honor-80",
+      "brand": "荣耀",
+      "model": "荣耀80",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-11-23"
+    },
+    {
+      "id": "honor-honor-80",
+      "brand": "荣耀",
+      "model": "荣耀80",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2999"
+    },
+    {
+      "id": "honor-honor-80-gt",
+      "brand": "荣耀",
+      "model": "荣耀80 GT",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-12-26"
+    },
+    {
+      "id": "honor-honor-80-gt",
+      "brand": "荣耀",
+      "model": "荣耀80 GT",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-12-26"
+    },
+    {
+      "id": "honor-honor-80-gt",
+      "brand": "荣耀",
+      "model": "荣耀80 GT",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3299"
+    },
+    {
+      "id": "honor-honor-80-pro",
+      "brand": "荣耀",
+      "model": "荣耀80 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-11-23"
+    },
+    {
+      "id": "honor-honor-80-pro",
+      "brand": "荣耀",
+      "model": "荣耀80 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-11-23"
+    },
+    {
+      "id": "honor-honor-80-pro",
+      "brand": "荣耀",
+      "model": "荣耀80 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3499"
+    },
+    {
+      "id": "honor-honor-80-pro-flat",
+      "brand": "荣耀",
+      "model": "荣耀80 Pro直屏版",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-01-06"
+    },
+    {
+      "id": "honor-honor-80-pro-flat",
+      "brand": "荣耀",
+      "model": "荣耀80 Pro直屏版",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3599"
+    },
+    {
+      "id": "honor-honor-80-se",
+      "brand": "荣耀",
+      "model": "荣耀80 SE",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-11-23"
+    },
+    {
+      "id": "honor-honor-80-se",
+      "brand": "荣耀",
+      "model": "荣耀80 SE",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-11-23"
+    },
+    {
+      "id": "honor-honor-80-se",
+      "brand": "荣耀",
+      "model": "荣耀80 SE",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2399"
+    },
+    {
+      "id": "honor-honor-90",
+      "brand": "荣耀",
+      "model": "荣耀90",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-05-29"
+    },
+    {
+      "id": "honor-honor-90",
+      "brand": "荣耀",
+      "model": "荣耀90",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2499"
+    },
+    {
+      "id": "honor-honor-90-gt",
+      "brand": "荣耀",
+      "model": "荣耀90 GT",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-12-21"
+    },
+    {
+      "id": "honor-honor-90-gt",
+      "brand": "荣耀",
+      "model": "荣耀90 GT",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2599"
+    },
+    {
+      "id": "honor-honor-90-pro",
+      "brand": "荣耀",
+      "model": "荣耀90 Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-05-29"
+    },
+    {
+      "id": "honor-honor-90-pro",
+      "brand": "荣耀",
+      "model": "荣耀90 Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3299"
+    },
+    {
+      "id": "honor-honor-changwan-30",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-05"
+    },
+    {
+      "id": "honor-honor-changwan-30",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-05"
+    },
+    {
+      "id": "honor-honor-changwan-30",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1099"
+    },
+    {
+      "id": "honor-honor-changwan-30m",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30M",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-11"
+    },
+    {
+      "id": "honor-honor-changwan-30m",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30M",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-11"
+    },
+    {
+      "id": "honor-honor-changwan-30m",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30M",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "999"
+    },
+    {
+      "id": "honor-honor-changwan-40",
+      "brand": "荣耀",
+      "model": "荣耀畅玩40",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-05-17"
+    },
+    {
+      "id": "honor-honor-changwan-40",
+      "brand": "荣耀",
+      "model": "荣耀畅玩40",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1399"
+    },
+    {
+      "id": "honor-honor-changwan-40c",
+      "brand": "荣耀",
+      "model": "荣耀畅玩40C",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-07-17"
+    },
+    {
+      "id": "honor-honor-changwan-50",
+      "brand": "荣耀",
+      "model": "荣耀畅玩50",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-03"
+    },
+    {
+      "id": "honor-honor-changwan-50",
+      "brand": "荣耀",
+      "model": "荣耀畅玩50",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "888"
+    },
+    {
+      "id": "honor-honor-changwan-50-m",
+      "brand": "荣耀",
+      "model": "荣耀畅玩50m",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-03"
+    },
+    {
+      "id": "honor-honor-changwan-50-m",
+      "brand": "荣耀",
+      "model": "荣耀畅玩50m",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1399"
+    },
+    {
+      "id": "honor-honor-changwan-50-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩50 Plus",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-10"
+    },
+    {
+      "id": "honor-honor-changwan-50-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩50 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1029"
+    },
+    {
+      "id": "honor-honor-changwan-60-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩60 Plus",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-06-24"
+    },
+    {
+      "id": "honor-honor-changwan-60-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩60 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1499"
+    },
+    {
+      "id": "honor-honor-changwan-60a",
+      "brand": "荣耀",
+      "model": "荣耀畅玩60A",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-12-17"
+    },
+    {
+      "id": "honor-honor-changwan-60a",
+      "brand": "荣耀",
+      "model": "荣耀畅玩60A",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1599"
+    },
+    {
+      "id": "honor-honor-changwan-70c",
+      "brand": "荣耀",
+      "model": "荣耀畅玩70C",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-05"
+    },
+    {
+      "id": "honor-honor-changwan-70c",
+      "brand": "荣耀",
+      "model": "荣耀畅玩70C",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "598"
+    },
+    {
+      "id": "honor-honor-changwan20",
+      "brand": "荣耀",
+      "model": "荣耀畅玩20",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-04-26"
+    },
+    {
+      "id": "honor-honor-changwan20",
+      "brand": "荣耀",
+      "model": "荣耀畅玩20",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-04-26"
+    },
+    {
+      "id": "honor-honor-changwan20",
+      "brand": "荣耀",
+      "model": "荣耀畅玩20",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "899"
+    },
+    {
+      "id": "honor-honor-changwan30-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30 Plus",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2021-12-16"
+    },
+    {
+      "id": "honor-honor-changwan30-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30 Plus",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2021-12-16"
+    },
+    {
+      "id": "honor-honor-changwan30-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩30 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1099"
+    },
+    {
+      "id": "honor-honor-changwan40-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩40 Plus",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-10-20"
+    },
+    {
+      "id": "honor-honor-changwan40-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩40 Plus",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-10-20"
+    },
+    {
+      "id": "honor-honor-changwan40-plus",
+      "brand": "荣耀",
+      "model": "荣耀畅玩40 Plus",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "1199"
+    },
+    {
+      "id": "honor-honor-gt",
+      "brand": "荣耀",
+      "model": "荣耀GT",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-12-16"
+    },
+    {
+      "id": "honor-honor-gt",
+      "brand": "荣耀",
+      "model": "荣耀GT",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "2199"
+    },
+    {
+      "id": "honor-honor-gt-pro",
+      "brand": "荣耀",
+      "model": "荣耀GT Pro",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-04-23"
+    },
+    {
+      "id": "honor-honor-gt-pro",
+      "brand": "荣耀",
+      "model": "荣耀GT Pro",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "3699"
+    },
+    {
+      "id": "honor-honor-magic-v",
+      "brand": "荣耀",
+      "model": "荣耀Magic V",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "date",
+      "message": "中关村在线兜底的发布年份早于 2023，请确认不是同名老机型",
+      "value": "2022-01-11"
+    },
+    {
+      "id": "honor-honor-magic-v",
+      "brand": "荣耀",
+      "model": "荣耀Magic V",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2022-01-11"
+    },
+    {
+      "id": "honor-honor-magic-v",
+      "brand": "荣耀",
+      "model": "荣耀Magic V",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "9999"
+    },
+    {
+      "id": "honor-honor-magic-v-flip",
+      "brand": "荣耀",
+      "model": "荣耀Magic V Flip",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-06-13"
+    },
+    {
+      "id": "honor-honor-magic-v-flip",
+      "brand": "荣耀",
+      "model": "荣耀Magic V Flip",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "4999"
+    },
+    {
+      "id": "honor-honor-magic-v-flip2",
+      "brand": "荣耀",
+      "model": "荣耀Magic V Flip2",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-08-21"
+    },
+    {
+      "id": "honor-honor-magic-v-flip2",
+      "brand": "荣耀",
+      "model": "荣耀Magic V Flip2",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "5499"
+    },
+    {
+      "id": "honor-honor-magic-v2",
+      "brand": "荣耀",
+      "model": "荣耀Magic V2",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2023-07-12"
+    },
+    {
+      "id": "honor-honor-magic-v2",
+      "brand": "荣耀",
+      "model": "荣耀Magic V2",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8999"
+    },
+    {
+      "id": "honor-honor-magic-v2-rsr-porsche-design",
+      "brand": "荣耀",
+      "model": "荣耀Magic V2 RSR 保时捷设计",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-01-11"
+    },
+    {
+      "id": "honor-honor-magic-v2-rsr-porsche-design",
+      "brand": "荣耀",
+      "model": "荣耀Magic V2 RSR 保时捷设计",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "15999"
+    },
+    {
+      "id": "honor-honor-magic-v3",
+      "brand": "荣耀",
+      "model": "荣耀Magic V3",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2024-07-12"
+    },
+    {
+      "id": "honor-honor-magic-v3",
+      "brand": "荣耀",
+      "model": "荣耀Magic V3",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8999"
+    },
+    {
+      "id": "honor-honor-magic-v5",
+      "brand": "荣耀",
+      "model": "荣耀Magic V5",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2025-07-02"
+    },
+    {
+      "id": "honor-honor-magic-v5",
+      "brand": "荣耀",
+      "model": "荣耀Magic V5",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8999"
+    },
+    {
+      "id": "honor-honor-magic-v6",
+      "brand": "荣耀",
+      "model": "荣耀Magic V6",
+      "severity": "warn",
+      "field": "release_date",
+      "rule": "zol",
+      "message": "发布时间来自中关村在线兜底",
+      "value": "2026-03-10"
+    },
+    {
+      "id": "honor-honor-magic-v6",
+      "brand": "荣耀",
+      "model": "荣耀Magic V6",
+      "severity": "warn",
+      "field": "price",
+      "rule": "zol",
+      "message": "价格来自中关村在线兜底",
+      "value": "8999"
     }
   ]
 }

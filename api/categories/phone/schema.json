@@ -1,6 +1,6 @@
 {
   "category": "phone",
-  "schema_version": "2.1.0",
+  "schema_version": "2.2.0",
   "groups": [
     {
       "id": "identity",
@@ -388,8 +388,22 @@
       "tier": "extra"
     },
     {
+      "key": "cert_3c_no",
+      "name": "3C 认证证书编号",
+      "group": "identity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
       "key": "marketing_name",
       "name": "产品名称",
+      "group": "identity",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "on_sale_date",
+      "name": "开售时间",
       "group": "identity",
       "unit": null,
       "tier": "extra"
@@ -640,6 +654,13 @@
       "tier": "extra"
     },
     {
+      "key": "battery_rated_mah",
+      "name": "额定电池容量",
+      "group": "battery",
+      "unit": "mAh",
+      "tier": "extra"
+    },
+    {
       "key": "reverse_w",
       "name": "反向充电",
       "group": "battery",
@@ -717,6 +738,13 @@
       "tier": "extra"
     },
     {
+      "key": "audio_jack",
+      "name": "音频/耳机接口",
+      "group": "audio",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
       "key": "audio_codec",
       "name": "音频解码",
       "group": "audio",
@@ -727,6 +755,13 @@
       "key": "mic",
       "name": "麦克风",
       "group": "audio",
+      "unit": null,
+      "tier": "extra"
+    },
+    {
+      "key": "sensors",
+      "name": "传感器",
+      "group": "sensor",
       "unit": null,
       "tier": "extra"
     },
@@ -816,5 +851,34 @@
       "pwm_hz": "华为部分机型官网未标明 PWM 调光频率。",
       "vibrator": "华为官网规格页通常不标注振动马达型号。"
     }
-  }
+  },
+  "sources": [
+    {
+      "source": "官网原文",
+      "name": "官网原文",
+      "desc": "品牌官网参数页上的原句，值直接读出"
+    },
+    {
+      "source": "官网原文派生",
+      "name": "官网原文派生",
+      "desc": "由官网原句按确定规则归一或换算"
+    },
+    {
+      "source": "官网原文补提取",
+      "name": "官网原文补提取",
+      "desc": "官网页面里有、参数表漏抓的字段，事后从同一官网页面补提取"
+    },
+    {
+      "source": "人工核验",
+      "name": "人工核验",
+      "desc": "人工核对后写入，带出处链接（ref）"
+    },
+    {
+      "source": "中关村在线",
+      "name": "中关村在线",
+      "desc": "只给发布时间和价格兜底，并如实标注；参数不采用"
+    }
+  ],
+  "missing_policy": "官网没有公布的字段不写入 specs（不补默认值、不按机型名猜），客户端显示「未收录」。",
+  "price_policy": "price.status 如实标注价格来源：官方商城现价 / 官网建议零售价 / 人工核验 / 中关村在线参考价。"
 }
